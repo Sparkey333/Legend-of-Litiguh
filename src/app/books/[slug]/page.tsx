@@ -1,9 +1,15 @@
 import Link from "next/link";
+import Image from "next/image";
 import { notFound } from "next/navigation";
 import { StoneMark } from "@/components/StoneMark";
 import { books, getBook } from "@/content/books";
 import { reviews } from "@/content/reviews";
 import { exploreScenes } from "@/content/scenes";
+
+const coverFor: Record<string, string> = {
+  "stone-of-matter": "/art/covers/stone-of-matter.png",
+  "stone-of-water": "/art/covers/stone-of-water.png",
+};
 
 export function generateStaticParams() {
   return books.map((b) => ({ slug: b.slug }));
@@ -21,14 +27,30 @@ export default async function BookPage({
   const bookReviews = reviews.filter((r) => r.book === slug);
   const scenes = exploreScenes.filter((s) => s.book === slug);
   const variant = slug.includes("water") ? "water" : "matter";
+  const cover = coverFor[slug];
 
   return (
     <div>
-      <section
-        className="border-b border-[var(--line)]"
-        style={{ background: book.coverGradient }}
-      >
-        <div className="section-shell flex flex-col gap-6 py-16 text-temple md:flex-row md:items-end md:justify-between">
+      <section className="relative border-b border-[var(--line)] overflow-hidden">
+        {cover ? (
+          <Image
+            src={cover}
+            alt=""
+            fill
+            className="object-cover"
+            sizes="100vw"
+            priority
+          />
+        ) : null}
+        <div
+          className="absolute inset-0"
+          style={{
+            background: cover
+              ? "linear-gradient(90deg, rgba(26,23,18,0.82), rgba(26,23,18,0.45))"
+              : book.coverGradient,
+          }}
+        />
+        <div className="section-shell relative flex flex-col gap-6 py-16 text-temple md:flex-row md:items-end md:justify-between">
           <div className="max-w-2xl">
             <StoneMark variant={variant} className="mb-4 h-14 w-14" />
             <p className="text-sm uppercase tracking-[0.18em] text-temple/80">

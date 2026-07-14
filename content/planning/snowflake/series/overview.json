@@ -1,0 +1,24 @@
+{
+  "series": "Legend of Litiguh",
+  "author": "B. L. Barkey",
+  "design": "9 books · 3 trilogies",
+  "trilogies": [
+    {
+      "id": "creation",
+      "title": "Creation Stones",
+      "books": ["Stone of Matter", "Stone of Water", "Stone of Fire"]
+    },
+    {
+      "id": "greater-war",
+      "title": "Greater War",
+      "books": ["Stone of Air", "Stone of Spirit", "Stone of Light"]
+    },
+    {
+      "id": "balance",
+      "title": "Balance",
+      "books": ["Stone of Shadow", "Stone of Time", "Legend of Litiguh"]
+    }
+  ],
+  "creationStonesDoctrine": "With seven, there will only be a constant flux of power. Lightness or darkness. One will always rule greater. If one side ruled all Seven, they could surpass Creation itself.",
+  "importNotes": "Replace working titles 4–9 from Drive snowflake when Prism sync lands."
+}

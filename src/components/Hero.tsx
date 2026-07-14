@@ -1,27 +1,29 @@
 "use client";
 
 import Link from "next/link";
+import Image from "next/image";
 import { motion } from "framer-motion";
 import { StoneMark } from "@/components/StoneMark";
 
 export function Hero() {
   return (
     <section className="relative min-h-[calc(100svh-4.5rem)] overflow-hidden">
+      <Image
+        src="/art/ui/hero-cephas.png"
+        alt=""
+        fill
+        priority
+        className="object-cover"
+        sizes="100vw"
+      />
       <div
-        className="absolute inset-0 -z-10"
+        className="absolute inset-0 -z-0"
         style={{
           background:
-            "linear-gradient(165deg, #f7ecdc 0%, #e8d5b5 28%, #b7d5d8 62%, #7eb8c0 100%)",
+            "linear-gradient(105deg, rgba(250,247,241,0.92) 0%, rgba(247,236,220,0.78) 42%, rgba(126,184,192,0.35) 100%)",
         }}
       />
-      <div
-        className="absolute inset-0 -z-10 opacity-60"
-        style={{
-          backgroundImage:
-            "url(\"data:image/svg+xml,%3Csvg width='60' height='60' viewBox='0 0 60 60' xmlns='http://www.w3.org/2000/svg'%3E%3Cg fill='none' fill-rule='evenodd'%3E%3Cg fill='%233d3428' fill-opacity='0.05'%3E%3Cpath d='M36 34v-4h-2v4h-4v2h4v4h2v-4h4v-2h-4zm0-30V0h-2v4h-4v2h4v4h2V6h4V4h-4zM6 34v-4H4v4H0v2h4v4h2v-4h4v-2H6zM6 4V0H4v4H0v2h4v4h2V6h4V4H6z'/%3E%3C/g%3E%3C/g%3E%3C/svg%3E\")",
-        }}
-      />
-      <div className="section-shell relative flex min-h-[calc(100svh-4.5rem)] flex-col justify-end pb-16 pt-20 sm:justify-center sm:pb-24">
+      <div className="section-shell relative z-10 flex min-h-[calc(100svh-4.5rem)] flex-col justify-end pb-16 pt-20 sm:justify-center sm:pb-24">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -33,7 +35,13 @@ export function Hero() {
               animate={{ rotate: [0, 8, -4, 0], y: [0, -6, 0] }}
               transition={{ duration: 8, repeat: Infinity, ease: "easeInOut" }}
             >
-              <StoneMark className="h-16 w-16 sm:h-20 sm:w-20" variant="series" />
+              <Image
+                src="/art/ui/app-icon.png"
+                alt=""
+                width={80}
+                height={80}
+                className="h-16 w-16 rounded-2xl shadow-lg sm:h-20 sm:w-20"
+              />
             </motion.div>
             <p className="font-display brand-shimmer text-4xl leading-none sm:text-6xl md:text-7xl">
               Legend of Litiguh
@@ -75,8 +83,8 @@ export function Hero() {
             </Link>
           </div>
           <p className="mt-3 text-xs text-ink-soft">
-            Mac DMG (Apple Silicon default) — also in project{" "}
-            <code>Downloads/</code>. Intel build:{" "}
+            Mac DMG refreshed with art + writing desks — also in project{" "}
+            <code>Downloads/</code>. Intel:{" "}
             <a
               className="underline underline-offset-2 hover:text-ink"
               href="/downloads/Legend-of-Litiguh-Studio-macOS-x64.dmg"
@@ -92,17 +100,10 @@ export function Hero() {
           initial={{ opacity: 0 }}
           animate={{ opacity: 1 }}
           transition={{ delay: 0.5, duration: 1 }}
-          className="pointer-events-none absolute right-[-8%] top-[18%] hidden w-[42%] drift lg:block"
+          className="pointer-events-none absolute right-[-4%] top-[16%] hidden w-[38%] drift lg:block"
           aria-hidden
         >
-          <div
-            className="aspect-square rounded-full opacity-90"
-            style={{
-              background:
-                "radial-gradient(circle at 35% 35%, #faf7f1 0%, #e8c99a 25%, #8b7355 55%, #0d3d4a 100%)",
-              boxShadow: "0 40px 80px #1a171233",
-            }}
-          />
+          <StoneMark className="h-full w-full opacity-90" variant="series" />
         </motion.div>
       </div>
     </section>

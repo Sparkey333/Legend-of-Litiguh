@@ -4,6 +4,7 @@ export type ExploreScene = {
   title: string;
   excerptCue: string;
   whyBest: string;
+  imageSrc?: string;
   environment: {
     sky: string;
     ground: string;
@@ -24,6 +25,7 @@ export const exploreScenes: ExploreScene[] = [
       "Twelve foreign ships, Temple doors opening, Guardians in white against hellfire of metal.",
     whyBest:
       "Most cited cinematic set piece; perfect first VR/3D diorama and trailer image.",
+    imageSrc: "/art/scenes/cephas-beach-assault.png",
     environment: {
       sky: "#c45c3a",
       ground: "#c4a574",
@@ -41,6 +43,7 @@ export const exploreScenes: ExploreScene[] = [
     title: "Temple Interior — Bright Void",
     excerptCue: "Ghostly white structure; doors fall open onto a bright void.",
     whyBest: "Spiritual architecture; strong contrast to beach chaos.",
+    imageSrc: "/art/scenes/temple-interior.png",
     environment: {
       sky: "#e8f0f2",
       ground: "#d9d2c5",
@@ -59,6 +62,7 @@ export const exploreScenes: ExploreScene[] = [
     excerptCue: "Sci-fi trial space inside the fantasy schooling arc.",
     whyBest:
       "Shows Litiguh’s genre blend; unique gameplay/VR locomotion sandbox.",
+    imageSrc: "/art/scenes/training-antigrav.png",
     environment: {
       sky: "#1a2a3a",
       ground: "#2a3a4a",
@@ -76,6 +80,7 @@ export const exploreScenes: ExploreScene[] = [
     title: "Dreamscale — Titans over Creation",
     excerptCue: "Spiritual titans war over Creation Stones above the infant world.",
     whyBest: "Cosmic scale contrast to island intimacy; anime & VR dream mode.",
+    imageSrc: "/art/scenes/dream-titans.png",
     environment: {
       sky: "#0b1020",
       ground: "#1a1530",
@@ -94,6 +99,7 @@ export const exploreScenes: ExploreScene[] = [
     excerptCue:
       "Working scene until Drive manuscript confirms canonical Water locus.",
     whyBest: "Book 2 signature biome for palette shift Matter→Water.",
+    imageSrc: "/art/scenes/water-reef-gate.png",
     environment: {
       sky: "#7ec8d8",
       ground: "#1a5a5a",
@@ -101,7 +107,7 @@ export const exploreScenes: ExploreScene[] = [
       fog: "#1a6b7a33",
     },
     landmarks: ["Reef arches", "Bioluminescent channels", "Stone plinth"],
-    vrReadiness: "blocked-needs-art",
+    vrReadiness: "prototype",
     higgsfieldPrompt:
       "Underwater fantasy reef gateway, turquoise shafts of light, ancient stone plinth holding a glowing blue creation stone, serene and dangerous, Legend of Litiguh",
   },

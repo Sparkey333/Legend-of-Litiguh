@@ -1,0 +1,43 @@
+{
+  "book": "stone-of-fire",
+  "method": "snowflake",
+  "status": "drafting",
+  "oneSentence": "As Ammon's path hardens after Matter and Water, the Stone of Fire demands sacrifice and locks the Creation trilogy into the Greater War.",
+  "trilogyRole": "Creation Stones trilogy finale → hands off to Greater War (Air).",
+  "wordTarget": 52000,
+  "acts": [
+    {
+      "id": "act-i",
+      "title": "Embers",
+      "chapters": [
+        { "id": "c01", "title": "Ash on the Tide", "status": "needs-drive", "words": 3500 },
+        { "id": "c02", "title": "The Tempering Yard", "status": "outline", "words": 3200 },
+        { "id": "c03", "title": "Letters That Burn", "status": "outline", "words": 2800 },
+        { "id": "c04", "title": "Dream of the Furnace", "status": "partial", "words": 3600 },
+        { "id": "c05", "title": "Split Paths at Dawn", "status": "outline", "words": 3400 }
+      ]
+    },
+    {
+      "id": "act-ii",
+      "title": "Kindling",
+      "chapters": [
+        { "id": "c06", "title": "Leviathan Heat", "status": "outline", "words": 4000 },
+        { "id": "c07", "title": "The Claimants", "status": "outline", "words": 3300 },
+        { "id": "c08", "title": "Forge of Names", "status": "outline", "words": 3800 },
+        { "id": "c09", "title": "Cinders Between Friends", "status": "outline", "words": 3500 },
+        { "id": "c10", "title": "The Hidden Hearth", "status": "outline", "words": 4200 },
+        { "id": "c11", "title": "Smoke Over Proelum", "status": "outline", "words": 3600 }
+      ]
+    },
+    {
+      "id": "act-iii",
+      "title": "Conflagration",
+      "chapters": [
+        { "id": "c12", "title": "White Robes, Red Night", "status": "outline", "words": 3900 },
+        { "id": "c13", "title": "The Stone Answers", "status": "outline", "words": 4500 },
+        { "id": "c14", "title": "What Survives the Fire", "status": "outline", "words": 3200 },
+        { "id": "c15", "title": "Skyward Wound", "status": "outline", "words": 3000 }
+      ]
+    }
+  ]
+}

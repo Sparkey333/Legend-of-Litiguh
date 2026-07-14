@@ -1,0 +1,30 @@
+{
+  "book": "stone-of-water",
+  "method": "snowflake",
+  "status": "awaiting-drive-import",
+  "oneSentence": "What Matter anchored, Water remakes—Ammon faces tide, depth, and loyalty as the second Creation Stone rises.",
+  "oneParagraph": "After Matter's revelations, the Stone of Water calls through reef and depth. Alliances strain, prophecy turns fluid, and the Greater War presses harder into mortal seas. Ammon must navigate loyalty and destiny as Proelum's waters refuse to stay still.",
+  "acts": [
+    {
+      "id": "act-i",
+      "title": "After the Tide",
+      "focus": "Aftermath of Matter, water omens, departure from safe shores"
+    },
+    {
+      "id": "act-ii",
+      "title": "Depths",
+      "focus": "Reef gate, claimants, fluid trials, friendship under pressure"
+    },
+    {
+      "id": "act-iii",
+      "title": "The Stone Answers",
+      "focus": "Water Stone claim, cost paid, bridge toward Fire"
+    }
+  ],
+  "regenGoals": [
+    "Import KDP meta + reviews before cut pass",
+    "Strengthen Water set pieces for Explore/VR",
+    "Keep continuation clarity from SoM lessons"
+  ],
+  "bestScenes": ["water-reef-gate"]
+}

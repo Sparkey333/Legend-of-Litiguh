@@ -1,9 +1,14 @@
 import Link from "next/link";
+import Image from "next/image";
 import { Hero } from "@/components/Hero";
-import { StoneMark } from "@/components/StoneMark";
 import { books } from "@/content/books";
 import { seriesBooks, trilogyMeta } from "@/content/series";
 import { exploreScenes } from "@/content/scenes";
+
+const coverFor: Record<string, string> = {
+  "stone-of-matter": "/art/covers/stone-of-matter.png",
+  "stone-of-water": "/art/covers/stone-of-water.png",
+};
 
 export default function HomePage() {
   const published = books;
@@ -31,19 +36,18 @@ export default function HomePage() {
               href={`/books/${book.slug}`}
               className="group block overflow-hidden rounded-xl border border-[var(--line)] bg-foam/60 transition hover:-translate-y-1 hover:shadow-[0_24px_60px_#1a171218]"
             >
-              <div
-                className="relative aspect-[16/9]"
-                style={{ background: book.coverGradient }}
-              >
-                <div className="absolute inset-0 flex items-end justify-between p-6">
-                  <StoneMark
-                    variant={book.slug.includes("water") ? "water" : "matter"}
-                    className="h-14 w-14"
-                  />
-                  <span className="rounded bg-ink/50 px-2 py-1 text-xs text-temple backdrop-blur">
-                    {book.seriesLabel}
-                  </span>
-                </div>
+              <div className="relative aspect-[16/10]">
+                <Image
+                  src={coverFor[book.slug]}
+                  alt={`${book.title} cover`}
+                  fill
+                  className="object-cover transition duration-500 group-hover:scale-[1.03]"
+                  sizes="(max-width:768px) 100vw, 50vw"
+                />
+                <div className="absolute inset-0 bg-gradient-to-t from-ink/50 to-transparent" />
+                <span className="absolute bottom-4 right-4 rounded bg-ink/50 px-2 py-1 text-xs text-temple backdrop-blur">
+                  {book.seriesLabel}
+                </span>
               </div>
               <div className="p-6">
                 <h3 className="font-display text-2xl text-ink group-hover:text-matter-deep">

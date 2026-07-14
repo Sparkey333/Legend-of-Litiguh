@@ -1,5 +1,6 @@
 "use client";
 
+import Image from "next/image";
 import { Canvas } from "@react-three/fiber";
 import {
   ContactShadows,
@@ -19,11 +20,11 @@ function SceneWorld({ scene }: { scene: ExploreScene }) {
         const r = 2.4;
         return {
           name,
-          position: [Math.cos(angle) * r, 0.4 + (i % 2) * 0.3, Math.sin(angle) * r] as [
-            number,
-            number,
-            number,
-          ],
+          position: [
+            Math.cos(angle) * r,
+            0.4 + (i % 2) * 0.3,
+            Math.sin(angle) * r,
+          ] as [number, number, number],
         };
       }),
     [scene.landmarks],
@@ -55,7 +56,10 @@ function SceneWorld({ scene }: { scene: ExploreScene }) {
         <group key={s.name} position={s.position}>
           <mesh castShadow>
             <boxGeometry args={[0.7, 1.2, 0.7]} />
-            <meshStandardMaterial color={scene.environment.accent} roughness={0.7} />
+            <meshStandardMaterial
+              color={scene.environment.accent}
+              roughness={0.7}
+            />
           </mesh>
           <Text
             position={[0, 1.1, 0]}
@@ -99,20 +103,45 @@ export function SceneExplorer({
             key={s.id}
             type="button"
             onClick={() => onSelect(s.id)}
-            className={`w-full rounded-lg border px-4 py-3 text-left text-sm transition ${
+            className={`w-full overflow-hidden rounded-lg border text-left text-sm transition ${
               s.id === scene.id
                 ? "border-water bg-water/10 text-ink"
                 : "border-[var(--line)] bg-foam/70 text-ink-soft hover:border-water/40"
             }`}
           >
-            <span className="block font-medium text-ink">{s.title}</span>
-            <span className="mt-1 block text-xs capitalize text-stone">
-              {s.vrReadiness.replace(/-/g, " ")}
-            </span>
+            {s.imageSrc ? (
+              <div className="relative h-16 w-full">
+                <Image
+                  src={s.imageSrc}
+                  alt=""
+                  fill
+                  className="object-cover"
+                  sizes="280px"
+                />
+              </div>
+            ) : null}
+            <div className="px-4 py-3">
+              <span className="block font-medium text-ink">{s.title}</span>
+              <span className="mt-1 block text-xs capitalize text-stone">
+                {s.vrReadiness.replace(/-/g, " ")}
+              </span>
+            </div>
           </button>
         ))}
       </aside>
       <div>
+        {scene.imageSrc ? (
+          <div className="relative mb-4 aspect-[21/9] overflow-hidden rounded-xl border border-[var(--line)]">
+            <Image
+              src={scene.imageSrc}
+              alt={scene.title}
+              fill
+              className="object-cover"
+              sizes="(max-width:1024px) 100vw, 70vw"
+              priority
+            />
+          </div>
+        ) : null}
         <div className="overflow-hidden rounded-xl border border-[var(--line)] bg-ink">
           <div className="h-[420px] w-full sm:h-[520px]">
             <Canvas camera={{ position: [5.5, 3.2, 5.5], fov: 45 }} shadows>

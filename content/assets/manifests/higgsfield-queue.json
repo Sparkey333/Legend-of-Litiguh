@@ -1,0 +1,48 @@
+{
+  "stampedAt": "2026-07-14T15:36:08.763Z",
+  "status": "queued-awaiting-key",
+  "setupUrl": "https://cloud.higgsfield.ai",
+  "hint": "Set HIGGSFIELD_API_KEY=KEY_ID:KEY_SECRET in .env.local then re-run npm run assets:higgs",
+  "queue": [
+    {
+      "id": "hf-som-cover-v2",
+      "outPath": "public/art/covers/stone-of-matter-hf.png",
+      "prompt": "Legend of Litiguh book cover, Stone of Matter, Cephas Island crimson sunset, white temple, Guardians on beach, amber creation stone, cinematic fantasy, no text"
+    },
+    {
+      "id": "hf-sow-cover-v2",
+      "outPath": "public/art/covers/stone-of-water-hf.png",
+      "prompt": "Legend of Litiguh book cover, Stone of Water, turquoise reef gateway, glowing blue creation stone, cinematic fantasy, no text"
+    },
+    {
+      "id": "hf-sof-cover",
+      "outPath": "public/art/covers/stone-of-fire-hf.png",
+      "prompt": "Legend of Litiguh book cover, Stone of Fire, ember cliffs and molten creation stone, night sky torn with heat, cinematic fantasy, no text"
+    },
+    {
+      "id": "hf-ch01-som",
+      "outPath": "public/art/chapters/som-c01-ships.png",
+      "prompt": "Fantasy chapter illustration, brothers on Cephas beach at dusk watching distant ships, Legend of Litiguh, painterly, no text"
+    },
+    {
+      "id": "hf-skybox-beach",
+      "outPath": "public/art/scenes/cephas-beach-skybox-hf.png",
+      "prompt": "Panoramic environment plate, Cephas tropical beach crimson sunset, white temple, Legend of Litiguh, no characters, no text"
+    },
+    {
+      "id": "hf-ammon",
+      "outPath": "public/art/ui/character-ammon-hf.png",
+      "prompt": "Character portrait Ammon, thoughtful young Guardian trainee, tropical fantasy, Legend of Litiguh, no text"
+    },
+    {
+      "id": "hf-mikael",
+      "outPath": "public/art/ui/character-mikael-hf.png",
+      "prompt": "Character portrait Mikael, Ammon's brother, determined Guardian trainee, Legend of Litiguh, no text"
+    },
+    {
+      "id": "hf-fire-hearth",
+      "outPath": "public/art/scenes/hidden-hearth-hf.png",
+      "prompt": "Hidden hearth cave with Stone of Fire on basalt plinth, ember light, Legend of Litiguh environment, no text"
+    }
+  ]
+}

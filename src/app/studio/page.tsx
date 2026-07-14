@@ -36,12 +36,41 @@ export default function StudioPage() {
           Feedback directives
         </Link>
         <Link
+          href="/assets"
+          className="rounded-md border border-[var(--line)] px-4 py-2"
+        >
+          Asset library
+        </Link>
+        <Link
           href="/intake"
           className="rounded-md border border-[var(--line)] px-4 py-2"
         >
           Manuscript intake
         </Link>
       </div>
+
+      <section className="mt-10 grid gap-4 md:grid-cols-3">
+        <div className="rounded-lg border border-[var(--line)] bg-foam/70 p-5">
+          <h2 className="font-display text-lg text-ink">Snowflake maps</h2>
+          <p className="mt-2 text-sm text-ink-soft">
+            SoM / SoW / SoF / series under{" "}
+            <code>content/planning/snowflake/</code>
+          </p>
+        </div>
+        <div className="rounded-lg border border-[var(--line)] bg-foam/70 p-5">
+          <h2 className="font-display text-lg text-ink">Regen briefs</h2>
+          <p className="mt-2 text-sm text-ink-soft">
+            Shorten + clarify plans in <code>content/writing/regen/</code>
+          </p>
+        </div>
+        <div className="rounded-lg border border-[var(--line)] bg-foam/70 p-5">
+          <h2 className="font-display text-lg text-ink">Book 3 drafts</h2>
+          <p className="mt-2 text-sm text-ink-soft">
+            Act tables + chapter stubs in{" "}
+            <code>content/manuscripts/sof/</code> — c04 furnace seed started
+          </p>
+        </div>
+      </section>
 
       <section className="mt-14 rounded-xl border border-fire/30 bg-[color-mix(in_oklab,var(--fire)_8%,var(--foam))] p-8">
         <p className="text-xs uppercase tracking-wider text-fire">Book 3</p>

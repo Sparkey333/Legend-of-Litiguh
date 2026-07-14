@@ -1,0 +1,26 @@
+{
+  "generatedAt": "2026-07-14",
+  "stored": [
+    "public/art/covers/stone-of-matter.png",
+    "public/art/covers/stone-of-water.png",
+    "public/art/scenes/cephas-beach-assault.png",
+    "public/art/scenes/temple-interior.png",
+    "public/art/scenes/training-antigrav.png",
+    "public/art/scenes/dream-titans.png",
+    "public/art/scenes/water-reef-gate.png",
+    "public/art/stones/matter.png",
+    "public/art/stones/water.png",
+    "public/art/stones/fire.png",
+    "public/art/ui/hero-cephas.png",
+    "public/art/ui/app-icon.png"
+  ],
+  "mirrors": [
+    "Downloads/assets/",
+    "/opt/cursor/artifacts/litiguh-assets/"
+  ],
+  "higgsfield": {
+    "status": "queued-until-key",
+    "command": "npm run assets:higgs",
+    "setupUrl": "https://cloud.higgsfield.ai"
+  }
+}
