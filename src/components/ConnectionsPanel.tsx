@@ -34,6 +34,29 @@ export type StatusPayload = {
   };
 };
 
+function StepWithLinks({ text }: { text: string }) {
+  const parts = text.split(/(https?:\/\/[^\s]+)/g);
+  return (
+    <>
+      {parts.map((part, i) =>
+        part.startsWith("http") ? (
+          <a
+            key={`${part}-${i}`}
+            href={part.replace(/[),.;]+$/, "")}
+            target="_blank"
+            rel="noreferrer"
+            className="break-all text-water-deep underline-offset-2 hover:underline"
+          >
+            {part.replace(/[),.;]+$/, "")}
+          </a>
+        ) : (
+          <span key={`${part}-${i}`}>{part}</span>
+        ),
+      )}
+    </>
+  );
+}
+
 export function ConnectionsPanel({ initial }: { initial: StatusPayload }) {
   const [data, setData] = useState(initial);
   const [syncLog, setSyncLog] = useState<string>("");
@@ -236,13 +259,15 @@ export function ConnectionsPanel({ initial }: { initial: StatusPayload }) {
             {p.baseUrl ? (
               <p className="mt-3 text-xs text-stone">Base URL: {p.baseUrl}</p>
             ) : null}
-            <details className="mt-3">
+            <details className="mt-3" open={!p.ready}>
               <summary className="cursor-pointer text-xs text-stone">
-                Manual setup
+                Manual setup steps
               </summary>
-              <ol className="mt-2 list-decimal space-y-1 pl-5 text-xs text-ink-soft">
+              <ol className="mt-2 list-decimal space-y-2 pl-5 text-xs text-ink-soft">
                 {p.manualSteps.map((s) => (
-                  <li key={s}>{s}</li>
+                  <li key={s}>
+                    <StepWithLinks text={s} />
+                  </li>
                 ))}
               </ol>
             </details>

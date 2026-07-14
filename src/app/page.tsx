@@ -1,6 +1,7 @@
 import Link from "next/link";
 import Image from "next/image";
 import { Hero } from "@/components/Hero";
+import { MacDownloadPanel } from "@/components/SetupGuide";
 import { books } from "@/content/books";
 import { seriesBooks, trilogyMeta } from "@/content/series";
 import { exploreScenes } from "@/content/scenes";
@@ -107,6 +108,116 @@ export default function HomePage() {
             ))}
           </ol>
         </div>
+      </section>
+
+      <section className="section-shell py-20">
+        <p className="text-sm uppercase tracking-[0.2em] text-stone">
+          Keys · forge · Mac DMG
+        </p>
+        <h2 className="mt-2 font-display text-3xl text-ink sm:text-4xl">
+          Regen with clear steps
+        </h2>
+        <p className="mt-3 max-w-2xl text-ink-soft">
+          Higgsfield and other provider consoles, Google Drive OAuth, and the
+          Mac Studio download/open flow — in the app and as standalone HTML.
+        </p>
+        <div className="mt-6 flex flex-wrap gap-3 text-sm">
+          <Link
+            href="/setup"
+            className="rounded-md bg-matter-deep px-4 py-2 text-temple"
+          >
+            Open setup guide
+          </Link>
+          <a
+            href="/setup.html"
+            className="rounded-md border border-[var(--line)] px-4 py-2"
+          >
+            Open HTML guide
+          </a>
+          <Link
+            href="/connections"
+            className="rounded-md border border-water/40 px-4 py-2 text-water-deep"
+          >
+            Connections status
+          </Link>
+          <Link
+            href="/assets/forge"
+            className="rounded-md border border-[var(--line)] px-4 py-2"
+          >
+            Asset forge
+          </Link>
+        </div>
+        <div className="mt-8 max-w-3xl">
+          <MacDownloadPanel compact />
+        </div>
+        <ul className="mt-6 grid gap-2 text-sm text-ink-soft sm:grid-cols-2">
+          <li>
+            Higgsfield:{" "}
+            <a
+              className="text-water-deep underline-offset-2 hover:underline"
+              href="https://cloud.higgsfield.ai"
+              target="_blank"
+              rel="noreferrer"
+            >
+              cloud.higgsfield.ai
+            </a>
+          </li>
+          <li>
+            OpenAI:{" "}
+            <a
+              className="text-water-deep underline-offset-2 hover:underline"
+              href="https://platform.openai.com/api-keys"
+              target="_blank"
+              rel="noreferrer"
+            >
+              platform.openai.com/api-keys
+            </a>
+          </li>
+          <li>
+            fal.ai:{" "}
+            <a
+              className="text-water-deep underline-offset-2 hover:underline"
+              href="https://fal.ai/dashboard/keys"
+              target="_blank"
+              rel="noreferrer"
+            >
+              fal.ai/dashboard/keys
+            </a>
+          </li>
+          <li>
+            Replicate:{" "}
+            <a
+              className="text-water-deep underline-offset-2 hover:underline"
+              href="https://replicate.com/account/api-tokens"
+              target="_blank"
+              rel="noreferrer"
+            >
+              replicate.com/account/api-tokens
+            </a>
+          </li>
+          <li>
+            Google credentials:{" "}
+            <a
+              className="text-water-deep underline-offset-2 hover:underline"
+              href="https://console.cloud.google.com/apis/credentials"
+              target="_blank"
+              rel="noreferrer"
+            >
+              console.cloud.google.com/apis/credentials
+            </a>
+          </li>
+          <li>
+            Litiguh Drive:{" "}
+            <a
+              className="text-water-deep underline-offset-2 hover:underline"
+              href="https://drive.google.com/drive/folders/1n-qs33OhjlytqqPyoQMluXfhJ7b_EUpX"
+              target="_blank"
+              rel="noreferrer"
+            >
+              shared folder
+            </a>
+          </li>
+        </ul>
       </section>
 
       <section className="section-shell py-20">

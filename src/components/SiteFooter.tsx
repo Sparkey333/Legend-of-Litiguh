@@ -29,6 +29,12 @@ export function SiteFooter() {
           <p className="mb-2 font-medium text-sun-soft">Studio</p>
           <ul className="space-y-1 text-temple/80">
             <li>
+              <Link href="/setup">Setup &amp; regen keys</Link>
+            </li>
+            <li>
+              <a href="/setup.html">HTML setup guide</a>
+            </li>
+            <li>
               <Link href="/explore">3D / VR Explore</Link>
             </li>
             <li>
@@ -39,6 +45,11 @@ export function SiteFooter() {
             </li>
             <li>
               <Link href="/intake">Drive & uploads</Link>
+            </li>
+            <li>
+              <a href="/downloads/Legend-of-Litiguh-Studio-macOS.dmg" download>
+                Mac Studio DMG
+              </a>
             </li>
           </ul>
         </div>

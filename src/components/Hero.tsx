@@ -3,9 +3,26 @@
 import Link from "next/link";
 import Image from "next/image";
 import { motion } from "framer-motion";
+import { useState } from "react";
 import { StoneMark } from "@/components/StoneMark";
+import { DMG_PATHS } from "@/content/setup-guide";
 
 export function Hero() {
+  const [openHint, setOpenHint] = useState(false);
+
+  function downloadAndOpen(href: string, filename: string) {
+    const a = document.createElement("a");
+    a.href = href;
+    a.download = filename;
+    document.body.appendChild(a);
+    a.click();
+    a.remove();
+    window.setTimeout(() => {
+      window.open(href, "_blank", "noopener,noreferrer");
+      setOpenHint(true);
+    }, 450);
+  }
+
   return (
     <section className="relative min-h-[calc(100svh-4.5rem)] overflow-hidden">
       <Image
@@ -23,7 +40,7 @@ export function Hero() {
             "linear-gradient(105deg, rgba(250,247,241,0.92) 0%, rgba(247,236,220,0.78) 42%, rgba(126,184,192,0.35) 100%)",
         }}
       />
-      <div className="section-shell relative z-10 flex min-h-[calc(100svh-4.5rem)] flex-col justify-end pb-16 pt-20 sm:justify-center sm:pb-24">
+      <div className="section-shell relative z-10 flex min-h-[calc(100svh-4.5rem)] flex-col justify-end pb-10 pt-20 sm:justify-center sm:pb-16">
         <motion.div
           initial={{ opacity: 0, y: 24 }}
           animate={{ opacity: 1, y: 0 }}
@@ -62,38 +79,66 @@ export function Hero() {
             >
               Stone of Matter
             </Link>
-            <a
-              href="/downloads/Legend-of-Litiguh-Studio-macOS.dmg"
+            <button
+              type="button"
+              onClick={() =>
+                downloadAndOpen(DMG_PATHS.default, DMG_PATHS.filename)
+              }
               className="rounded-md bg-ink px-5 py-3 text-sm font-medium text-temple transition hover:bg-matter-deep"
-              download
             >
-              Download for Mac
-            </a>
+              Download & open Mac DMG
+            </button>
+            <Link
+              href="/setup"
+              className="rounded-md border border-ink/20 bg-foam/70 px-5 py-3 text-sm font-medium text-ink backdrop-blur transition hover:bg-foam"
+            >
+              Setup & keys
+            </Link>
             <Link
               href="/explore"
               className="rounded-md border border-ink/20 bg-foam/70 px-5 py-3 text-sm font-medium text-ink backdrop-blur transition hover:bg-foam"
             >
               Explore in 3D
             </Link>
-            <Link
-              href="/studio"
-              className="rounded-md border border-water/30 bg-water/10 px-5 py-3 text-sm font-medium text-water-deep transition hover:bg-water/20"
-            >
-              Open Studio
-            </Link>
           </div>
-          <p className="mt-3 text-xs text-ink-soft">
-            Mac DMG refreshed with art + writing desks — also in project{" "}
-            <code>Downloads/</code>. Intel:{" "}
-            <a
-              className="underline underline-offset-2 hover:text-ink"
-              href="/downloads/Legend-of-Litiguh-Studio-macOS-x64.dmg"
-              download
-            >
-              x64 DMG
-            </a>
-            .
-          </p>
+          {openHint ? (
+            <ol className="mt-4 list-decimal space-y-1 pl-5 text-sm text-ink-soft">
+              <li>
+                Find <code>{DMG_PATHS.filename}</code> in Downloads.
+              </li>
+              <li>Control-click (Right-click) → Open → Open.</li>
+              <li>
+                Mount, then open Legend of Litiguh Studio.app the same way if
+                prompted.
+              </li>
+            </ol>
+          ) : (
+            <p className="mt-3 text-xs text-ink-soft">
+              Refreshed Studio DMG — after download, Control-click → Open
+              (unsigned). Setup URLs:{" "}
+              <Link className="underline underline-offset-2" href="/setup">
+                /setup
+              </Link>{" "}
+              ·{" "}
+              <a className="underline underline-offset-2" href="/setup.html">
+                /setup.html
+              </a>
+              . Intel:{" "}
+              <button
+                type="button"
+                className="underline underline-offset-2"
+                onClick={() =>
+                  downloadAndOpen(
+                    DMG_PATHS.x64,
+                    "Legend-of-Litiguh-Studio-macOS-x64.dmg",
+                  )
+                }
+              >
+                x64 DMG
+              </button>
+              .
+            </p>
+          )}
         </motion.div>
 
         <motion.div

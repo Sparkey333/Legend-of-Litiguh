@@ -4,6 +4,7 @@ import { StoneMark } from "@/components/StoneMark";
 const links = [
   { href: "/series", label: "Series" },
   { href: "/studio", label: "Studio" },
+  { href: "/setup", label: "Setup" },
   { href: "/feedback", label: "Feedback" },
   { href: "/adaptations", label: "Adaptations" },
   { href: "/explore", label: "Explore" },

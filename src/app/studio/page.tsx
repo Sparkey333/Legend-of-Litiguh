@@ -18,6 +18,18 @@ export default function StudioPage() {
 
       <div className="mt-8 flex flex-wrap gap-3 text-sm">
         <Link
+          href="/setup"
+          className="rounded-md bg-ink px-4 py-2 text-temple"
+        >
+          Setup & keys guide
+        </Link>
+        <a
+          href="/setup.html"
+          className="rounded-md border border-[var(--line)] px-4 py-2"
+        >
+          HTML setup
+        </a>
+        <Link
           href="/books/stone-of-matter"
           className="rounded-md bg-matter-deep px-4 py-2 text-temple"
         >
@@ -36,10 +48,10 @@ export default function StudioPage() {
           Feedback directives
         </Link>
         <Link
-          href="/assets"
-          className="rounded-md border border-[var(--line)] px-4 py-2"
+          href="/assets/forge"
+          className="rounded-md border border-water/40 px-4 py-2 text-water-deep"
         >
-          Asset library
+          Asset forge
         </Link>
         <Link
           href="/intake"
