@@ -9,7 +9,7 @@ import {
   OrbitControls,
   Text,
 } from "@react-three/drei";
-import { Suspense, useMemo } from "react";
+import { Suspense, useMemo, useState } from "react";
 import type { ExploreScene } from "@/content/scenes";
 
 function SceneWorld({ scene }: { scene: ExploreScene }) {
@@ -95,6 +95,10 @@ export function SceneExplorer({
   scenes: ExploreScene[];
   onSelect: (id: string) => void;
 }) {
+  const [useAlt, setUseAlt] = useState(false);
+  const plate =
+    useAlt && scene.imageAltSrc ? scene.imageAltSrc : scene.imageSrc;
+
   return (
     <div className="grid gap-6 lg:grid-cols-[280px_1fr]">
       <aside className="space-y-2">
@@ -102,7 +106,10 @@ export function SceneExplorer({
           <button
             key={s.id}
             type="button"
-            onClick={() => onSelect(s.id)}
+            onClick={() => {
+              onSelect(s.id);
+              setUseAlt(false);
+            }}
             className={`w-full overflow-hidden rounded-lg border text-left text-sm transition ${
               s.id === scene.id
                 ? "border-water bg-water/10 text-ink"
@@ -124,22 +131,45 @@ export function SceneExplorer({
               <span className="block font-medium text-ink">{s.title}</span>
               <span className="mt-1 block text-xs capitalize text-stone">
                 {s.vrReadiness.replace(/-/g, " ")}
+                {s.imageAltSrc ? " · alt available" : ""}
               </span>
             </div>
           </button>
         ))}
       </aside>
       <div>
-        {scene.imageSrc ? (
+        {plate ? (
           <div className="relative mb-4 aspect-[21/9] overflow-hidden rounded-xl border border-[var(--line)]">
             <Image
-              src={scene.imageSrc}
+              src={plate}
               alt={scene.title}
               fill
               className="object-cover"
               sizes="(max-width:1024px) 100vw, 70vw"
               priority
             />
+            {scene.imageAltSrc ? (
+              <div className="absolute bottom-3 right-3 flex gap-2">
+                <button
+                  type="button"
+                  onClick={() => setUseAlt(false)}
+                  className={`rounded-full px-3 py-1 text-xs backdrop-blur ${
+                    !useAlt ? "bg-ink text-temple" : "bg-foam/80 text-ink"
+                  }`}
+                >
+                  Primary
+                </button>
+                <button
+                  type="button"
+                  onClick={() => setUseAlt(true)}
+                  className={`rounded-full px-3 py-1 text-xs backdrop-blur ${
+                    useAlt ? "bg-ink text-temple" : "bg-foam/80 text-ink"
+                  }`}
+                >
+                  Alternative
+                </button>
+              </div>
+            ) : null}
           </div>
         ) : null}
         <div className="overflow-hidden rounded-xl border border-[var(--line)] bg-ink">
@@ -156,7 +186,7 @@ export function SceneExplorer({
           <p className="mt-2 text-sm text-ink-soft">{scene.excerptCue}</p>
           <p className="mt-3 text-sm text-ink-soft">{scene.whyBest}</p>
           <p className="mt-4 text-xs text-stone">
-            Higgsfield prompt seed — generate skybox / key art from Assets:
+            Higgsfield / multi-provider prompt seed:
           </p>
           <p className="mt-1 text-xs leading-relaxed text-ink-soft">
             {scene.higgsfieldPrompt}

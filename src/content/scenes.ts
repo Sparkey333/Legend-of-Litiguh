@@ -1,10 +1,11 @@
 export type ExploreScene = {
   id: string;
-  book: "stone-of-matter" | "stone-of-water";
+  book: "stone-of-matter" | "stone-of-water" | "stone-of-fire";
   title: string;
   excerptCue: string;
   whyBest: string;
   imageSrc?: string;
+  imageAltSrc?: string;
   environment: {
     sky: string;
     ground: string;
@@ -26,6 +27,7 @@ export const exploreScenes: ExploreScene[] = [
     whyBest:
       "Most cited cinematic set piece; perfect first VR/3D diorama and trailer image.",
     imageSrc: "/art/scenes/cephas-beach-assault.png",
+    imageAltSrc: "/art/scenes/cephas-beach-assault-alt.png",
     environment: {
       sky: "#c45c3a",
       ground: "#c4a574",
@@ -44,6 +46,7 @@ export const exploreScenes: ExploreScene[] = [
     excerptCue: "Ghostly white structure; doors fall open onto a bright void.",
     whyBest: "Spiritual architecture; strong contrast to beach chaos.",
     imageSrc: "/art/scenes/temple-interior.png",
+    imageAltSrc: "/art/scenes/temple-interior-alt.png",
     environment: {
       sky: "#e8f0f2",
       ground: "#d9d2c5",
@@ -63,6 +66,7 @@ export const exploreScenes: ExploreScene[] = [
     whyBest:
       "Shows Litiguh’s genre blend; unique gameplay/VR locomotion sandbox.",
     imageSrc: "/art/scenes/training-antigrav.png",
+    imageAltSrc: "/art/scenes/training-antigrav-alt.png",
     environment: {
       sky: "#1a2a3a",
       ground: "#2a3a4a",
@@ -81,6 +85,7 @@ export const exploreScenes: ExploreScene[] = [
     excerptCue: "Spiritual titans war over Creation Stones above the infant world.",
     whyBest: "Cosmic scale contrast to island intimacy; anime & VR dream mode.",
     imageSrc: "/art/scenes/dream-titans.png",
+    imageAltSrc: "/art/scenes/dream-titans-alt.png",
     environment: {
       sky: "#0b1020",
       ground: "#1a1530",
@@ -100,6 +105,7 @@ export const exploreScenes: ExploreScene[] = [
       "Working scene until Drive manuscript confirms canonical Water locus.",
     whyBest: "Book 2 signature biome for palette shift Matter→Water.",
     imageSrc: "/art/scenes/water-reef-gate.png",
+    imageAltSrc: "/art/scenes/water-reef-gate-alt.png",
     environment: {
       sky: "#7ec8d8",
       ground: "#1a5a5a",
@@ -110,5 +116,26 @@ export const exploreScenes: ExploreScene[] = [
     vrReadiness: "prototype",
     higgsfieldPrompt:
       "Underwater fantasy reef gateway, turquoise shafts of light, ancient stone plinth holding a glowing blue creation stone, serene and dangerous, Legend of Litiguh",
+  },
+  {
+    id: "hidden-hearth",
+    book: "stone-of-fire",
+    title: "Hidden Hearth — Stone of Fire",
+    excerptCue:
+      "Ash memory on the tide leads inland to an ember chamber where Fire remembers.",
+    whyBest:
+      "Book 3 signature biome; first Fire Explore plate and forge-trailer image.",
+    imageSrc: "/art/scenes/hidden-hearth.png",
+    imageAltSrc: "/art/scenes/hidden-hearth-alt.png",
+    environment: {
+      sky: "#2a1210",
+      ground: "#3a1a12",
+      accent: "#e8783a",
+      fog: "#40100844",
+    },
+    landmarks: ["Anvil altar", "Ember vents", "Molten stone"],
+    vrReadiness: "prototype",
+    higgsfieldPrompt:
+      "Underground volcanic forge chamber, ember cliffs, molten orange creation stone on stone anvil, ash drifting in humid air, Legend of Litiguh cinematic environment plate, no characters, no text",
   },
 ];

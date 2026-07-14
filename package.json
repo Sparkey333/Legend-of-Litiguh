@@ -1,6 +1,6 @@
 {
   "name": "legend-of-litiguh",
-  "version": "0.2.0",
+  "version": "0.3.0",
   "private": true,
   "main": "desktop/main.cjs",
   "scripts": {
@@ -12,6 +12,7 @@
     "desktop": "electron .",
     "build:mac-dmg": "bash scripts/build-mac-dmg.sh",
     "assets:higgs": "node scripts/assets-higgs.js",
+    "assets:generate": "node scripts/assets-generate.js",
     "organize:writing": "node scripts/organize-writing.js"
   },
   "dependencies": {

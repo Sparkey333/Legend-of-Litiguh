@@ -1,0 +1,39 @@
+{
+  "phase": 2,
+  "updatedAt": "2026-07-14",
+  "defaults": {
+    "cover-som": "cover-som",
+    "cover-sow": "cover-sow",
+    "cover-sof": "cover-sof",
+    "scene-cephas-beach-assault": "scene-beach",
+    "scene-temple-interior": "scene-temple",
+    "scene-training-antigrav": "scene-antigrav",
+    "scene-dream-titans": "scene-titans",
+    "scene-water-reef-gate": "scene-reef",
+    "scene-hidden-hearth": "scene-hearth",
+    "ui-hero": "ui-hero",
+    "ui-icon": "ui-icon",
+    "char-ammon": "char-ammon",
+    "char-mikael": "char-mikael",
+    "char-guardian": "char-guardian",
+    "chapter-ships": "chapter-ships"
+  },
+  "reviewCandidates": {
+    "cover-som": ["cover-som-upgrade", "cover-som-alt-dawn", "cover-som-alt-mythic"],
+    "cover-sow": ["cover-sow-upgrade", "cover-sow-alt-storm"],
+    "cover-sof": ["cover-sof-upgrade", "cover-sof-alt-forge"],
+    "scene-beach": ["scene-beach-alt"],
+    "scene-hearth": ["scene-hearth-alt"],
+    "scene-antigrav": ["scene-antigrav-alt"],
+    "char-mikael": ["char-mikael-alt"],
+    "char-guardian": ["char-guardian-alt"],
+    "chapter-ships": ["chapter-ships-alt"]
+  },
+  "providerSlots": {
+    "higgsfield": ["hf-som-cover-v2", "hf-sow-cover-v2", "hf-sof-cover", "hf-beach-skybox", "hf-ammon", "hf-mikael"],
+    "openai": ["oai-som-alt"],
+    "fal": ["fal-reef-skybox"],
+    "replicate": ["rep-titans"]
+  },
+  "notes": "Primaries stay stable for UI defaults. Flip defaults to reviewCandidates after Studio review. Higgsfield/OpenAI/fal/Replicate outputs register after npm run assets:generate."
+}

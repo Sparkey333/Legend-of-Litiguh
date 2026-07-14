@@ -133,17 +133,60 @@ export const connectionProfiles: ConnectionProfile[] = [
       "Sign in at https://cloud.higgsfield.ai",
       "Create an API key pair and set HIGGSFIELD_API_KEY=KEY_ID:KEY_SECRET",
       "Optional MCP: https://higgsfield.ai/mcp",
-      "Test from /assets",
+      "Test from /assets/forge (provider: Higgsfield)",
+      "Batch queue: npm run assets:generate -- --provider=higgsfield",
     ],
     baseUrlEnv: "HIGGSFIELD_BASE_URL",
     defaultBaseUrl: "https://api.higgsfield.ai",
+  },
+  {
+    id: "fal",
+    name: "fal.ai",
+    category: "assets",
+    mode: "byok",
+    summary: "Fast Flux/SDXL alternatives for Explore skyboxes and cover alts.",
+    docsUrl: "https://fal.ai/dashboard/keys",
+    keys: [
+      {
+        env: "FAL_KEY",
+        label: "API key",
+        setupUrl: "https://fal.ai/dashboard/keys",
+        secret: true,
+      },
+    ],
+    manualSteps: [
+      "Create a key at https://fal.ai/dashboard/keys",
+      "Set FAL_KEY in .env.local",
+      "Run npm run assets:generate -- --provider=fal",
+    ],
+  },
+  {
+    id: "replicate",
+    name: "Replicate",
+    category: "assets",
+    mode: "byok",
+    summary: "Model marketplace alts (Flux Schnell etc.) for scene upgrades.",
+    docsUrl: "https://replicate.com/account/api-tokens",
+    keys: [
+      {
+        env: "REPLICATE_API_TOKEN",
+        label: "API token",
+        setupUrl: "https://replicate.com/account/api-tokens",
+        secret: true,
+      },
+    ],
+    manualSteps: [
+      "Create a token at https://replicate.com/account/api-tokens",
+      "Set REPLICATE_API_TOKEN",
+      "Run npm run assets:generate -- --provider=replicate",
+    ],
   },
   {
     id: "openai",
     name: "OpenAI",
     category: "llm",
     mode: "byok",
-    summary: "BYOK for manuscript regen, shortening, and screenplay alignment.",
+    summary: "BYOK for manuscript regen and Image API cover alternatives.",
     docsUrl: "https://platform.openai.com/api-keys",
     keys: [
       {
@@ -156,6 +199,7 @@ export const connectionProfiles: ConnectionProfile[] = [
     manualSteps: [
       "Create a key at https://platform.openai.com/api-keys",
       "Paste into .env.local as OPENAI_API_KEY",
+      "Images: npm run assets:generate -- --provider=openai",
       "Or attach via Vercel AI Gateway BYOK: https://vercel.com/docs/ai-gateway/byok",
     ],
     baseUrlEnv: "OPENAI_BASE_URL",

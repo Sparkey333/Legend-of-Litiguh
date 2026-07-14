@@ -9,6 +9,7 @@ import { exploreScenes } from "@/content/scenes";
 const coverFor: Record<string, string> = {
   "stone-of-matter": "/art/covers/stone-of-matter.png",
   "stone-of-water": "/art/covers/stone-of-water.png",
+  "stone-of-fire": "/art/covers/stone-of-fire.png",
 };
 
 export function generateStaticParams() {
@@ -26,7 +27,11 @@ export default async function BookPage({
 
   const bookReviews = reviews.filter((r) => r.book === slug);
   const scenes = exploreScenes.filter((s) => s.book === slug);
-  const variant = slug.includes("water") ? "water" : "matter";
+  const variant = slug.includes("water")
+    ? "water"
+    : slug.includes("fire")
+      ? "fire"
+      : "matter";
   const cover = coverFor[slug];
 
   return (
