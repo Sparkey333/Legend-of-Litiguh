@@ -14,6 +14,7 @@ Official studio + landing site for **B. L. Barkey**’s epic fantasy series *Leg
 | `/adaptations` | Prose ↔ audio ↔ screenplay ↔ film/TV ↔ manga/anime ↔ 3D/VR notes |
 | `/explore` | Three.js scene prototypes of best set pieces |
 | `/assets` | Higgsfield AI generate/tweak panel |
+| `/connections` | BYOK + Google OAuth profile (setup URL per key) |
 | `/intake` | Drive vs repo upload guidance |
 
 ## Quick start
@@ -24,17 +25,41 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Optional: set `HIGGSFIELD_API_KEY` (`KEY_ID:KEY_SECRET`) for live asset generation.
+Open **http://localhost:3000/connections** — every provider lists a working console URL and manual steps (Hermes-style profile).
 
-## Google Drive
+## Connections / BYOK
+
+`.env.example` documents:
+
+- **Google Drive** OAuth (+ optional Prism folder ID)
+- **Higgsfield** (assets)
+- **OpenAI / Anthropic / Gemini / OpenRouter** (BYOK LLMs)
+- **Vercel AI Gateway** (OIDC or team BYOK)
+- **Firecrawl** (Amazon listing ingest)
+- **Amazon KDP** ASINs/URLs (manual)
+
+## Google Drive → local / repo
 
 Folder: [Litiguh Drive](https://drive.google.com/drive/folders/1n-qs33OhjlytqqPyoQMluXfhJ7b_EUpX)
 
-This environment cannot sign into Google Drive. **Upload manuscripts, covers, chapter art, screenplay, KDP screenshots, and review exports into `content/` and `public/art/`** (see `/intake`). Keep huge audiobook masters on Drive if needed; a chapter timestamp index in-repo is enough to start.
+1. Enable Drive API + create OAuth client ([credentials](https://console.cloud.google.com/apis/credentials))
+2. Set `GOOGLE_CLIENT_ID` / `GOOGLE_CLIENT_SECRET` in `.env.local`
+3. Visit `/connections` → **Connect Google Drive** → paste `GOOGLE_REFRESH_TOKEN`
+4. When ready, set `GOOGLE_DRIVE_PRISM_FOLDER_ID` to your Prism subtree
+5. Sync:
+
+```bash
+npm run sync:drive          # prefers Prism if set
+npm run sync:drive -- --root
+```
+
+Files land in `content/drive-mirror/` (gitignored bulk). Curate into `content/manuscripts/`, `content/feedback/`, and `public/art/` before committing.
+
+Without credentials, public `gdown` returns **401** on this private folder — OAuth/SA is required.
 
 ## Stack
 
-Next.js (App Router) · Tailwind · Framer Motion · React Three Fiber · Higgsfield API route
+Next.js (App Router) · Tailwind · Framer Motion · React Three Fiber · Google APIs · Higgsfield
 
 ## Author
 

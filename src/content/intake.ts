@@ -1,9 +1,15 @@
 export const intakeGuide = {
   driveStatus:
-    "The shared Google Drive folder requires Google sign-in. This cloud agent cannot read it directly. Upload key exports into the repo (or make a public/anyone-with-link mirror of selected folders) to unlock manuscript-aware regen.",
+    "Connect Google via /connections (OAuth) or a service account, then sync into content/drive-mirror/. Without credentials the folder stays private—manual uploads still work. Set GOOGLE_DRIVE_PRISM_FOLDER_ID when you point us at Prism files.",
   driveUrl:
     "https://drive.google.com/drive/folders/1n-qs33OhjlytqqPyoQMluXfhJ7b_EUpX",
+  connectionsPath: "/connections",
+  syncCommand: "npm run sync:drive",
   preferUploadHere: [
+    {
+      path: "content/drive-mirror/",
+      why: "Automatic Google sync target (gitignored bulk; curate from here)",
+    },
     {
       path: "content/manuscripts/som/prose/",
       why: "SoM full manuscript (DOCX/MD/PDF) for shortening passes",
@@ -47,6 +53,13 @@ export const intakeGuide = {
     "Images theme the UI accurately (icons, heroes, Explore textures)",
     "Reviews become structured revision directives, not guesses",
     "Screenplay ↔ prose alignment can be automated chapter-by-chapter",
+  ],
+  howWeDownload: [
+    "Preferred: OAuth at /connections → paste GOOGLE_REFRESH_TOKEN → Sync (or npm run sync:drive)",
+    "Alt: service account JSON + share the Drive folder with the SA email",
+    "Prism: set GOOGLE_DRIVE_PRISM_FOLDER_ID then Sync Prism (CLI prefers Prism when set)",
+    "gdown only works if the folder is public; yours returned 401 without auth",
+    "After sync, copy curated files into manuscripts/feedback/art paths for commits",
   ],
 };
 

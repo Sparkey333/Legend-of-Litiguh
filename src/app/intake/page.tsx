@@ -10,14 +10,34 @@ export default function IntakePage() {
       </p>
       <h1 className="mt-2 font-display text-4xl text-ink">Content intake</h1>
       <p className="mt-3 max-w-2xl text-ink-soft">{intakeGuide.driveStatus}</p>
-      <a
-        href={intakeGuide.driveUrl}
-        target="_blank"
-        rel="noreferrer"
-        className="mt-4 inline-block text-sm text-water-deep underline-offset-4 hover:underline"
-      >
-        Open Google Drive folder →
-      </a>
+      <div className="mt-4 flex flex-wrap gap-3 text-sm">
+        <a
+          href={intakeGuide.driveUrl}
+          target="_blank"
+          rel="noreferrer"
+          className="text-water-deep underline-offset-4 hover:underline"
+        >
+          Open Google Drive folder →
+        </a>
+        <a
+          href={intakeGuide.connectionsPath}
+          className="rounded-md bg-matter-deep px-3 py-1.5 text-temple"
+        >
+          Open Connections
+        </a>
+        <code className="rounded bg-sand/70 px-2 py-1.5 text-xs">
+          {intakeGuide.syncCommand}
+        </code>
+      </div>
+
+      <section className="mt-10 rounded-lg border border-water/30 bg-water/5 p-6">
+        <h2 className="font-display text-xl text-ink">How we download</h2>
+        <ol className="mt-3 list-decimal space-y-2 pl-5 text-sm text-ink-soft">
+          {intakeGuide.howWeDownload.map((step) => (
+            <li key={step}>{step}</li>
+          ))}
+        </ol>
+      </section>
 
       <section className="mt-12">
         <h2 className="font-display text-2xl text-ink">

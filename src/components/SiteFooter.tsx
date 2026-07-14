@@ -35,6 +35,9 @@ export function SiteFooter() {
               <Link href="/assets">Higgsfield Assets</Link>
             </li>
             <li>
+              <Link href="/connections">Connections / BYOK</Link>
+            </li>
+            <li>
               <Link href="/intake">Drive & uploads</Link>
             </li>
           </ul>

@@ -47,3 +47,12 @@ content/manuscripts/**/*.pdf
 content/manuscripts/**/*.mp3
 content/manuscripts/**/*.m4a
 content/manuscripts/**/*.wav
+
+# Google Drive mirror (synced locally; curate before committing)
+content/drive-mirror/**
+!content/drive-mirror/.gitkeep
+!content/drive-mirror/README.md
+
+# Google OAuth token dumps
+.credentials/
+**/google-token.json
