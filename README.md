@@ -16,6 +16,7 @@ Official studio + landing site for **B. L. Barkey**’s epic fantasy series *Leg
 | `/assets` | Higgsfield AI generate/tweak panel |
 | `/connections` | BYOK + Google OAuth profile (setup URL per key) |
 | `/intake` | Drive vs repo upload guidance |
+| `/downloads/*.dmg` | macOS Studio installer (after `npm run build:mac-dmg`) |
 
 ## Quick start
 
@@ -57,9 +58,25 @@ Files land in `content/drive-mirror/` (gitignored bulk). Curate into `content/ma
 
 Without credentials, public `gdown` returns **401** on this private folder — OAuth/SA is required.
 
+## macOS desktop app
+
+```bash
+npm run build:mac-dmg
+```
+
+Produces Electron `.app` bundles + `.dmg` / `.zip` in:
+
+- `Downloads/` (project folder)
+- `public/downloads/` (landing page: `/downloads/Legend-of-Litiguh-Studio-macOS.dmg`)
+- Cursor artifacts under `/opt/cursor/artifacts/litiguh-dmg/`
+
+Apple Silicon default DMG; Intel = `…-x64.dmg`. Unsigned — Right-click → Open on first launch.
+
+Cloud agents cannot write your Mac `~/Downloads`; copy from the project `Downloads/` folder or the site link.
+
 ## Stack
 
-Next.js (App Router) · Tailwind · Framer Motion · React Three Fiber · Google APIs · Higgsfield
+Next.js (App Router) · Electron (macOS DMG) · Tailwind · Framer Motion · React Three Fiber · Google APIs · Higgsfield
 
 ## Author
 

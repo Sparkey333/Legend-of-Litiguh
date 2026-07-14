@@ -56,3 +56,12 @@ content/drive-mirror/**
 # Google OAuth token dumps
 .credentials/
 **/google-token.json
+
+# Desktop / macOS release binaries (regenerate with npm run build:mac-dmg)
+/Downloads/*.dmg
+/Downloads/*.zip
+/releases/
+/public/downloads/*.dmg
+/public/downloads/*.zip
+!.gitkeep
+

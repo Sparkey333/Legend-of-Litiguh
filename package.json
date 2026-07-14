@@ -2,12 +2,15 @@
   "name": "legend-of-litiguh",
   "version": "0.1.0",
   "private": true,
+  "main": "desktop/main.cjs",
   "scripts": {
     "dev": "next dev",
     "build": "next build",
     "start": "next start",
     "lint": "eslint",
-    "sync:drive": "node scripts/sync-drive.js"
+    "sync:drive": "node scripts/sync-drive.js",
+    "desktop": "electron .",
+    "build:mac-dmg": "bash scripts/build-mac-dmg.sh"
   },
   "dependencies": {
     "@react-three/drei": "^10.7.7",
@@ -27,6 +30,7 @@
     "@types/node": "^20",
     "@types/react": "^19",
     "@types/react-dom": "^19",
+    "electron": "^35.2.1",
     "eslint": "^9",
     "eslint-config-next": "16.2.10",
     "tailwindcss": "^4",

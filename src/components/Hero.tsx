@@ -54,6 +54,13 @@ export function Hero() {
             >
               Stone of Matter
             </Link>
+            <a
+              href="/downloads/Legend-of-Litiguh-Studio-macOS.dmg"
+              className="rounded-md bg-ink px-5 py-3 text-sm font-medium text-temple transition hover:bg-matter-deep"
+              download
+            >
+              Download for Mac
+            </a>
             <Link
               href="/explore"
               className="rounded-md border border-ink/20 bg-foam/70 px-5 py-3 text-sm font-medium text-ink backdrop-blur transition hover:bg-foam"
@@ -67,6 +74,18 @@ export function Hero() {
               Open Studio
             </Link>
           </div>
+          <p className="mt-3 text-xs text-ink-soft">
+            Mac DMG (Apple Silicon default) — also in project{" "}
+            <code>Downloads/</code>. Intel build:{" "}
+            <a
+              className="underline underline-offset-2 hover:text-ink"
+              href="/downloads/Legend-of-Litiguh-Studio-macOS-x64.dmg"
+              download
+            >
+              x64 DMG
+            </a>
+            .
+          </p>
         </motion.div>
 
         <motion.div
