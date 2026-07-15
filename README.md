@@ -26,7 +26,7 @@ cp .env.example .env.local
 npm run dev
 ```
 
-Open **http://localhost:3000/connections** — every provider lists a working console URL and manual steps (Hermes-style profile).
+Open **http://localhost:6063/connections** — every provider lists a working console URL and manual steps (Hermes-style profile).
 
 ## Connections / BYOK
 

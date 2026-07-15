@@ -4,9 +4,9 @@
   "private": true,
   "main": "desktop/main.cjs",
   "scripts": {
-    "dev": "next dev",
+    "dev": "next dev --hostname 0.0.0.0 --port 6063",
     "build": "next build",
-    "start": "next start",
+    "start": "next start --hostname 0.0.0.0 --port 6063",
     "lint": "eslint",
     "sync:drive": "node scripts/sync-drive.js",
     "desktop": "electron .",

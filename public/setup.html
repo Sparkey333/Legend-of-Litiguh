@@ -232,7 +232,7 @@
           summary: "Pull SoM/SoW/SoF manuscripts into content/drive-mirror/.",
           steps: [
             ["Enable Drive API", "Turn on Google Drive API for your Cloud project.", [["Enable Drive API", "https://console.cloud.google.com/apis/library/drive.googleapis.com"]], null],
-            ["Create OAuth credentials", "Web client; redirect URI http://localhost:3000/api/connections/google/callback", [["Credentials console", "https://console.cloud.google.com/apis/credentials"]], null],
+            ["Create OAuth credentials", "Web client; redirect URI http://localhost:6063/api/connections/google/callback", [["Credentials console", "https://console.cloud.google.com/apis/credentials"]], null],
             ["Paste Client ID + Secret", "Then Connect from /connections.", [["Connect Drive", "/connections"]], null],
             ["Confirm Litiguh folder", "Add GOOGLE_DRIVE_PRISM_FOLDER_ID when Prism is ready.", [["Drive folder", "https://drive.google.com/drive/folders/1n-qs33OhjlytqqPyoQMluXfhJ7b_EUpX"]], null],
             ["Sync into the repo", "Use Connections buttons or CLI.", null, "npm run sync:drive"],

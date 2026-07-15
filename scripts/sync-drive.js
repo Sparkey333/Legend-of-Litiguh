@@ -76,7 +76,7 @@ async function main() {
       process.env.GOOGLE_CLIENT_ID,
       process.env.GOOGLE_CLIENT_SECRET,
       process.env.GOOGLE_REDIRECT_URI ||
-        "http://localhost:3000/api/connections/google/callback",
+        "http://localhost:6063/api/connections/google/callback",
     );
     oauth2.setCredentials({ refresh_token: process.env.GOOGLE_REFRESH_TOKEN });
     auth = oauth2;

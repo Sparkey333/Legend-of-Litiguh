@@ -8,7 +8,7 @@ export const DRIVE_SCOPES = [
 export function siteUrl() {
   return (
     process.env.NEXT_PUBLIC_SITE_URL?.replace(/\/$/, "") ||
-    "http://localhost:3000"
+    "http://localhost:6063"
   );
 }
 

@@ -169,7 +169,7 @@ export const setupPhases: GuidePhase[] = [
         n: 2,
         title: "Create OAuth credentials",
         detail:
-          "Create a Web application OAuth client. Add redirect URI exactly: http://localhost:3000/api/connections/google/callback",
+          "Create a Web application OAuth client. Add redirect URI exactly: http://localhost:6063/api/connections/google/callback",
         links: [
           {
             label: "Google credentials console",
