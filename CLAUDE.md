@@ -1,0 +1,45 @@
+# Repo guide
+
+Master codex for the **Legend of Litiguh** series. Book 1 (*Stone of Matter*) is fully
+ingested; Books 2–3 are scaffolded.
+
+## Ground rules
+
+1. **The manuscript is derived, never hand-edited.** Everything in
+   `books/*/manuscript/` comes from `tools/extract.py` reading the source `.docx`. To change
+   the manuscript, change the source or the extractor, then re-run. Never edit the Markdown
+   in place — the next run will silently overwrite it.
+
+2. **World facts live in exactly one place: `shared/world-codex/`.** Books cite it; they do
+   not restate it. A fact that appears in two files will drift.
+
+3. **Story-design docs are analysis, not manuscript.** The Snowflake steps for Book 1 were
+   reconstructed backwards from the finished novel. They describe what the book does.
+
+4. **Every number in prose should be checked against the data**, not remembered.
+   `books/*/metadata/chapter-manifest.json` and `entity-index.json` are the sources of
+   truth for counts.
+
+5. **Mark inference.** The codex uses **CANON** / **IMPLIED** / **OPEN**. Keep it up.
+
+## Regenerating
+
+```bash
+pip install python-docx pypdf
+python3 tools/extract.py books/book-01-stone-of-matter/metadata/StoneOfMatter_Paperback_SOURCE.docx books/book-01-stone-of-matter/manuscript
+mv books/book-01-stone-of-matter/manuscript/_manifest.json books/book-01-stone-of-matter/metadata/chapter-manifest.json
+mv books/book-01-stone-of-matter/manuscript/_front-matter.md books/book-01-stone-of-matter/manuscript/00-Front-Matter.md
+python3 tools/entities.py books/book-01-stone-of-matter/manuscript && mv entities.json books/book-01-stone-of-matter/metadata/entity-index.json
+python3 tools/scenelist.py books/book-01-stone-of-matter
+```
+
+See `tools/README.md` for what the extractor keys on and the four non-obvious decisions it
+makes.
+
+## Rebuilding the distributable
+
+```bash
+bash tools/build-codex-zip.sh
+```
+
+Produces `dist/master-codex-LoL-1-SoM.zip`.

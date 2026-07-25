@@ -1,0 +1,84 @@
+# Legend of Litiguh — Master Codex
+
+Working repository for the **Legend of Litiguh** series by B. L. Barkey.
+
+Book 1, *Stone of Matter*, is fully ingested: the 194,674-word paperback manuscript is
+split into per-chapter Markdown ready for Scrivener import, and it is wrapped in a full
+story-design layer (Snowflake Method balanced against the Hero's Journey) plus a shared
+world codex that Books 2 and 3 inherit rather than duplicate.
+
+---
+
+## Layout
+
+```
+shared/                     Everything that outlives a single book
+  world-codex/              Cosmology, magic system, characters, locations, factions,
+                            culture, timeline — the single source of truth
+  series-bible/             Series arc, book slots, continuity rules, naming conventions
+  craft-influences/         Tolkien and Rothfuss craft notes, applied to this world
+  method-templates/         Blank Snowflake + Hero's Journey templates for Books 2-3
+
+books/
+  book-01-stone-of-matter/
+    manuscript/             42 Markdown files: front matter, 4 Parts, 37 chapters,
+                            prologue, epilogue, back matter
+    story-design/           Snowflake steps 1-10 and the Hero's Journey map, filled in
+                            from the finished novel
+    scrivener/              Import instructions + compile settings
+    adaptations/            The 8-episode television screenplay (PDF + extracted text)
+    metadata/               Source .docx, extracted cover/interior art, chapter manifest,
+                            entity index
+  book-02-tbd/              Scaffolded, awaiting source material
+  book-03-tbd/              Scaffolded, awaiting source material
+
+tools/                      The extraction scripts, so every derived file is reproducible
+inbox/                      Drop zone for material not yet ingested
+dist/                       master-codex-LoL-1-SoM.zip — the portable bundle
+```
+
+## Where to start
+
+| You want to… | Go to |
+|---|---|
+| Import Book 1 into Scrivener | `books/book-01-stone-of-matter/scrivener/README.md` |
+| Read the manuscript | `books/book-01-stone-of-matter/manuscript/` |
+| Check a name, place, or rule | `shared/world-codex/` |
+| See the story skeleton | `books/book-01-stone-of-matter/story-design/` |
+| Plan Book 2 or 3 | `shared/series-bible/` + `shared/method-templates/` |
+| Re-run the extraction | `tools/README.md` |
+
+## Book 1 at a glance
+
+| | |
+|---|---|
+| Title | *Stone of Matter* (Legend of Litiguh, Book 1) |
+| Author | B. L. Barkey |
+| Published | 2019, Wolf Den Publishing — ISBN 9781093422160 |
+| Length | 194,674 words |
+| Structure | Prologue + 37 chapters + Epilogue, across 4 Parts |
+| Scene units | 96 (chapters subdivide with Roman-numeral section breaks) |
+| POV | Third limited, primarily Ammon; Interlude chapters shift to the celestial tier |
+
+### Parts
+
+| Part | Title | Chapters | Words | Scenes |
+|---|---|---|---|---|
+| I | The Wind Caves | Prologue – XII | 52,525 | 29 |
+| II | Leviticum | XIII – XXI | 48,802 | 22 |
+| III | Dark Windows | XXII – XXVIII | 40,712 | 18 |
+| IV | Trials of Guardians | XXIX – Epilogue | 52,385 | 27 |
+
+---
+
+## Provenance
+
+Everything in `books/book-01-stone-of-matter/manuscript/` is derived mechanically from
+`metadata/StoneOfMatter_Paperback_SOURCE.docx` by `tools/extract.py`. No prose was
+rewritten, reordered, or edited. Word counts reconcile against the source to within the
+~600 words of front matter, part-divider pages, and headings that the extractor
+deliberately routes elsewhere.
+
+The story-design and codex documents under `shared/` and `story-design/` are **analysis**
+— written from the finished text, describing what the novel does. They are reference and
+planning scaffolding, not part of the manuscript.
