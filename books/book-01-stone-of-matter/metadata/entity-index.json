@@ -1,0 +1,1451 @@
+{
+  "order": [
+    "00-Front-Matter",
+    "About-The-Author",
+    "Acknowledgements",
+    "Review",
+    "00-Prologue",
+    "01-Chapter-I-Prelude-Light-Creation",
+    "02-Chapter-II-Prelude-Seven-Stones",
+    "03-Chapter-III-Brothers",
+    "04-Chapter-IV-Cloud-Mountain",
+    "05-Chapter-V-Cephas-Island",
+    "06-Chapter-VI-Interlude-The-Master-Levitian",
+    "07-Chapter-VII-High-Forest",
+    "08-Chapter-VIII-Wind-Caves",
+    "09-Chapter-IX-Song-Of-Stardust",
+    "10-Chapter-X-Lake-Of-Light",
+    "11-Chapter-XI-Dark-Energy",
+    "12-Chapter-XII-Sleepwalker",
+    "13-Chapter-XIII-Interlude-Light-Watching",
+    "14-Chapter-XIV-The-Leviticum",
+    "15-Chapter-XV-Worlds",
+    "16-Chapter-XVI-Gardens",
+    "17-Chapter-XVII-Circles-Of-Life",
+    "18-Chapter-XVIII-Starfish",
+    "19-Chapter-XIX-Emerald-Whirlpool",
+    "20-Chapter-XX-Keychain",
+    "21-Chapter-XXI-Dark-Desires",
+    "22-Chapter-XXII-Interlude-Light-Suspicion",
+    "23-Chapter-XXIII-Cold-Blood",
+    "24-Chapter-XXIV-Equilibria",
+    "25-Chapter-XXV-Glowfish",
+    "26-Chapter-XXVI-Family-Night",
+    "27-Chapter-XXVII-The-Glass-Storm",
+    "28-Chapter-XXVIII-The-Gathering",
+    "29-Chapter-XXIX-Interlude-Light-Foreseen",
+    "30-Chapter-XXX-Dark-Portals",
+    "31-Chapter-XXXI-The-Trials-Begin",
+    "32-Chapter-XXXII-The-First-Key",
+    "33-Chapter-XXXIII-The-Second-Key",
+    "34-Chapter-XXXIV-Temple-Center",
+    "35-Chapter-XXXV-Kokua-Alone",
+    "36-Chapter-XXXVI-Choices",
+    "37-Chapter-XXXVII-A-New-Path",
+    "38-Epilogue"
+  ],
+  "top": [
+    {
+      "name": "Ammon",
+      "n": 846,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 34
+    },
+    {
+      "name": "Mikael",
+      "n": 243,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 28
+    },
+    {
+      "name": "Stone",
+      "n": 136,
+      "first": "Review",
+      "chapters": 12
+    },
+    {
+      "name": "Leviticum",
+      "n": 135,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 26
+    },
+    {
+      "name": "Lyon",
+      "n": 133,
+      "first": "06-Chapter-VI-Interlude-The-Master-Levitian",
+      "chapters": 18
+    },
+    {
+      "name": "Bastion",
+      "n": 124,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 18
+    },
+    {
+      "name": "Trials",
+      "n": 116,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 25
+    },
+    {
+      "name": "Chalice",
+      "n": 104,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 14
+    },
+    {
+      "name": "Ammon\u2019s",
+      "n": 103,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 26
+    },
+    {
+      "name": "Guardians",
+      "n": 94,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 21
+    },
+    {
+      "name": "Jonah",
+      "n": 93,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 16
+    },
+    {
+      "name": "Cephas",
+      "n": 92,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 32
+    },
+    {
+      "name": "Maison",
+      "n": 88,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 17
+    },
+    {
+      "name": "Levitians",
+      "n": 82,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 20
+    },
+    {
+      "name": "Sun",
+      "n": 75,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 29
+    },
+    {
+      "name": "Father",
+      "n": 75,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 18
+    },
+    {
+      "name": "Guardian",
+      "n": 65,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 15
+    },
+    {
+      "name": "Tobias",
+      "n": 61,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 12
+    },
+    {
+      "name": "Sadie",
+      "n": 60,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 14
+    },
+    {
+      "name": "Torin",
+      "n": 59,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 11
+    },
+    {
+      "name": "Proelum",
+      "n": 58,
+      "first": "00-Prologue",
+      "chapters": 21
+    },
+    {
+      "name": "Sector",
+      "n": 54,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 21
+    },
+    {
+      "name": "Guard",
+      "n": 52,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 21
+    },
+    {
+      "name": "Bozolf",
+      "n": 52,
+      "first": "10-Chapter-X-Lake-Of-Light",
+      "chapters": 6
+    },
+    {
+      "name": "Mother",
+      "n": 49,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 16
+    },
+    {
+      "name": "Lake",
+      "n": 48,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 13
+    },
+    {
+      "name": "Forest",
+      "n": 46,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 19
+    },
+    {
+      "name": "Conqueror",
+      "n": 46,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 4
+    },
+    {
+      "name": "Kodin",
+      "n": 41,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 6
+    },
+    {
+      "name": "Whirlpool",
+      "n": 38,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 13
+    },
+    {
+      "name": "Island",
+      "n": 36,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 18
+    },
+    {
+      "name": "Krystal",
+      "n": 36,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 17
+    },
+    {
+      "name": "Creation",
+      "n": 34,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 9
+    },
+    {
+      "name": "Hmm",
+      "n": 34,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 19
+    },
+    {
+      "name": "Matter",
+      "n": 33,
+      "first": "00-Front-Matter",
+      "chapters": 10
+    },
+    {
+      "name": "Cloud",
+      "n": 33,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 16
+    },
+    {
+      "name": "Stones",
+      "n": 32,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 9
+    },
+    {
+      "name": "Mountain",
+      "n": 32,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 16
+    },
+    {
+      "name": "Levitian",
+      "n": 32,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 10
+    },
+    {
+      "name": "Light",
+      "n": 29,
+      "first": "06-Chapter-VI-Interlude-The-Master-Levitian",
+      "chapters": 11
+    },
+    {
+      "name": "Energy",
+      "n": 28,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 6
+    },
+    {
+      "name": "Pandas",
+      "n": 28,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 3
+    },
+    {
+      "name": "Wind",
+      "n": 27,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 12
+    },
+    {
+      "name": "Vipers",
+      "n": 27,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 3
+    },
+    {
+      "name": "Morningstar",
+      "n": 26,
+      "first": "00-Prologue",
+      "chapters": 11
+    },
+    {
+      "name": "It\u2019s",
+      "n": 26,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 14
+    },
+    {
+      "name": "Cephasonians",
+      "n": 26,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 12
+    },
+    {
+      "name": "Lyon\u2019s",
+      "n": 26,
+      "first": "06-Chapter-VI-Interlude-The-Master-Levitian",
+      "chapters": 10
+    },
+    {
+      "name": "North",
+      "n": 26,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 10
+    },
+    {
+      "name": "Mikael\u2019s",
+      "n": 26,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 12
+    },
+    {
+      "name": "Krys",
+      "n": 26,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 7
+    },
+    {
+      "name": "Isle",
+      "n": 25,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 8
+    },
+    {
+      "name": "Venetia",
+      "n": 25,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 7
+    },
+    {
+      "name": "Iceland",
+      "n": 25,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 4
+    },
+    {
+      "name": "Liz",
+      "n": 25,
+      "first": "14-Chapter-XIV-The-Leviticum",
+      "chapters": 4
+    },
+    {
+      "name": "Equilibria",
+      "n": 25,
+      "first": "15-Chapter-XV-Worlds",
+      "chapters": 10
+    },
+    {
+      "name": "Darkness",
+      "n": 24,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 10
+    },
+    {
+      "name": "Nala",
+      "n": 24,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 5
+    },
+    {
+      "name": "Gardens",
+      "n": 23,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 14
+    },
+    {
+      "name": "That\u2019s",
+      "n": 22,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 12
+    },
+    {
+      "name": "Caves",
+      "n": 22,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 9
+    },
+    {
+      "name": "Chalice\u2019s",
+      "n": 22,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 6
+    },
+    {
+      "name": "Arcanums",
+      "n": 22,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 14
+    },
+    {
+      "name": "Fire",
+      "n": 21,
+      "first": "00-Prologue",
+      "chapters": 10
+    },
+    {
+      "name": "Water",
+      "n": 20,
+      "first": "About-The-Author",
+      "chapters": 9
+    },
+    {
+      "name": "Prelims",
+      "n": 20,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 10
+    },
+    {
+      "name": "Emerald",
+      "n": 20,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 8
+    },
+    {
+      "name": "Stardust",
+      "n": 20,
+      "first": "09-Chapter-IX-Song-Of-Stardust",
+      "chapters": 7
+    },
+    {
+      "name": "Centre",
+      "n": 20,
+      "first": "14-Chapter-XIV-The-Leviticum",
+      "chapters": 4
+    },
+    {
+      "name": "Lumena",
+      "n": 20,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 6
+    },
+    {
+      "name": "Litiguh",
+      "n": 19,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 6
+    },
+    {
+      "name": "Dulkrye",
+      "n": 19,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 5
+    },
+    {
+      "name": "Father\u2019s",
+      "n": 19,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 7
+    },
+    {
+      "name": "Delkai",
+      "n": 19,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 8
+    },
+    {
+      "name": "Matteo",
+      "n": 18,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 2
+    },
+    {
+      "name": "Gathering",
+      "n": 18,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 6
+    },
+    {
+      "name": "Wayothe",
+      "n": 18,
+      "first": "23-Chapter-XXIII-Cold-Blood",
+      "chapters": 7
+    },
+    {
+      "name": "Cephasonian",
+      "n": 16,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 10
+    },
+    {
+      "name": "Don\u2019t",
+      "n": 16,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 10
+    },
+    {
+      "name": "Gen",
+      "n": 16,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 6
+    },
+    {
+      "name": "Bozolf\u2019s",
+      "n": 16,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Worlds",
+      "n": 16,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 4
+    },
+    {
+      "name": "Jonah\u2019s",
+      "n": 16,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 6
+    },
+    {
+      "name": "Tash",
+      "n": 16,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 1
+    },
+    {
+      "name": "Celia",
+      "n": 16,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 2
+    },
+    {
+      "name": "Terra",
+      "n": 16,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 3
+    },
+    {
+      "name": "Viper",
+      "n": 16,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 1
+    },
+    {
+      "name": "Voids",
+      "n": 15,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 9
+    },
+    {
+      "name": "Dominion",
+      "n": 15,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 6
+    },
+    {
+      "name": "Monoruin",
+      "n": 15,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 8
+    },
+    {
+      "name": "Bastion\u2019s",
+      "n": 15,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 8
+    },
+    {
+      "name": "Drowning",
+      "n": 14,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 5
+    },
+    {
+      "name": "Hills",
+      "n": 14,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 6
+    },
+    {
+      "name": "Reverence",
+      "n": 14,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 4
+    },
+    {
+      "name": "Peace",
+      "n": 14,
+      "first": "13-Chapter-XIII-Interlude-Light-Watching",
+      "chapters": 4
+    },
+    {
+      "name": "Temple",
+      "n": 13,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 5
+    },
+    {
+      "name": "Mirror",
+      "n": 13,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 7
+    },
+    {
+      "name": "Mother\u2019s",
+      "n": 13,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 8
+    },
+    {
+      "name": "Kokua",
+      "n": 13,
+      "first": "35-Chapter-XXXV-Kokua-Alone",
+      "chapters": 2
+    },
+    {
+      "name": "Shadows",
+      "n": 12,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 7
+    },
+    {
+      "name": "Arcanum",
+      "n": 12,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 6
+    },
+    {
+      "name": "Naomi",
+      "n": 12,
+      "first": "29-Chapter-XXIX-Interlude-Light-Foreseen",
+      "chapters": 2
+    },
+    {
+      "name": "Cinder",
+      "n": 12,
+      "first": "32-Chapter-XXXII-The-First-Key",
+      "chapters": 2
+    },
+    {
+      "name": "Corals",
+      "n": 11,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 6
+    },
+    {
+      "name": "Outer",
+      "n": 11,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 6
+    },
+    {
+      "name": "Index",
+      "n": 11,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 7
+    },
+    {
+      "name": "Elizabeth",
+      "n": 11,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 5
+    },
+    {
+      "name": "Maison\u2019s",
+      "n": 11,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 4
+    },
+    {
+      "name": "Jaqlin",
+      "n": 11,
+      "first": "15-Chapter-XV-Worlds",
+      "chapters": 6
+    },
+    {
+      "name": "Ansemithum",
+      "n": 11,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 5
+    },
+    {
+      "name": "South",
+      "n": 10,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 6
+    },
+    {
+      "name": "Bay",
+      "n": 10,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 5
+    },
+    {
+      "name": "Kodin\u2019s",
+      "n": 10,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 4
+    },
+    {
+      "name": "Hooded",
+      "n": 10,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Imion",
+      "n": 10,
+      "first": "18-Chapter-XVIII-Starfish",
+      "chapters": 1
+    },
+    {
+      "name": "Panda",
+      "n": 10,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 2
+    },
+    {
+      "name": "Phase",
+      "n": 10,
+      "first": "31-Chapter-XXXI-The-Trials-Begin",
+      "chapters": 4
+    },
+    {
+      "name": "What\u2019s",
+      "n": 9,
+      "first": "00-Front-Matter",
+      "chapters": 9
+    },
+    {
+      "name": "Torin\u2019s",
+      "n": 9,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 3
+    },
+    {
+      "name": "Let\u2019s",
+      "n": 9,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 8
+    },
+    {
+      "name": "Hmmm",
+      "n": 9,
+      "first": "10-Chapter-X-Lake-Of-Light",
+      "chapters": 6
+    },
+    {
+      "name": "Gray",
+      "n": 9,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 5
+    },
+    {
+      "name": "Mother-Wolf",
+      "n": 9,
+      "first": "17-Chapter-XVII-Circles-Of-Life",
+      "chapters": 4
+    },
+    {
+      "name": "Red",
+      "n": 9,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 2
+    },
+    {
+      "name": "Chief",
+      "n": 9,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 2
+    },
+    {
+      "name": "Council",
+      "n": 9,
+      "first": "32-Chapter-XXXII-The-First-Key",
+      "chapters": 1
+    },
+    {
+      "name": "Mounts",
+      "n": 8,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 6
+    },
+    {
+      "name": "Gardeners",
+      "n": 8,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 4
+    },
+    {
+      "name": "Follow",
+      "n": 8,
+      "first": "10-Chapter-X-Lake-Of-Light",
+      "chapters": 5
+    },
+    {
+      "name": "World",
+      "n": 8,
+      "first": "14-Chapter-XIV-The-Leviticum",
+      "chapters": 6
+    },
+    {
+      "name": "Daren",
+      "n": 8,
+      "first": "18-Chapter-XVIII-Starfish",
+      "chapters": 1
+    },
+    {
+      "name": "Twins",
+      "n": 8,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 1
+    },
+    {
+      "name": "True",
+      "n": 8,
+      "first": "26-Chapter-XXVI-Family-Night",
+      "chapters": 2
+    },
+    {
+      "name": "War",
+      "n": 7,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 5
+    },
+    {
+      "name": "Wielder",
+      "n": 7,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 5
+    },
+    {
+      "name": "Gwen",
+      "n": 7,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 3
+    },
+    {
+      "name": "Jinn",
+      "n": 7,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 3
+    },
+    {
+      "name": "Mmm",
+      "n": 7,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 6
+    },
+    {
+      "name": "Ahh",
+      "n": 7,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 5
+    },
+    {
+      "name": "Sevensday",
+      "n": 7,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 5
+    },
+    {
+      "name": "Krystal\u2019s",
+      "n": 7,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 3
+    },
+    {
+      "name": "Seventh",
+      "n": 7,
+      "first": "14-Chapter-XIV-The-Leviticum",
+      "chapters": 4
+    },
+    {
+      "name": "Really",
+      "n": 7,
+      "first": "17-Chapter-XVII-Circles-Of-Life",
+      "chapters": 6
+    },
+    {
+      "name": "Cliff",
+      "n": 7,
+      "first": "18-Chapter-XVIII-Starfish",
+      "chapters": 2
+    },
+    {
+      "name": "Ivani",
+      "n": 7,
+      "first": "18-Chapter-XVIII-Starfish",
+      "chapters": 1
+    },
+    {
+      "name": "Vivarium",
+      "n": 7,
+      "first": "27-Chapter-XXVII-The-Glass-Storm",
+      "chapters": 4
+    },
+    {
+      "name": "Masters",
+      "n": 6,
+      "first": "About-The-Author",
+      "chapters": 5
+    },
+    {
+      "name": "God",
+      "n": 6,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 2
+    },
+    {
+      "name": "With",
+      "n": 6,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 6
+    },
+    {
+      "name": "You\u2019re",
+      "n": 6,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 4
+    },
+    {
+      "name": "Remember",
+      "n": 6,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 6
+    },
+    {
+      "name": "Marble",
+      "n": 6,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Tank",
+      "n": 6,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 1
+    },
+    {
+      "name": "Vothek",
+      "n": 6,
+      "first": "10-Chapter-X-Lake-Of-Light",
+      "chapters": 3
+    },
+    {
+      "name": "Ilan",
+      "n": 6,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 1
+    },
+    {
+      "name": "Throne",
+      "n": 6,
+      "first": "21-Chapter-XXI-Dark-Desires",
+      "chapters": 1
+    },
+    {
+      "name": "Star",
+      "n": 5,
+      "first": "Acknowledgements",
+      "chapters": 3
+    },
+    {
+      "name": "Creator",
+      "n": 5,
+      "first": "Acknowledgements",
+      "chapters": 5
+    },
+    {
+      "name": "Gwendolyn",
+      "n": 5,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 4
+    },
+    {
+      "name": "Greater",
+      "n": 5,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 4
+    },
+    {
+      "name": "Morning\u2019s",
+      "n": 5,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 4
+    },
+    {
+      "name": "Indeed",
+      "n": 5,
+      "first": "04-Chapter-IV-Cloud-Mountain",
+      "chapters": 5
+    },
+    {
+      "name": "Ancient",
+      "n": 5,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 3
+    },
+    {
+      "name": "Alright",
+      "n": 5,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 5
+    },
+    {
+      "name": "Onyx",
+      "n": 5,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 2
+    },
+    {
+      "name": "You\u2019ve",
+      "n": 5,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 5
+    },
+    {
+      "name": "Ahhh",
+      "n": 5,
+      "first": "10-Chapter-X-Lake-Of-Light",
+      "chapters": 4
+    },
+    {
+      "name": "Prison",
+      "n": 5,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 1
+    },
+    {
+      "name": "Conqueror\u2019s",
+      "n": 5,
+      "first": "11-Chapter-XI-Dark-Energy",
+      "chapters": 3
+    },
+    {
+      "name": "Stair",
+      "n": 5,
+      "first": "14-Chapter-XIV-The-Leviticum",
+      "chapters": 2
+    },
+    {
+      "name": "Clonem",
+      "n": 5,
+      "first": "15-Chapter-XV-Worlds",
+      "chapters": 4
+    },
+    {
+      "name": "Alphas",
+      "n": 5,
+      "first": "32-Chapter-XXXII-The-First-Key",
+      "chapters": 2
+    },
+    {
+      "name": "Angel",
+      "n": 4,
+      "first": "01-Chapter-I-Prelude-Light-Creation",
+      "chapters": 2
+    },
+    {
+      "name": "Horizon",
+      "n": 4,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 2
+    },
+    {
+      "name": "Beach",
+      "n": 4,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 3
+    },
+    {
+      "name": "Curious",
+      "n": 4,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 4
+    },
+    {
+      "name": "We\u2019ve",
+      "n": 4,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 2
+    },
+    {
+      "name": "Engineer",
+      "n": 4,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 2
+    },
+    {
+      "name": "Boys",
+      "n": 4,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 4
+    },
+    {
+      "name": "Anyways",
+      "n": 4,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 4
+    },
+    {
+      "name": "Sixday",
+      "n": 4,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 4
+    },
+    {
+      "name": "Like",
+      "n": 4,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 4
+    },
+    {
+      "name": "Viola",
+      "n": 4,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 2
+    },
+    {
+      "name": "Erick",
+      "n": 4,
+      "first": "12-Chapter-XII-Sleepwalker",
+      "chapters": 3
+    },
+    {
+      "name": "Isn\u2019t",
+      "n": 4,
+      "first": "15-Chapter-XV-Worlds",
+      "chapters": 4
+    },
+    {
+      "name": "Sure",
+      "n": 4,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 3
+    },
+    {
+      "name": "Anyway",
+      "n": 4,
+      "first": "16-Chapter-XVI-Gardens",
+      "chapters": 4
+    },
+    {
+      "name": "Didn\u2019t",
+      "n": 4,
+      "first": "17-Chapter-XVII-Circles-Of-Life",
+      "chapters": 4
+    },
+    {
+      "name": "Ready",
+      "n": 4,
+      "first": "18-Chapter-XVIII-Starfish",
+      "chapters": 3
+    },
+    {
+      "name": "Venetia\u2019s",
+      "n": 4,
+      "first": "21-Chapter-XXI-Dark-Desires",
+      "chapters": 2
+    },
+    {
+      "name": "Jackson",
+      "n": 4,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 1
+    },
+    {
+      "name": "Jay",
+      "n": 4,
+      "first": "24-Chapter-XXIV-Equilibria",
+      "chapters": 1
+    },
+    {
+      "name": "Garden",
+      "n": 4,
+      "first": "28-Chapter-XXVIII-The-Gathering",
+      "chapters": 3
+    },
+    {
+      "name": "Leader",
+      "n": 4,
+      "first": "32-Chapter-XXXII-The-First-Key",
+      "chapters": 1
+    },
+    {
+      "name": "Teach",
+      "n": 4,
+      "first": "32-Chapter-XXXII-The-First-Key",
+      "chapters": 2
+    },
+    {
+      "name": "Kai",
+      "n": 4,
+      "first": "35-Chapter-XXXV-Kokua-Alone",
+      "chapters": 1
+    },
+    {
+      "name": "Zeus",
+      "n": 4,
+      "first": "36-Chapter-XXXVI-Choices",
+      "chapters": 1
+    },
+    {
+      "name": "Wolf",
+      "n": 3,
+      "first": "00-Front-Matter",
+      "chapters": 3
+    },
+    {
+      "name": "Earth",
+      "n": 3,
+      "first": "00-Prologue",
+      "chapters": 3
+    },
+    {
+      "name": "Grand",
+      "n": 3,
+      "first": "02-Chapter-II-Prelude-Seven-Stones",
+      "chapters": 2
+    },
+    {
+      "name": "Suckerfish",
+      "n": 3,
+      "first": "03-Chapter-III-Brothers",
+      "chapters": 3
+    },
+    {
+      "name": "Center",
+      "n": 3,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 2
+    },
+    {
+      "name": "Brother",
+      "n": 3,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 3
+    },
+    {
+      "name": "Mum",
+      "n": 3,
+      "first": "05-Chapter-V-Cephas-Island",
+      "chapters": 3
+    },
+    {
+      "name": "Void",
+      "n": 3,
+      "first": "06-Chapter-VI-Interlude-The-Master-Levitian",
+      "chapters": 2
+    },
+    {
+      "name": "He\u2019s",
+      "n": 3,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 3
+    },
+    {
+      "name": "Hmph",
+      "n": 3,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 3
+    },
+    {
+      "name": "Right",
+      "n": 3,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 3
+    },
+    {
+      "name": "Nice",
+      "n": 3,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 3
+    },
+    {
+      "name": "Stay",
+      "n": 3,
+      "first": "07-Chapter-VII-High-Forest",
+      "chapters": 3
+    },
+    {
+      "name": "Reflection",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 2
+    },
+    {
+      "name": "Twosday",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Fivesday",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Amber",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 2
+    },
+    {
+      "name": "Leilani",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Tsusani",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 2
+    },
+    {
+      "name": "Surely",
+      "n": 3,
+      "first": "08-Chapter-VIII-Wind-Caves",
+      "chapters": 3
+    },
+    {
+      "name": "Truth",
+      "n": 3,
+      "first": "09-Chapter-IX-Song-Of-Stardust",
+      "chapters": 1
+    },
+    {
+      "name": "Return",
+      "n": 3,
+      "first": "09-Chapter-IX-Song-Of-Stardust",
+      "chapters": 3
+    },
+    {
+      "name": "Legend",
+      "n": 3,
+      "first": "10-Chapter-X-Lake-Of-Light",
+      "chapters": 3
+    }
+  ],
+  "phrases": [
+    {
+      "name": "Sector Guard",
+      "n": 48
+    },
+    {
+      "name": "Cloud Mountain",
+      "n": 31
+    },
+    {
+      "name": "Cephas Island",
+      "n": 30
+    },
+    {
+      "name": "Creation Stone",
+      "n": 20
+    },
+    {
+      "name": "Wind Caves",
+      "n": 20
+    },
+    {
+      "name": "Emerald Whirlpool",
+      "n": 15
+    },
+    {
+      "name": "Guardian Iceland",
+      "n": 15
+    },
+    {
+      "name": "Mirror Lake",
+      "n": 14
+    },
+    {
+      "name": "North Hills",
+      "n": 13
+    },
+    {
+      "name": "Outer Darkness",
+      "n": 10
+    },
+    {
+      "name": "Guardian Cinder",
+      "n": 9
+    },
+    {
+      "name": "Guardian Isle",
+      "n": 8
+    },
+    {
+      "name": "Creation Stones",
+      "n": 7
+    },
+    {
+      "name": "As Ammon",
+      "n": 7
+    },
+    {
+      "name": "North Mounts",
+      "n": 6
+    },
+    {
+      "name": "Seventh Stair",
+      "n": 5
+    },
+    {
+      "name": "Father Arcanum",
+      "n": 5
+    },
+    {
+      "name": "Red Pandas",
+      "n": 5
+    },
+    {
+      "name": "Jinn Morningstar",
+      "n": 4
+    },
+    {
+      "name": "Water Stone",
+      "n": 4
+    }
+  ]
+}
