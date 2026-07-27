@@ -36,10 +36,22 @@ python3 tools/scenelist.py books/book-01-stone-of-matter
 See `tools/README.md` for what the extractor keys on and the four non-obvious decisions it
 makes.
 
+## Mobile editions
+
+```bash
+python3 tools/build-epub.py books/book-01-stone-of-matter dist/Stone-of-Matter.epub
+python3 tools/build-mobile-codex.py
+```
+
+`Stone-of-Matter.epub` is the novel for Apple Books; `LoL-Codex-Mobile.html` is the
+reference layer as one offline page. Both are derived — same rule as the manuscript, never
+hand-edit them. They share `tools/mdlite.py`.
+
 ## Rebuilding the distributable
 
 ```bash
 bash tools/build-codex-zip.sh
 ```
 
-Produces `dist/master-codex-LoL-1-SoM.zip`.
+Produces `dist/master-codex-LoL-1-SoM.zip`, rebuilding both mobile editions first and
+carrying them in the bundle under `mobile/`.
