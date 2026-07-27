@@ -34,8 +34,21 @@ books/
 
 tools/                      The extraction scripts, so every derived file is reproducible
 inbox/                      Drop zone for material not yet ingested
-dist/                       master-codex-LoL-1-SoM.zip — the portable bundle
+dist/                       master-codex-LoL-1-SoM.zip   the portable bundle
+                            Stone-of-Matter.epub         the novel, for phones and e-readers
+                            LoL-Codex-Mobile.html        the codex, one offline page
 ```
+
+## On a phone
+
+Two files, because reading a novel and checking a fact are different jobs.
+
+| File | For | How |
+|---|---|---|
+| `dist/Stone-of-Matter.epub` | Reading the novel | AirDrop or email it, tap **Copy to Books**. Reflowable, so font, size, and night mode are yours; Books does the bookmarks and full-text search |
+| `dist/LoL-Codex-Mobile.html` | Checking a fact mid-draft | Save to Files, or open the hosted copy and **Add to Home Screen**. Search across all 39 reference documents, works with no signal |
+
+Both are built from the same derived Markdown — see `tools/README.md`.
 
 ## Where to start
 
@@ -43,6 +56,8 @@ dist/                       master-codex-LoL-1-SoM.zip — the portable bundle
 |---|---|
 | Import Book 1 into Scrivener | `books/book-01-stone-of-matter/scrivener/README.md` |
 | Read the manuscript | `books/book-01-stone-of-matter/manuscript/` |
+| Read it on a phone or e-reader | `dist/Stone-of-Matter.epub` |
+| Carry the codex offline | `dist/LoL-Codex-Mobile.html` |
 | Check a name, place, or rule | `shared/world-codex/` |
 | See the story skeleton | `books/book-01-stone-of-matter/story-design/` |
 | Plan Book 2 or 3 | `shared/series-bible/` + `shared/method-templates/` |

@@ -17,6 +17,10 @@ mv entities.json books/book-01-stone-of-matter/metadata/entity-index.json
 
 # 3. Snowflake Step 8 scene list
 python3 tools/scenelist.py books/book-01-stone-of-matter
+
+# 4. Mobile editions
+python3 tools/build-epub.py books/book-01-stone-of-matter dist/Stone-of-Matter.epub
+python3 tools/build-mobile-codex.py            # -> dist/LoL-Codex-Mobile.html
 ```
 
 `extract.py` writes `_manifest.json` and `_front-matter.md` into the output directory; both
@@ -127,6 +131,53 @@ emits frequency, first appearance, and chapter spread. Feeds the world codex —
 quoted in `shared/world-codex/` comes from here.
 
 The stop-word list is tuned for this text; extend it rather than post-filtering.
+
+## `mdlite.py`
+
+A deliberately small Markdown→HTML converter shared by the two mobile builders. It
+handles exactly the constructs this repository uses — surveyed, not guessed — and passes
+anything else through as a paragraph rather than dropping it.
+
+The one subtlety: code spans are swapped for placeholders *before* emphasis is applied.
+Splitting on code spans first would strand each `**` without its partner, so a line like
+``**see `foo.md` first**`` would silently lose its bold.
+
+## `build-epub.py`
+
+Manuscript → reflowable EPUB 3, for Apple Books and any other reader.
+
+- **Reflowable, not fixed-layout.** The reader owns font, size, spacing, and night mode,
+  which is the entire point on a phone.
+- **Drop caps are re-applied by the reader, not baked in.** The extractor rejoined them
+  into ordinary words; the EPUB stylesheet leaves them alone.
+- **Scene breaks** render as a centred `* * *` via a CSS `:after`, so they survive a
+  reflow that would break a hard-coded blank line.
+- **Cover** is composited from `metadata/source-images/image1.png` onto a 1600×2560
+  canvas — the source title page is ~1:2.2 and library grids want ~1:1.6, so it is padded
+  rather than cropped. The island map ships as a full-page plate.
+- **Reproducible.** Archive timestamps are pinned and the identifier is fixed, so
+  rebuilding does not mint a new book. `dcterms:modified` honours `SOURCE_DATE_EPOCH`.
+
+Verified against the source: all **39 chapters are byte-identical in prose** to their
+Markdown, comparing with inline tags stripped and block tags treated as whitespace.
+
+## `build-mobile-codex.py`
+
+The reference layer → one self-contained HTML page, sized for a phone.
+
+CSS, JavaScript, and the island map are all inlined, so the page works with no network
+and passes a strict CSP. Client-side search covers all 39 documents; tables scroll inside
+their own container so the page body never scrolls sideways; light and dark both ship,
+following the system with a manual override.
+
+`` `path/to/doc.md` `` code spans become in-page links wherever they resolve to a bundled
+document — 56 of them currently.
+
+Pass `--fragment` for a body-only build when the page is being hosted rather than saved.
+
+The **novel is deliberately not included**: Apple Books does paging, bookmarks, and
+full-text search over 194,674 words better than a web page can. Reference here, prose in
+the EPUB.
 
 ## `scenelist.py`
 
