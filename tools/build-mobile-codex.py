@@ -200,6 +200,9 @@ def build_docs():
                 continue
             md = f.read_text('utf-8')
             title = mdlite.first_heading(md) or Path(p).stem.replace('-', ' ').title()
+            # Documents title themselves for standalone reading ("Glossary — Legend
+            # of Litiguh"). In a nav for this series, the suffix is pure noise.
+            title = re.sub(r'\s*[—-]\s*(Legend of Litiguh|Stone of Matter)$', '', title)
             ident = doc_id(p)
             paths_by_id[ident] = p
             body = mdlite.render(md, heading_ids=True, heading_shift=1)
@@ -223,31 +226,45 @@ def build_docs():
 
 
 CSS = """
+/* Palette drawn from the island plate: bioluminescent shallows over deep
+   water, with the compass rose's gold as the single warm note. */
 :root{
-  --bg:#fbfaf7; --panel:#fff; --ink:#1b1a18; --soft:#5d5952; --faint:#8b857c;
-  --line:#e4e0d7; --accent:#7a5c2e; --accent-soft:#f0e7d6; --mark:#ffe9a8;
-  --radius:14px;
-  --tap:44px;
+  --bg:#f2f6f5; --panel:#fff; --ink:#0d1c1c; --soft:#4a5f5e; --faint:#7d918f;
+  --line:#dbe6e4; --accent:#0a6b68; --accent-soft:#e2efed; --gold:#8f6529;
+  --mark:#ffe08a; --mark-ink:#3a2c05;
+  --serif:"Iowan Old Style","Palatino Linotype",Palatino,Georgia,serif;
+  --sans:-apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
+  --mono:ui-monospace,SFMono-Regular,Menlo,monospace;
+  --radius:14px; --tap:44px;
 }
 @media (prefers-color-scheme:dark){
-  :root{ --bg:#14140f; --panel:#1c1c17; --ink:#ece8df; --soft:#b0aa9d; --faint:#877f72;
-         --line:#2e2d25; --accent:#d3b072; --accent-soft:#2a2519; --mark:#5c4a17; }
+  :root{
+    --bg:#0a1517; --panel:#101f20; --ink:#e2efec; --soft:#9db3b0; --faint:#6d8582;
+    --line:#1d3230; --accent:#4ec9c0; --accent-soft:#12302e; --gold:#d6a45f;
+    --mark:#6b5416; --mark-ink:#ffeec2;
+  }
 }
 :root[data-theme="light"]{
-  --bg:#fbfaf7; --panel:#fff; --ink:#1b1a18; --soft:#5d5952; --faint:#8b857c;
-  --line:#e4e0d7; --accent:#7a5c2e; --accent-soft:#f0e7d6; --mark:#ffe9a8;
+  --bg:#f2f6f5; --panel:#fff; --ink:#0d1c1c; --soft:#4a5f5e; --faint:#7d918f;
+  --line:#dbe6e4; --accent:#0a6b68; --accent-soft:#e2efed; --gold:#8f6529;
+  --mark:#ffe08a; --mark-ink:#3a2c05;
 }
 :root[data-theme="dark"]{
-  --bg:#14140f; --panel:#1c1c17; --ink:#ece8df; --soft:#b0aa9d; --faint:#877f72;
-  --line:#2e2d25; --accent:#d3b072; --accent-soft:#2a2519; --mark:#5c4a17;
+  --bg:#0a1517; --panel:#101f20; --ink:#e2efec; --soft:#9db3b0; --faint:#6d8582;
+  --line:#1d3230; --accent:#4ec9c0; --accent-soft:#12302e; --gold:#d6a45f;
+  --mark:#6b5416; --mark-ink:#ffeec2;
 }
 
 *{box-sizing:border-box}
 body{
   margin:0; background:var(--bg); color:var(--ink);
-  font:17px/1.62 -apple-system,BlinkMacSystemFont,"SF Pro Text","Segoe UI",Roboto,sans-serif;
-  -webkit-text-size-adjust:100%;
-  overflow-wrap:break-word;
+  font:17px/1.62 var(--sans);
+  -webkit-text-size-adjust:100%; overflow-wrap:break-word;
+}
+:focus-visible{outline:2px solid var(--accent); outline-offset:2px; border-radius:4px}
+@media (prefers-reduced-motion:reduce){
+  *,*::before,*::after{transition-duration:.01ms !important; animation-duration:.01ms !important;
+                       scroll-behavior:auto !important}
 }
 
 /* --- top bar --- */
@@ -271,14 +288,14 @@ body{
 #q{
   flex:1 1 auto; height:var(--tap); min-width:0;
   border:1px solid var(--line); border-radius:11px; background:var(--panel);
-  color:var(--ink); padding:0 14px; font-size:17px; /* 17px: iOS won't zoom */
-  -webkit-appearance:none; appearance:none;
+  color:var(--ink); padding:0 14px; font-size:17px; /* 17px: iOS will not zoom */
+  -webkit-appearance:none; appearance:none; font-family:var(--sans);
 }
 #q::placeholder{color:var(--faint)}
 #q:focus{outline:2px solid var(--accent); outline-offset:-1px}
 
 /* --- drawer --- */
-.scrim{position:fixed; inset:0; background:rgba(0,0,0,.4); opacity:0;
+.scrim{position:fixed; inset:0; background:rgba(4,12,13,.5); opacity:0;
        pointer-events:none; transition:opacity .22s; z-index:40}
 .scrim.on{opacity:1; pointer-events:auto}
 nav.drawer{
@@ -288,43 +305,47 @@ nav.drawer{
   overflow-y:auto; -webkit-overflow-scrolling:touch;
   padding:calc(env(safe-area-inset-top) + 14px) 12px calc(env(safe-area-inset-bottom) + 24px);
 }
-nav.drawer.on{transform:none; box-shadow:0 0 40px rgba(0,0,0,.28)}
-nav h2{font-size:11px; letter-spacing:.13em; text-transform:uppercase;
-       color:var(--faint); margin:20px 8px 6px}
+nav.drawer.on{transform:none; box-shadow:0 0 40px rgba(4,12,13,.34)}
+nav h2{font-family:var(--sans); font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+       color:var(--gold); margin:22px 8px 6px}
 nav a{display:block; padding:11px 10px; min-height:var(--tap);
       color:var(--ink); text-decoration:none; border-radius:9px; font-size:15.5px}
 nav a:active{background:var(--accent-soft)}
-.brand{font-weight:600; padding:0 8px 6px; font-size:19px}
-.brand small{display:block; font-weight:400; color:var(--faint); font-size:13px}
+.brand{font-family:var(--serif); font-size:21px; padding:0 8px 10px; line-height:1.2;
+       border-bottom:1px solid var(--accent); margin-bottom:4px}
+.brand small{display:block; font-family:var(--sans); font-weight:400; color:var(--faint);
+             font-size:12.5px; margin-top:4px}
 
 /* --- content --- */
 main{max-width:820px; margin:0 auto;
      padding:20px 18px calc(env(safe-area-inset-bottom) + 80px)}
 .hero{border:1px solid var(--line); background:var(--panel);
-      border-radius:var(--radius); padding:16px 16px 4px; margin-bottom:22px}
-.hero h1{margin:0 0 2px; font-size:23px; letter-spacing:-.01em}
+      border-radius:var(--radius); padding:18px 16px 6px; margin-bottom:24px}
+.hero h1{font-family:var(--serif); font-weight:600; margin:0 0 4px; font-size:26px;
+         line-height:1.15; text-wrap:balance}
 .hero p{margin:0 0 12px; color:var(--soft); font-size:15px}
 .stats{display:flex; flex-wrap:wrap; gap:8px; margin:0 0 14px; padding:0; list-style:none}
 .stats li{background:var(--accent-soft); border-radius:9px; padding:7px 11px;
           font-size:13px; color:var(--ink); font-variant-numeric:tabular-nums}
-.stats b{font-size:15px}
+.stats b{font-size:15px; font-variant-numeric:tabular-nums}
 
-section.doc{scroll-margin-top:78px; padding:0 0 8px; margin:0 0 30px;
+section.doc{scroll-margin-top:78px; padding:0 0 8px; margin:0 0 32px;
             border-bottom:1px solid var(--line)}
 section.doc:last-child{border-bottom:0}
-.eyebrow{font-size:11px; letter-spacing:.13em; text-transform:uppercase;
-         color:var(--accent); margin:0 0 2px}
-h1,h2,h3,h4{line-height:1.25; letter-spacing:-.01em}
-section.doc h1{font-size:25px; margin:6px 0 14px}
-section.doc h2{font-size:20px; margin:26px 0 8px; scroll-margin-top:78px}
-section.doc h3{font-size:16.5px; margin:20px 0 6px; color:var(--soft);
-               text-transform:none; scroll-margin-top:78px}
+.eyebrow{font-size:11px; letter-spacing:.14em; text-transform:uppercase;
+         color:var(--gold); margin:0 0 4px; font-weight:600}
+h1,h2,h3,h4{line-height:1.25; text-wrap:balance}
+section.doc h1{font-family:var(--serif); font-weight:600; font-size:26px; margin:4px 0 14px}
+section.doc h2{font-family:var(--serif); font-weight:600; font-size:20.5px;
+               margin:28px 0 8px; scroll-margin-top:78px}
+section.doc h3{font-size:15px; margin:22px 0 6px; color:var(--soft);
+               letter-spacing:.02em; font-weight:650; scroll-margin-top:78px}
 p{margin:0 0 13px}
-strong{font-weight:640}
+strong{font-weight:650}
 a{color:var(--accent)}
 .xref{text-decoration:none; border-bottom:1px dashed var(--accent)}
-code{font:0.86em/1.4 ui-monospace,SFMono-Regular,Menlo,monospace;
-     background:var(--accent-soft); padding:.12em .38em; border-radius:5px}
+code{font:0.86em/1.4 var(--mono); background:var(--accent-soft);
+     padding:.12em .38em; border-radius:5px}
 pre{background:var(--panel); border:1px solid var(--line); border-radius:11px;
     padding:13px; overflow-x:auto; -webkit-overflow-scrolling:touch; font-size:13px}
 pre code{background:none; padding:0}
@@ -333,27 +354,29 @@ blockquote{margin:0 0 13px; padding:2px 0 2px 14px;
 blockquote p:last-child{margin-bottom:0}
 ul,ol{margin:0 0 13px; padding-left:1.3em}
 li{margin:0 0 6px}
-hr{border:0; border-top:1px solid var(--line); margin:22px 0}
+hr{border:0; border-top:1px solid var(--line); margin:24px 0}
 hr.scene-break{text-align:center; border:0}
 hr.scene-break:after{content:"* * *"; letter-spacing:.4em; color:var(--faint)}
 
-/* tables scroll themselves; the page never scrolls sideways */
+/* tables scroll themselves; the page body never scrolls sideways */
 .table-wrap{overflow-x:auto; -webkit-overflow-scrolling:touch;
             border:1px solid var(--line); border-radius:11px; margin:0 0 15px}
 table{border-collapse:collapse; width:100%; font-size:14.5px}
 th,td{text-align:left; padding:9px 12px; border-bottom:1px solid var(--line);
       vertical-align:top}
-th{background:var(--accent-soft); font-size:12.5px; letter-spacing:.03em;
-   white-space:nowrap; position:sticky; top:0}
+th{background:var(--accent-soft); font-size:12px; letter-spacing:.04em;
+   text-transform:uppercase; color:var(--soft); white-space:nowrap;
+   position:sticky; top:0}
 tr:last-child td{border-bottom:0}
 td:nth-child(n+3){font-variant-numeric:tabular-nums}
 
 .plate{margin:0 0 16px}
 .plate img{width:100%; height:auto; border-radius:11px; border:1px solid var(--line);
            display:block}
-.plate figcaption{color:var(--faint); font-size:13px; margin-top:7px; text-align:center}
+.plate figcaption{color:var(--faint); font-size:13px; margin-top:7px; text-align:center;
+                  font-style:italic}
 
-mark{background:var(--mark); color:inherit; border-radius:3px; padding:0 .1em}
+mark{background:var(--mark); color:var(--mark-ink); border-radius:3px; padding:0 .1em}
 .hidden{display:none !important}
 .nores{color:var(--soft); padding:26px 4px; text-align:center}
 .count{color:var(--faint); font-size:13.5px; margin:0 0 18px}
@@ -362,7 +385,7 @@ mark{background:var(--mark); color:inherit; border-radius:3px; padding:0 .1em}
      z-index:20; width:46px; height:46px; border-radius:50%; border:1px solid var(--line);
      background:var(--panel); color:var(--ink); font-size:18px; cursor:pointer;
      opacity:0; pointer-events:none; transition:opacity .2s;
-     box-shadow:0 4px 16px rgba(0,0,0,.14)}
+     box-shadow:0 4px 16px rgba(4,12,13,.18)}
 .top.on{opacity:1; pointer-events:auto}
 """
 
@@ -380,17 +403,20 @@ JS = r"""
   scrim.addEventListener('click',function(){setDrawer(false)});
   $$('#drawer a').forEach(function(a){a.addEventListener('click',function(){setDrawer(false)})});
 
-  // theme toggle: follow the system until the reader overrides it
+  // Theme toggle: follow the system until the reader overrides it. Absent when
+  // hosted, because the viewer supplies its own control.
   var tb=$('#theme');
-  try{ var saved=localStorage.getItem('lol-theme');
-       if(saved) document.documentElement.setAttribute('data-theme',saved); }catch(e){}
-  tb.addEventListener('click',function(){
-    var cur=document.documentElement.getAttribute('data-theme');
-    if(!cur){ cur = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark':'light'; }
-    var next = cur==='dark' ? 'light':'dark';
-    document.documentElement.setAttribute('data-theme',next);
-    try{ localStorage.setItem('lol-theme',next); }catch(e){}
-  });
+  if(tb){
+    try{ var saved=localStorage.getItem('lol-theme');
+         if(saved) document.documentElement.setAttribute('data-theme',saved); }catch(e){}
+    tb.addEventListener('click',function(){
+      var cur=document.documentElement.getAttribute('data-theme');
+      if(!cur){ cur = matchMedia('(prefers-color-scheme:dark)').matches ? 'dark':'light'; }
+      var next = cur==='dark' ? 'light':'dark';
+      document.documentElement.setAttribute('data-theme',next);
+      try{ localStorage.setItem('lol-theme',next); }catch(e){}
+    });
+  }
 
   // --- search -------------------------------------------------------------
   var docs=$$('section.doc').map(function(el){
@@ -475,9 +501,9 @@ def render(sections, manifest, fragment=False):
 
     body.append(
         '<div class="hero" id="hero">'
-        '<h1>Legend of Litiguh — Master Codex</h1>'
-        '<p>World, series design, and craft notes. Book I, <em>Stone of Matter</em>, '
-        'is fully ingested; Books 2–3 inherit this codex.</p>'
+        '<h1>Legend of Litiguh</h1>'
+        '<p>Master codex — world, series design, and craft notes. Book I, '
+        '<em>Stone of Matter</em>, is fully ingested; Books 2–3 inherit it.</p>'
         '<ul class="stats">'
         '<li><b>%s</b> words</li><li><b>%d</b> chapters</li><li><b>%d</b> scenes</li>'
         '<li><b>%d</b> documents</li></ul>'
@@ -502,18 +528,24 @@ def render(sections, manifest, fragment=False):
                 % (d['id'], mdlite.esc(d['title']), mdlite.esc(s['name']),
                    d['body'], mdlite.esc(d['path'])))
 
+    # When hosted, the viewer already has a theme control; a second one that
+    # fights it is worse than none.
+    theme_btn = ('' if fragment else
+                 '<button class="btn" id="theme" aria-label="Toggle light or dark">◐</button>')
+
     shell = """<div class="bar"><div class="bar-row">
 <button class="btn" id="menu" aria-label="Contents">☰</button>
 <input id="q" type="search" inputmode="search" autocapitalize="off" autocorrect="off"
        spellcheck="false" placeholder="Search the codex…" aria-label="Search the codex"/>
-<button class="btn" id="theme" aria-label="Toggle light or dark">◐</button>
+{theme_btn}
 </div></div>
 <div class="scrim" id="scrim"></div>
 <nav class="drawer" id="drawer" aria-hidden="true">{nav}</nav>
 <main>{body}</main>
 <button class="top" id="top" aria-label="Back to top">↑</button>
 <style>{css}</style>
-<script>{js}</script>""".format(nav='\n'.join(nav), body='\n'.join(body), css=CSS, js=JS)
+<script>{js}</script>""".format(nav='\n'.join(nav), body='\n'.join(body),
+                                css=CSS, js=JS, theme_btn=theme_btn)
 
     if fragment:
         return '<title>Legend of Litiguh — Master Codex</title>\n' + shell
@@ -526,8 +558,8 @@ def render(sections, manifest, fragment=False):
 <meta name="apple-mobile-web-app-capable" content="yes"/>
 <meta name="apple-mobile-web-app-title" content="LoL Codex"/>
 <meta name="apple-mobile-web-app-status-bar-style" content="default"/>
-<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)"/>
-<meta name="theme-color" content="#14140f" media="(prefers-color-scheme: dark)"/>
+<meta name="theme-color" content="#f2f6f5" media="(prefers-color-scheme: light)"/>
+<meta name="theme-color" content="#0a1517" media="(prefers-color-scheme: dark)"/>
 <meta name="description" content="Legend of Litiguh master codex — world, series design, and craft notes."/>
 <title>Legend of Litiguh — Master Codex</title>
 </head>
