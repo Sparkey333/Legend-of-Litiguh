@@ -1,0 +1,36 @@
+{
+  "step": "step-01",
+  "name": "Step 1 — One-sentence summary",
+  "rules": "One sentence, 15 words or fewer. No character names. Big picture tied to personal stakes.",
+  "variants": [
+    {
+      "lens": "universe",
+      "label": "The concealed island",
+      "content": "> **A concealed island trains its children to guard a Stone that corrupts whoever covets it.**\n\n15 words. Leads with the premise a reader of this series needs first: the Stones are hidden, not sought, and guarding one is an inherited job rather than a quest.",
+      "rationale": "Foregrounds what is structurally true of the whole seven-book architecture — concealment, inheritance, and a magic system whose danger is desire — so the sentence still holds for Books 2 and 3."
+    },
+    {
+      "lens": "craft",
+      "label": "The prize is the wound",
+      "content": "> **A boy wins the trials he wanted, and the prize is the thing destroying him.**\n\n15 words. Names the engine rather than the setting: the protagonist's appetite is the vulnerability, and victory is the mechanism of ruin.",
+      "rationale": "Ingermanson wants the big picture welded to the personal stakes in one breath. This puts the corruption engine in the sentence, so every downstream disaster has to answer to it."
+    },
+    {
+      "lens": "market",
+      "label": "Brother or power",
+      "content": "> **A boy must choose between his brother and the power he has always wanted.**\n\n14 words. The cleanest emotional hook in the book, and the one a browsing reader understands instantly.",
+      "rationale": "Sells the book in a single line by naming the only stake a stranger already cares about — a brother — rather than a magic system they have not learned yet."
+    }
+  ],
+  "verdict": {
+    "best_lens": "craft",
+    "why": "The craft line is the only one of the three that carries the book's actual inversion: there is no Refusal of the Call here, because the protagonist competes for the Trials and wants them. A sentence that says he 'must be tested' or 'must choose' makes him passive, which misdescribes the novel. Naming appetite as the flaw also gives Step 2 a hard constraint — any disaster that does not turn on wanting is not this book's disaster.",
+    "revision_notes": "Tightened 'wins the trials he wanted' to 'competes for the power he wants' so the sentence covers the whole arc rather than only Part IV, and swapped 'the prize is the thing destroying him' for 'winning is how it takes him' — active, and it names the mechanism instead of the object. Held the universe lens's concealment idea back deliberately: at 15 words, setting and engine will not both fit, and the engine is the one Step 2 has to inherit.",
+    "recommended": "> **A boy competes for the power he wants, and winning is how it takes him.**\n\n15 words. No character names.\n\n### What each clause is doing\n\n**\"Competes for.\"** Not *is chosen for*, not *must undertake*. Ammon qualifies for the Trials and wants them badly. Campbell's Refusal of the Call is simply absent from this novel, and any one-sentence summary that implies reluctance is describing a different book.\n\n**\"The power he wants.\"** The Creation Stones are not a MacGuffin to be fetched — they are a temptation to be survived. Gwendolyn refuses her strongest technique in Chapter II because it is addicting, and that refusal is the moral system the whole novel is built on.\n\n**\"Winning is how it takes him.\"** The corruption arrives through success, not through defeat. The Morningstar works by offering, never by siege, and the celestial tier is forbidden to intervene. There is no rescue available, so the danger has to come from inside the protagonist — and it does.\n\n### What it gives up\n\nConcealment. The island's secrecy is the premise of Part I and the reason Gwendolyn dies, and this sentence does not carry it. At fifteen words, setting and engine will not both fit, and Step 2's first sentence is the right place to establish the world. Keep the *concealed island* framing for series-level copy, where it has to cover all seven Stones.",
+    "scores": [
+      { "lens": "universe", "form": 10, "truth": 9, "power": 6, "total": 25, "note": "Exactly 15 words, no names, and true to the series architecture. But 'trains its children to guard' is institutional and static — it describes an arrangement rather than a story, and no one is at risk in it." },
+      { "lens": "craft", "form": 10, "truth": 10, "power": 9, "total": 29, "note": "15 words, no names, and the only variant that gets the appetite inversion right. Slightly abstract on first read, which the revision fixes by making the verb active." },
+      { "lens": "market", "form": 9, "truth": 7, "power": 10, "total": 26, "note": "The strongest hook by some distance, but it gives away Chapter XXXVI, and 'must choose' implies the dilemma resolves cleanly — Ammon refuses the shape of the offer without refusing the power. Excellent jacket copy, wrong as a design document." }
+    ]
+  }
+}

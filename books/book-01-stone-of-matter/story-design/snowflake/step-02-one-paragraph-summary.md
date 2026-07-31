@@ -54,7 +54,7 @@ buying.
 | I — The Wind Caves | 52,525 | Setup + D1, then ten years of the world worth losing |
 | II — Leviticum | 48,802 | Escalation; the institution, the rivals, the week |
 | III — Dark Windows | 40,712 | **D2** |
-| IV — Trials of Guardians | 52,405 | **D3** + resolution |
+| IV — Trials of Guardians | 52,385 | **D3** + resolution |
 
 Part III is the shortest by 8,000 words and the tightest — 18 scenes against Part I's 29.
 The book accelerates into its second disaster, which is correct Snowflake practice.
