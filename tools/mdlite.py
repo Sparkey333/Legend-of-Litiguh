@@ -58,6 +58,28 @@ def inline(s):
     return _SLOT.sub(lambda m: '<code>%s</code>' % esc(codes[int(m.group(1))]), s)
 
 
+_ROMAN = re.compile(r'^M{0,3}(CM|CD|D?C{0,3})(XC|XL|L?X{0,3})(IX|IV|V?I{0,3})$')
+
+
+def titlecase(s):
+    """Title-case a heading without destroying Roman numerals.
+
+    `str.title()` turns "CHAPTER XVII" into "Chapter Xvii". A token keeps its
+    case when it was already all-caps in the source *and* parses as a Roman
+    numeral -- both conditions, so an ordinary word that happens to be spelled
+    from Roman characters is still title-cased normally.
+    """
+    out = []
+    for tok in re.split(r'(\s+|—|–|-)', s):
+        if not tok.strip():
+            out.append(tok)
+        elif tok.isupper() and _ROMAN.match(tok):
+            out.append(tok)
+        else:
+            out.append(tok.title())
+    return ''.join(out)
+
+
 def slug(s):
     s = re.sub(r'<[^>]+>', '', s).lower()
     s = re.sub(r'[^a-z0-9]+', '-', s).strip('-')

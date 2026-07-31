@@ -231,7 +231,7 @@ def build(book_dir, out_path):
     for c in chapters:
         if c['part'] != seen_part:
             seen_part = c['part']
-            label = 'Part %s — %s' % (c['part'], c['part_title'].title())
+            label = 'Part %s — %s' % (c['part'], mdlite.titlecase(c['part_title']))
             add_doc('part-%s' % c['part'].lower(), 'part-%s' % c['part'].lower(),
                     label,
                     '<div class="part"><span class="num">Part %s</span>'
@@ -244,9 +244,9 @@ def build(book_dir, out_path):
         if c.get('epigraph'):
             body = body.replace('<p>', '<p class="epigraph">', 1)
 
-        label = c['name'].title()
+        label = mdlite.titlecase(c['name'])
         if c.get('subtitle'):
-            label += ' — ' + c['subtitle'].title()
+            label += ' — ' + mdlite.titlecase(c['subtitle'])
         add_doc('ch%03d' % (c['num'] + 1), 'ch%03d' % (c['num'] + 1),
                 label, body, in_toc=label, level=2)
 
@@ -257,7 +257,7 @@ def build(book_dir, out_path):
         if not f.exists():
             continue
         md = f.read_text('utf-8')
-        title = mdlite.first_heading(md) or f.stem.replace('-', ' ')
+        title = mdlite.first_heading(md) or mdlite.titlecase(f.stem.replace('-', ' '))
         add_doc('bm-' + f.stem.lower(), 'bm-' + f.stem.lower(), title,
                 '<div class="matter">%s</div>' % mdlite.render(md),
                 etype='backmatter', in_toc=title, level=1)

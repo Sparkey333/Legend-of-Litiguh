@@ -1,0 +1,563 @@
+{
+  "slug": "stone-of-matter",
+  "title": "Stone of Matter",
+  "subtitle": "Legend of Litiguh, Book I",
+  "series": "Legend of Litiguh",
+  "author": "B. L. Barkey",
+  "published": "2019, Wolf Den Publishing",
+  "isbn": "9781093422160",
+  "logline": "A boy raised to want power is given it, and the thing that ruins him is not the darkness outside but how gladly he reaches for it.",
+  "totals": {
+    "words": 194674,
+    "body_words": 194424,
+    "chapters": 39,
+    "scenes": 96,
+    "parts": 4,
+    "back_matter_words": 250
+  },
+  "elements": {
+    "spirit": {
+      "name": "Spirit",
+      "tag": "The Watchers",
+      "hue": "oklch(0.72 0.14 75)"
+    },
+    "air": {
+      "name": "Air",
+      "tag": "The Ascent",
+      "hue": "oklch(0.78 0.10 220)"
+    },
+    "water": {
+      "name": "Water",
+      "tag": "The Descent",
+      "hue": "oklch(0.62 0.14 235)"
+    },
+    "fire": {
+      "name": "Fire",
+      "tag": "The Trial",
+      "hue": "oklch(0.62 0.22 30)"
+    },
+    "earth": {
+      "name": "Earth",
+      "tag": "The Ordinary World",
+      "hue": "oklch(0.55 0.10 130)"
+    }
+  },
+  "parts": [
+    {
+      "roman": "I",
+      "title": "The Wind Caves",
+      "folder": "Part-I-The-Wind-Caves",
+      "words": 52525,
+      "scenes": 29,
+      "chapters": [
+        {
+          "num": 0,
+          "kind": "prologue",
+          "name": "Prologue",
+          "subtitle": "",
+          "epigraph": "",
+          "words": 124,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/00-Prologue.md",
+          "celestial": true,
+          "element": "spirit"
+        },
+        {
+          "num": 1,
+          "kind": "chapter",
+          "name": "Chapter I",
+          "subtitle": "Prelude – Light Creation",
+          "epigraph": "1,000 years after the Great Fire…",
+          "words": 1665,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/01-Chapter-I-Prelude-Light-Creation.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 2,
+          "kind": "chapter",
+          "name": "Chapter II",
+          "subtitle": "Prelude – Seven Stones",
+          "epigraph": "108 years later…",
+          "words": 4161,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/02-Chapter-II-Prelude-Seven-Stones.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 3,
+          "kind": "chapter",
+          "name": "Chapter III",
+          "subtitle": "Brothers",
+          "epigraph": "The next day...",
+          "words": 1976,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/03-Chapter-III-Brothers.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 4,
+          "kind": "chapter",
+          "name": "Chapter IV",
+          "subtitle": "Cloud Mountain",
+          "epigraph": "Ten years later…",
+          "words": 3684,
+          "scenes": 2,
+          "file": "Part-I-The-Wind-Caves/04-Chapter-IV-Cloud-Mountain.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 5,
+          "kind": "chapter",
+          "name": "Chapter V",
+          "subtitle": "Cephas Island",
+          "epigraph": "",
+          "words": 4097,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/05-Chapter-V-Cephas-Island.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 6,
+          "kind": "chapter",
+          "name": "Chapter VI",
+          "subtitle": "Interlude – The Master Levitian",
+          "epigraph": "",
+          "words": 1432,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/06-Chapter-VI-Interlude-The-Master-Levitian.md",
+          "celestial": true,
+          "element": "spirit"
+        },
+        {
+          "num": 7,
+          "kind": "chapter",
+          "name": "Chapter VII",
+          "subtitle": "High Forest",
+          "epigraph": "",
+          "words": 6844,
+          "scenes": 3,
+          "file": "Part-I-The-Wind-Caves/07-Chapter-VII-High-Forest.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 8,
+          "kind": "chapter",
+          "name": "Chapter VIII",
+          "subtitle": "Wind Caves",
+          "epigraph": "",
+          "words": 8031,
+          "scenes": 5,
+          "file": "Part-I-The-Wind-Caves/08-Chapter-VIII-Wind-Caves.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 9,
+          "kind": "chapter",
+          "name": "Chapter IX",
+          "subtitle": "Song Of Stardust",
+          "epigraph": "",
+          "words": 4441,
+          "scenes": 4,
+          "file": "Part-I-The-Wind-Caves/09-Chapter-IX-Song-Of-Stardust.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 10,
+          "kind": "chapter",
+          "name": "Chapter X",
+          "subtitle": "Lake Of Light",
+          "epigraph": "",
+          "words": 8144,
+          "scenes": 5,
+          "file": "Part-I-The-Wind-Caves/10-Chapter-X-Lake-Of-Light.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 11,
+          "kind": "chapter",
+          "name": "Chapter XI",
+          "subtitle": "Dark Energy",
+          "epigraph": "",
+          "words": 5954,
+          "scenes": 3,
+          "file": "Part-I-The-Wind-Caves/11-Chapter-XI-Dark-Energy.md",
+          "celestial": false,
+          "element": "earth"
+        },
+        {
+          "num": 12,
+          "kind": "chapter",
+          "name": "Chapter XII",
+          "subtitle": "Sleepwalker",
+          "epigraph": "",
+          "words": 1972,
+          "scenes": 1,
+          "file": "Part-I-The-Wind-Caves/12-Chapter-XII-Sleepwalker.md",
+          "celestial": false,
+          "element": "earth"
+        }
+      ],
+      "element": "earth",
+      "tag": "The Ordinary World",
+      "share": 27.0
+    },
+    {
+      "roman": "II",
+      "title": "Leviticum",
+      "folder": "Part-II-Leviticum",
+      "words": 48802,
+      "scenes": 22,
+      "chapters": [
+        {
+          "num": 13,
+          "kind": "chapter",
+          "name": "Chapter XIII",
+          "subtitle": "Interlude – Light Watching",
+          "epigraph": "Onesday",
+          "words": 1707,
+          "scenes": 1,
+          "file": "Part-II-Leviticum/13-Chapter-XIII-Interlude-Light-Watching.md",
+          "celestial": true,
+          "element": "spirit"
+        },
+        {
+          "num": 14,
+          "kind": "chapter",
+          "name": "Chapter XIV",
+          "subtitle": "The Leviticum",
+          "epigraph": "",
+          "words": 8539,
+          "scenes": 4,
+          "file": "Part-II-Leviticum/14-Chapter-XIV-The-Leviticum.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 15,
+          "kind": "chapter",
+          "name": "Chapter XV",
+          "subtitle": "Worlds",
+          "epigraph": "Twosday",
+          "words": 6234,
+          "scenes": 2,
+          "file": "Part-II-Leviticum/15-Chapter-XV-Worlds.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 16,
+          "kind": "chapter",
+          "name": "Chapter XVI",
+          "subtitle": "Gardens",
+          "epigraph": "",
+          "words": 7550,
+          "scenes": 3,
+          "file": "Part-II-Leviticum/16-Chapter-XVI-Gardens.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 17,
+          "kind": "chapter",
+          "name": "Chapter XVII",
+          "subtitle": "Circles Of Life",
+          "epigraph": "Threesday",
+          "words": 5580,
+          "scenes": 3,
+          "file": "Part-II-Leviticum/17-Chapter-XVII-Circles-Of-Life.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 18,
+          "kind": "chapter",
+          "name": "Chapter XVIII",
+          "subtitle": "Starfish",
+          "epigraph": "",
+          "words": 7583,
+          "scenes": 4,
+          "file": "Part-II-Leviticum/18-Chapter-XVIII-Starfish.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 19,
+          "kind": "chapter",
+          "name": "Chapter XIX",
+          "subtitle": "Emerald Whirlpool",
+          "epigraph": "",
+          "words": 4248,
+          "scenes": 1,
+          "file": "Part-II-Leviticum/19-Chapter-XIX-Emerald-Whirlpool.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 20,
+          "kind": "chapter",
+          "name": "Chapter XX",
+          "subtitle": "Keychain",
+          "epigraph": "",
+          "words": 3501,
+          "scenes": 2,
+          "file": "Part-II-Leviticum/20-Chapter-XX-Keychain.md",
+          "celestial": false,
+          "element": "air"
+        },
+        {
+          "num": 21,
+          "kind": "chapter",
+          "name": "Chapter XXI",
+          "subtitle": "Dark Desires",
+          "epigraph": "",
+          "words": 3860,
+          "scenes": 2,
+          "file": "Part-II-Leviticum/21-Chapter-XXI-Dark-Desires.md",
+          "celestial": false,
+          "element": "air"
+        }
+      ],
+      "element": "air",
+      "tag": "The Ascent",
+      "share": 25.1
+    },
+    {
+      "roman": "III",
+      "title": "Dark Windows",
+      "folder": "Part-III-Dark-Windows",
+      "words": 40712,
+      "scenes": 18,
+      "chapters": [
+        {
+          "num": 22,
+          "kind": "chapter",
+          "name": "Chapter XXII",
+          "subtitle": "Interlude – Light Suspicion",
+          "epigraph": "",
+          "words": 2062,
+          "scenes": 1,
+          "file": "Part-III-Dark-Windows/22-Chapter-XXII-Interlude-Light-Suspicion.md",
+          "celestial": true,
+          "element": "spirit"
+        },
+        {
+          "num": 23,
+          "kind": "chapter",
+          "name": "Chapter XXIII",
+          "subtitle": "Cold Blood",
+          "epigraph": "Fivesday",
+          "words": 8714,
+          "scenes": 4,
+          "file": "Part-III-Dark-Windows/23-Chapter-XXIII-Cold-Blood.md",
+          "celestial": false,
+          "element": "water"
+        },
+        {
+          "num": 24,
+          "kind": "chapter",
+          "name": "Chapter XXIV",
+          "subtitle": "Equilibria",
+          "epigraph": "",
+          "words": 5497,
+          "scenes": 2,
+          "file": "Part-III-Dark-Windows/24-Chapter-XXIV-Equilibria.md",
+          "celestial": false,
+          "element": "water"
+        },
+        {
+          "num": 25,
+          "kind": "chapter",
+          "name": "Chapter XXV",
+          "subtitle": "Glowfish",
+          "epigraph": "",
+          "words": 2376,
+          "scenes": 1,
+          "file": "Part-III-Dark-Windows/25-Chapter-XXV-Glowfish.md",
+          "celestial": false,
+          "element": "water"
+        },
+        {
+          "num": 26,
+          "kind": "chapter",
+          "name": "Chapter XXVI",
+          "subtitle": "Family Night",
+          "epigraph": "",
+          "words": 7358,
+          "scenes": 4,
+          "file": "Part-III-Dark-Windows/26-Chapter-XXVI-Family-Night.md",
+          "celestial": false,
+          "element": "water"
+        },
+        {
+          "num": 27,
+          "kind": "chapter",
+          "name": "Chapter XXVII",
+          "subtitle": "The Glass Storm",
+          "epigraph": "",
+          "words": 9231,
+          "scenes": 4,
+          "file": "Part-III-Dark-Windows/27-Chapter-XXVII-The-Glass-Storm.md",
+          "celestial": false,
+          "element": "water"
+        },
+        {
+          "num": 28,
+          "kind": "chapter",
+          "name": "Chapter XXVIII",
+          "subtitle": "The Gathering",
+          "epigraph": "",
+          "words": 5474,
+          "scenes": 2,
+          "file": "Part-III-Dark-Windows/28-Chapter-XXVIII-The-Gathering.md",
+          "celestial": false,
+          "element": "water"
+        }
+      ],
+      "element": "water",
+      "tag": "The Descent",
+      "share": 20.9
+    },
+    {
+      "roman": "IV",
+      "title": "Trials Of Guardians",
+      "folder": "Part-IV-Trials-Of-Guardians",
+      "words": 52385,
+      "scenes": 27,
+      "chapters": [
+        {
+          "num": 29,
+          "kind": "chapter",
+          "name": "Chapter XXIX",
+          "subtitle": "Interlude – Light Foreseen",
+          "epigraph": "",
+          "words": 3628,
+          "scenes": 1,
+          "file": "Part-IV-Trials-Of-Guardians/29-Chapter-XXIX-Interlude-Light-Foreseen.md",
+          "celestial": true,
+          "element": "spirit"
+        },
+        {
+          "num": 30,
+          "kind": "chapter",
+          "name": "Chapter XXX",
+          "subtitle": "Dark Portals",
+          "epigraph": "",
+          "words": 4666,
+          "scenes": 2,
+          "file": "Part-IV-Trials-Of-Guardians/30-Chapter-XXX-Dark-Portals.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 31,
+          "kind": "chapter",
+          "name": "Chapter XXXI",
+          "subtitle": "The Trials Begin",
+          "epigraph": "",
+          "words": 4298,
+          "scenes": 1,
+          "file": "Part-IV-Trials-Of-Guardians/31-Chapter-XXXI-The-Trials-Begin.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 32,
+          "kind": "chapter",
+          "name": "Chapter XXXII",
+          "subtitle": "The First Key",
+          "epigraph": "",
+          "words": 8857,
+          "scenes": 3,
+          "file": "Part-IV-Trials-Of-Guardians/32-Chapter-XXXII-The-First-Key.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 33,
+          "kind": "chapter",
+          "name": "Chapter XXXIII",
+          "subtitle": "The Second Key",
+          "epigraph": "",
+          "words": 2811,
+          "scenes": 2,
+          "file": "Part-IV-Trials-Of-Guardians/33-Chapter-XXXIII-The-Second-Key.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 34,
+          "kind": "chapter",
+          "name": "Chapter XXXIV",
+          "subtitle": "Temple Center",
+          "epigraph": "",
+          "words": 8082,
+          "scenes": 4,
+          "file": "Part-IV-Trials-Of-Guardians/34-Chapter-XXXIV-Temple-Center.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 35,
+          "kind": "chapter",
+          "name": "Chapter XXXV",
+          "subtitle": "Kokua Alone",
+          "epigraph": "",
+          "words": 5673,
+          "scenes": 2,
+          "file": "Part-IV-Trials-Of-Guardians/35-Chapter-XXXV-Kokua-Alone.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 36,
+          "kind": "chapter",
+          "name": "Chapter XXXVI",
+          "subtitle": "Choices",
+          "epigraph": "",
+          "words": 7813,
+          "scenes": 7,
+          "file": "Part-IV-Trials-Of-Guardians/36-Chapter-XXXVI-Choices.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 37,
+          "kind": "chapter",
+          "name": "Chapter XXXVII",
+          "subtitle": "A New Path",
+          "epigraph": "",
+          "words": 5747,
+          "scenes": 3,
+          "file": "Part-IV-Trials-Of-Guardians/37-Chapter-XXXVII-A-New-Path.md",
+          "celestial": false,
+          "element": "fire"
+        },
+        {
+          "num": 38,
+          "kind": "epilogue",
+          "name": "Epilogue",
+          "subtitle": "",
+          "epigraph": "",
+          "words": 810,
+          "scenes": 2,
+          "file": "Part-IV-Trials-Of-Guardians/38-Epilogue.md",
+          "celestial": true,
+          "element": "spirit"
+        }
+      ],
+      "element": "fire",
+      "tag": "The Trial",
+      "share": 26.9
+    }
+  ]
+}
