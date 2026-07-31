@@ -125,16 +125,16 @@ def chapter_map(manifest):
     back = [c for c in manifest['chapters'] if not c['folder'].startswith('Part-')]
     rows = ['| # | Chapter | Part | Words | Scenes |', '|---|---|---|---|---|']
     for c in ch:
-        name = c['name'].title()
+        name = mdlite.titlecase(c['name'])
         if c.get('subtitle'):
-            name += ' — ' + c['subtitle'].title()
+            name += ' — ' + mdlite.titlecase(c['subtitle'])
         rows.append('| %s | %s | %s | %s | %d |'
                     % (c['num'] or '—', name, c['part'],
                        format(c['words'], ','), c['scenes']))
     scenes = sum(c['scenes'] for c in ch)
     parts = {}
     for c in ch:
-        p = parts.setdefault(c['part'], {'t': c['part_title'].title(), 'w': 0, 's': 0, 'c': 0})
+        p = parts.setdefault(c['part'], {'t': mdlite.titlecase(c['part_title']), 'w': 0, 's': 0, 'c': 0})
         p['w'] += c['words']; p['s'] += c['scenes']; p['c'] += 1
     body_words = sum(c['words'] for c in ch)
     prows = ['| Part | Title | Chapters | Words | Scenes | Share |', '|---|---|---|---|---|---|']
@@ -153,7 +153,7 @@ def chapter_map(manifest):
         '**%s** adds %d words of back matter (%s).'
         % (format(body_words, ','), format(manifest['total_words'], ','),
            sum(c['words'] for c in back),
-           ', '.join(c['name'].title() for c in back)),
+           ', '.join(mdlite.titlecase(c['name']) for c in back)),
         '',
         '## Every chapter', '', *rows, '',
         '**%s words · %d chapters · %d scenes.**'
@@ -199,7 +199,7 @@ def build_docs():
                 print('  ! missing, skipped: %s' % p, file=sys.stderr)
                 continue
             md = f.read_text('utf-8')
-            title = mdlite.first_heading(md) or Path(p).stem.replace('-', ' ').title()
+            title = mdlite.first_heading(md) or mdlite.titlecase(Path(p).stem.replace('-', ' '))
             # Documents title themselves for standalone reading ("Glossary — Legend
             # of Litiguh"). In a nav for this series, the suffix is pure noise.
             title = re.sub(r'\s*[—-]\s*(Legend of Litiguh|Stone of Matter)$', '', title)

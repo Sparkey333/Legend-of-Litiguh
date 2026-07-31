@@ -1,2 +1,8 @@
 __pycache__/
 *.pyc
+app/node_modules/
+app/.output/
+app/.tanstack/
+app/.wrangler/
+app/dist/
+app/package-lock.json
