@@ -5,10 +5,12 @@ import { Link } from "@tanstack/react-router";
  * page only, so the other routes had no way back.
  */
 const TABS = [
+  { to: "/cephas", label: "Cephas" },
   { to: "/snowflake", label: "Snowflake" },
   { to: "/manuscript", label: "Manuscript" },
   { to: "/repo", label: "Repo" },
   { to: "/studio", label: "Studio" },
+  { to: "/desktop", label: "Desktop" },
 ] as const;
 
 export function SiteNav({ overlay = true }: { overlay?: boolean }) {

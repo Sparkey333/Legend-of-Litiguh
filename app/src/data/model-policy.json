@@ -1,0 +1,147 @@
+{
+  "note": "Which model is allowed to touch which task. The rule is local-first: a task may only escalate to a paid tier if its class demands it, and the runner refuses to spend on work a free local model can do. Edit this file to change policy — the UI and the runner both read it.",
+  "tiers": [
+    {
+      "id": "local-small",
+      "label": "Local · small",
+      "runner": "ollama",
+      "examples": ["llama3.2:3b", "qwen2.5:3b", "phi4-mini"],
+      "cost_per_mtok": 0,
+      "ram_gb": 8,
+      "good_at": "Mechanical text work with a clear spec and a checkable result.",
+      "bad_at": "Anything needing the whole manuscript in context, or taste."
+    },
+    {
+      "id": "local-mid",
+      "label": "Local · mid",
+      "runner": "ollama",
+      "examples": ["qwen2.5:14b", "gemma3:12b", "mistral-small"],
+      "cost_per_mtok": 0,
+      "ram_gb": 16,
+      "good_at": "Summarising a chapter, drafting a scene card, tagging entities, first-pass continuity checks.",
+      "bad_at": "Long-range consistency across all 39 chapters."
+    },
+    {
+      "id": "local-large",
+      "label": "Local · large",
+      "runner": "ollama",
+      "examples": ["qwen2.5:32b", "llama3.3:70b-q4"],
+      "cost_per_mtok": 0,
+      "ram_gb": 48,
+      "good_at": "Snowflake step expansion, dossier drafting, scene-list generation.",
+      "bad_at": "Final prose. It will sound like a model."
+    },
+    {
+      "id": "byok-cheap",
+      "label": "BYOK · cheap",
+      "runner": "api",
+      "examples": ["claude-haiku-4-5", "gpt-4.1-mini", "gemini-flash"],
+      "cost_per_mtok": 1,
+      "good_at": "High-volume passes where local is too slow — bulk tagging, batch summarisation.",
+      "bad_at": "Judgement calls you would defend to a reader."
+    },
+    {
+      "id": "byok-strong",
+      "label": "BYOK · strong",
+      "runner": "api",
+      "examples": ["claude-opus-5", "claude-sonnet-5"],
+      "cost_per_mtok": 15,
+      "good_at": "Craft judgement, canon arbitration, anything that becomes source of truth.",
+      "bad_at": "Being cheap. Gate it."
+    }
+  ],
+  "classes": [
+    {
+      "id": "extract",
+      "label": "Extraction",
+      "what": "Pull structured data out of text that already exists.",
+      "min_tier": "local-small",
+      "max_tier": "local-mid",
+      "why_capped": "The answer is checkable against the source, so paying more buys nothing.",
+      "examples": ["Count place mentions", "Tag entities in a chapter", "Split scenes on breaks"]
+    },
+    {
+      "id": "summarise",
+      "label": "Summary",
+      "what": "Compress something long into something short.",
+      "min_tier": "local-mid",
+      "max_tier": "byok-cheap",
+      "why_capped": "Quality plateaus early. Escalate only when the summary becomes canon.",
+      "examples": ["Chapter précis", "Scene card from prose", "Session log digest"]
+    },
+    {
+      "id": "expand",
+      "label": "Snowflake expansion",
+      "what": "Grow one step of the Snowflake into the next.",
+      "min_tier": "local-large",
+      "max_tier": "byok-strong",
+      "why_capped": "Steps 1–6 are structural and local handles them. Steps 7–10 shape the book.",
+      "examples": ["Step 2 → step 4", "Character summary → dossier", "Synopsis → scene list"]
+    },
+    {
+      "id": "continuity",
+      "label": "Continuity check",
+      "what": "Find where the world contradicts itself.",
+      "min_tier": "local-mid",
+      "max_tier": "byok-strong",
+      "why_capped": "Cheap models find the easy ones. The expensive ones are worth it for cross-book drift.",
+      "examples": ["Is Lumena a place or a person?", "Does Book 2 contradict the codex?"]
+    },
+    {
+      "id": "canon",
+      "label": "Canon arbitration",
+      "what": "Decide what is true in the world, and write it down.",
+      "min_tier": "byok-strong",
+      "max_tier": "byok-strong",
+      "why_capped": "This becomes source of truth for every later book. Never run it cheap.",
+      "examples": ["Resolve a CANON/IMPLIED/OPEN conflict", "Name a Book 3 stone"]
+    },
+    {
+      "id": "prose",
+      "label": "Prose",
+      "what": "Write words that will appear in a book.",
+      "min_tier": "byok-strong",
+      "max_tier": "byok-strong",
+      "why_capped": "Human-authored by default. A model drafts, the author writes.",
+      "examples": ["Draft a scene", "Rewrite a paragraph"]
+    }
+  ],
+  "routines": [
+    {
+      "id": "nightly-extract",
+      "label": "Nightly extraction sweep",
+      "cadence": "daily 03:00",
+      "class": "extract",
+      "tier": "local-small",
+      "what": "Re-run the atlas, entity index, and scene list against the manuscript; open a diff if anything moved.",
+      "cost": "free"
+    },
+    {
+      "id": "session-digest",
+      "label": "Mind Game digest",
+      "cadence": "daily 07:00",
+      "class": "summarise",
+      "tier": "local-mid",
+      "what": "Read yesterday's session log, name the pattern, and propose one question for today.",
+      "cost": "free"
+    },
+    {
+      "id": "parity-sweep",
+      "label": "Feature-parity sweep",
+      "cadence": "weekly",
+      "class": "continuity",
+      "tier": "local-mid",
+      "what": "Walk the parity ledger, pick up every task whose class allows a local tier, and do it.",
+      "cost": "free"
+    },
+    {
+      "id": "canon-review",
+      "label": "Canon review",
+      "cadence": "on request",
+      "class": "canon",
+      "tier": "byok-strong",
+      "what": "Arbitrate anything the cheap passes flagged and could not settle.",
+      "cost": "metered — asks first"
+    }
+  ]
+}
