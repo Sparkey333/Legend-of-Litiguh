@@ -1,0 +1,53 @@
+{
+  "note": "Generated establishing footage, keyed to atlas place ids. Prompts were written from the manuscript passages in app/src/data/atlas.json — the quotation each clip was built from is recorded here so the footage can be checked against canon rather than against memory. URLs are Higgsfield CDN and may expire; job_id is the durable handle.",
+  "provider": "higgsfield",
+  "model": "kling3_0_turbo",
+  "generated": "2026-08-01",
+  "clips": [
+    {
+      "place": "leviticum",
+      "title": "The Leviticum",
+      "job_id": "2eb27c5b-119b-4df0-b9fc-15cc45496e11",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_134949_2eb27c5b-119b-4df0-b9fc-15cc45496e11.mp4",
+      "duration": 5,
+      "aspect": "16:9",
+      "from_canon": "Ammon was once again amazed at the near-perfect smoothness of the quarried stone and curved glass of the walls. / The lights of the Leviticum came into view, illuminating both halves of the building."
+    },
+    {
+      "place": "cloud-mountain",
+      "title": "Cloud Mountain and Mirror Lake",
+      "job_id": "bf2632e9-2a90-482c-a7a6-a4818788c04d",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135034_bf2632e9-2a90-482c-a7a6-a4818788c04d.mp4",
+      "duration": 5,
+      "aspect": "16:9",
+      "from_canon": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite. / a crystalline expanse true to its name, settled within a peaceful clearing of trees."
+    },
+    {
+      "place": "the-corals",
+      "title": "The Corals",
+      "job_id": "059f4cdb-85a7-4d04-9b0d-026bee9a31f4",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135046_059f4cdb-85a7-4d04-9b0d-026bee9a31f4.mp4",
+      "duration": 5,
+      "aspect": "16:9",
+      "from_canon": "This purpose had given him direction ever since that first day swimming the Corals with Mikael."
+    },
+    {
+      "place": "emerald-whirlpool",
+      "title": "Emerald Whirlpool",
+      "job_id": "be7f79fc-8393-4332-879b-483b75abe6db",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135101_be7f79fc-8393-4332-879b-483b75abe6db.mp4",
+      "duration": 5,
+      "aspect": "16:9",
+      "from_canon": "He comes up here sometimes, to stare at the Emerald Whirlpool."
+    },
+    {
+      "place": "guardian-isle",
+      "title": "Guardian Isle",
+      "job_id": "8fe7746c-b4bb-4f04-8d6b-3b7dd4b98631",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135111_8fe7746c-b4bb-4f04-8d6b-3b7dd4b98631.mp4",
+      "duration": 5,
+      "aspect": "16:9",
+      "from_canon": "On the distant Guardian Isle to his left, Ammon could see the illuminated white of the Guardian Temple as it stood forever-lit as a beacon of hope."
+    }
+  ]
+}
