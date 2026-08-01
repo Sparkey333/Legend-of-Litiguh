@@ -1,0 +1,598 @@
+{
+  "island": "Cephas Island",
+  "book": "Stone of Matter",
+  "regions": {
+    "highland": "The highland — mountain, lake, forest, and cave",
+    "coast": "The coast — reef, whirlpool, and the water beyond",
+    "settlement": "The settled island — temple, gardens, and the Leviticum",
+    "beyond": "Beyond the island"
+  },
+  "total_chapters": 42,
+  "places": [
+    {
+      "id": "leviticum",
+      "name": "The Leviticum",
+      "region": "settlement",
+      "kind": "institution",
+      "blurb": "The island's institution and the heart of Part II — schooling and formation for the young. Sited as the heart of our land and people.",
+      "mentions": 137,
+      "chapters": 26,
+      "first_seen": {
+        "num": 5,
+        "name": "CHAPTER V",
+        "part": "I"
+      },
+      "spread": [
+        5,
+        6,
+        7,
+        8,
+        10,
+        11,
+        12,
+        13,
+        14,
+        15,
+        16,
+        17,
+        18,
+        20,
+        22,
+        23,
+        24,
+        26,
+        27,
+        28,
+        29,
+        32,
+        34,
+        35,
+        36,
+        38
+      ],
+      "passages": [
+        {
+          "text": "Yet even so, as he walked the rest of the way back to the Leviticum, passing between the majestic Wind Caves and Lake of Light, he felt comforted by the light still shining within the world.",
+          "chapter": "CHAPTER XXIX",
+          "part": "IV"
+        },
+        {
+          "text": "They stepped off towards the Wind Caves as one, following the chords of light. * * * Centuries before this very night, rain and wind had swirled into the red rock face between the North Hills and the Leviticum, creating two adjacent caves.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        },
+        {
+          "text": "As they turned back towards the Leviticum, they stepped amidst shadow made lighter from Torin’s light.",
+          "chapter": "CHAPTER XXIX",
+          "part": "IV"
+        },
+        {
+          "text": "They could hear it well over the smooth roof of the Leviticum.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "high-forest",
+      "name": "High Forest",
+      "region": "highland",
+      "kind": "forest",
+      "blurb": "Where forest pine and ocean breeze collide. The circle's ground — Bastion, Jonah, Tobias, Sadie, Krystal, and Nala all first appear here.",
+      "mentions": 45,
+      "chapters": 18,
+      "first_seen": {
+        "num": 5,
+        "name": "CHAPTER V",
+        "part": "I"
+      },
+      "spread": [
+        5,
+        7,
+        8,
+        14,
+        15,
+        16,
+        20,
+        23,
+        24,
+        25,
+        26,
+        27,
+        28,
+        30,
+        32,
+        34,
+        35,
+        36
+      ],
+      "passages": [
+        {
+          "text": "They started their walk back to High Forest, enjoying the light stretch for their tired muscles and minds.",
+          "chapter": "CHAPTER XXVI",
+          "part": "III"
+        },
+        {
+          "text": "It reminded him of the legends told about the old spring between Cloud Mountain and High Forest. *Living water.",
+          "chapter": "CHAPTER XXXII",
+          "part": "IV"
+        },
+        {
+          "text": "The night air of High Forest was the coldest place on the island, with the exception of the waters of Mirror Lake.",
+          "chapter": "CHAPTER XXVI",
+          "part": "III"
+        },
+        {
+          "text": "The two brothers and Tobias picked up momentum, then climbed the stone staircase to High Forest. *This is my last chance to beat Mikael to the top*.",
+          "chapter": "CHAPTER VII",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "cloud-mountain",
+      "name": "Cloud Mountain",
+      "region": "highland",
+      "kind": "peak",
+      "blurb": "The island's vertical axis and Ammon's proving ground. Ammon runs it in two hours, hikes it in five.",
+      "mentions": 33,
+      "chapters": 16,
+      "first_seen": {
+        "num": 4,
+        "name": "CHAPTER IV",
+        "part": "I"
+      },
+      "spread": [
+        4,
+        5,
+        6,
+        7,
+        8,
+        17,
+        18,
+        20,
+        24,
+        26,
+        27,
+        29,
+        30,
+        31,
+        32,
+        37
+      ],
+      "passages": [
+        {
+          "text": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite.",
+          "chapter": "CHAPTER IV",
+          "part": "I"
+        },
+        {
+          "text": "Soon after summiting, I saw a creature of light plunge into Mirror Lake atop Cloud Mountain.",
+          "chapter": "CHAPTER XXXII",
+          "part": "IV"
+        },
+        {
+          "text": "It reminded him of the legends told about the old spring between Cloud Mountain and High Forest. *Living water.",
+          "chapter": "CHAPTER XXXII",
+          "part": "IV"
+        },
+        {
+          "text": "It was closer to the leafy trees of the jungles to the south and west of Cloud Mountain, yet the air was drier and more still.",
+          "chapter": "CHAPTER XVII",
+          "part": "II"
+        }
+      ]
+    },
+    {
+      "id": "the-gardens",
+      "name": "The Gardens",
+      "region": "settlement",
+      "kind": "structure",
+      "blurb": "Cultivated ground within the settled island.",
+      "mentions": 24,
+      "chapters": 14,
+      "first_seen": {
+        "num": 5,
+        "name": "CHAPTER V",
+        "part": "I"
+      },
+      "spread": [
+        5,
+        7,
+        11,
+        16,
+        17,
+        19,
+        26,
+        27,
+        28,
+        31,
+        32,
+        34,
+        35,
+        36
+      ],
+      "passages": [
+        {
+          "text": "He could smell her subtle fragrance, reminding him of flowers growing in the Gardens.",
+          "chapter": "CHAPTER XXXII",
+          "part": "IV"
+        },
+        {
+          "text": "He had stood at the foot of the front door for nigh an entire afternoon, wondering what he would say once they returned from the Gardens.",
+          "chapter": "CHAPTER XXXV",
+          "part": "IV"
+        },
+        {
+          "text": "I am, planning to apprentice in the Gardens like my parents.",
+          "chapter": "CHAPTER XVII",
+          "part": "II"
+        },
+        {
+          "text": "He was also proud to have parents that worked hard in the Gardens.",
+          "chapter": "CHAPTER XVI",
+          "part": "II"
+        }
+      ]
+    },
+    {
+      "id": "wind-caves",
+      "name": "The Wind Caves",
+      "region": "highland",
+      "kind": "cave",
+      "blurb": "Namesake of Part I. Where Chalice and Maison enter the story.",
+      "mentions": 23,
+      "chapters": 9,
+      "first_seen": {
+        "num": 5,
+        "name": "CHAPTER V",
+        "part": "I"
+      },
+      "spread": [
+        5,
+        7,
+        8,
+        11,
+        12,
+        13,
+        18,
+        23,
+        29
+      ],
+      "passages": [
+        {
+          "text": "Yet even so, as he walked the rest of the way back to the Leviticum, passing between the majestic Wind Caves and Lake of Light, he felt comforted by the light still shining within the world.",
+          "chapter": "CHAPTER XXIX",
+          "part": "IV"
+        },
+        {
+          "text": "They stepped off towards the Wind Caves as one, following the chords of light. * * * Centuries before this very night, rain and wind had swirled into the red rock face between the North Hills and the Leviticum, creating two adjacent caves.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        },
+        {
+          "text": "# CHAPTER VIII ## Wind Caves Ringing laughter born from old friends filled the air.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        },
+        {
+          "text": "Beneath the distinct voices from the Wind Caves came a deep tone of thumping music.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "emerald-whirlpool",
+      "name": "Emerald Whirlpool",
+      "region": "coast",
+      "kind": "water",
+      "blurb": "A named marine feature and a Trial-adjacent site.",
+      "mentions": 18,
+      "chapters": 8,
+      "first_seen": {
+        "num": 5,
+        "name": "CHAPTER V",
+        "part": "I"
+      },
+      "spread": [
+        5,
+        17,
+        18,
+        19,
+        20,
+        26,
+        31,
+        32
+      ],
+      "passages": [
+        {
+          "text": "“He comes up here sometimes, to stare at the Emerald Whirlpool.",
+          "chapter": "CHAPTER XIX",
+          "part": "II"
+        },
+        {
+          "text": "# CHAPTER XIX ## Emerald Whirlpool Ammon had accepted the challenge for one reason.",
+          "chapter": "CHAPTER XIX",
+          "part": "II"
+        },
+        {
+          "text": "It was a white knife from the Gardens, often used for filleting fish from Emerald Whirlpool.",
+          "chapter": "CHAPTER XXXI",
+          "part": "IV"
+        },
+        {
+          "text": "Not to mention the Emerald Whirlpool for food.” Ammon grinned, for they both knew he was joking.",
+          "chapter": "CHAPTER V",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "monoruin",
+      "name": "Monoruin",
+      "region": "beyond",
+      "kind": "landmass",
+      "blurb": "A separate landmass, not part of Cephas. The Wind Caves are said to have been on Cephas since it drifted from Monoruin; Mikael spends much of his time there researching new animal species.",
+      "mentions": 16,
+      "chapters": 8,
+      "first_seen": {
+        "num": 7,
+        "name": "CHAPTER VII",
+        "part": "I"
+      },
+      "spread": [
+        7,
+        8,
+        14,
+        15,
+        20,
+        28,
+        32,
+        36
+      ],
+      "passages": [
+        {
+          "text": "The Wind Caves were said to have been on Cephas Island since it had drifted from Monoruin.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        },
+        {
+          "text": "It was just odd, and that’s even considering they are from Monoruin.",
+          "chapter": "CHAPTER XXXVI",
+          "part": "IV"
+        },
+        {
+          "text": "And all lands were combined as one, in a landmass soon dubbed Monoruin.",
+          "chapter": "CHAPTER XX",
+          "part": "II"
+        },
+        {
+          "text": "Monoruin survived, and was miraculously terraformed from individual parts.",
+          "chapter": "CHAPTER XX",
+          "part": "II"
+        }
+      ]
+    },
+    {
+      "id": "mirror-lake",
+      "name": "Mirror Lake",
+      "region": "highland",
+      "kind": "water",
+      "blurb": "At the peak. Glass-smooth, extremely deep, and home to three great fish that guard the water. Ammon's still place.",
+      "mentions": 14,
+      "chapters": 7,
+      "first_seen": {
+        "num": 4,
+        "name": "CHAPTER IV",
+        "part": "I"
+      },
+      "spread": [
+        4,
+        7,
+        8,
+        26,
+        27,
+        32,
+        37
+      ],
+      "passages": [
+        {
+          "text": "His last step rewarded him with a view of Mirror Lake, a crystalline expanse true to its name, settled within a peaceful clearing of trees and smooth stone.",
+          "chapter": "CHAPTER IV",
+          "part": "I"
+        },
+        {
+          "text": "Mirror Lake was extremely deep, plunging subsurface through the mountain and beyond.",
+          "chapter": "CHAPTER IV",
+          "part": "I"
+        },
+        {
+          "text": "Soon after summiting, I saw a creature of light plunge into Mirror Lake atop Cloud Mountain.",
+          "chapter": "CHAPTER XXXII",
+          "part": "IV"
+        },
+        {
+          "text": "Yet in the end, he had not seen a light in the depths of Mirror Lake.",
+          "chapter": "CHAPTER IV",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "north-hills",
+      "name": "North Hills",
+      "region": "highland",
+      "kind": "hills",
+      "blurb": "The island's northern upland.",
+      "mentions": 14,
+      "chapters": 6,
+      "first_seen": {
+        "num": 8,
+        "name": "CHAPTER VIII",
+        "part": "I"
+      },
+      "spread": [
+        8,
+        10,
+        15,
+        16,
+        17,
+        23
+      ],
+      "passages": [
+        {
+          "text": "They stepped off towards the Wind Caves as one, following the chords of light. * * * Centuries before this very night, rain and wind had swirled into the red rock face between the North Hills and the Leviticum, creating two adjacent caves.",
+          "chapter": "CHAPTER VIII",
+          "part": "I"
+        },
+        {
+          "text": "It grew in the North Hills just south of the North Mounts, springing up in small patches where the tropical air spiraled and mixed with the drier forest humidity.",
+          "chapter": "CHAPTER XV",
+          "part": "II"
+        },
+        {
+          "text": "The glass cube came into view at the foot of the North Hills.",
+          "chapter": "CHAPTER XVI",
+          "part": "II"
+        },
+        {
+          "text": "They left the Leviticum, following parallel to the North Hills.",
+          "chapter": "CHAPTER XVI",
+          "part": "II"
+        }
+      ]
+    },
+    {
+      "id": "the-temple",
+      "name": "The Temple",
+      "region": "settlement",
+      "kind": "structure",
+      "blurb": "The island's sacred structure.",
+      "mentions": 14,
+      "chapters": 6,
+      "first_seen": {
+        "num": 3,
+        "name": "CHAPTER III",
+        "part": "I"
+      },
+      "spread": [
+        3,
+        5,
+        7,
+        20,
+        34,
+        35
+      ],
+      "passages": [
+        {
+          "text": "The Guardians stood, then turned and walked inline back into the Temple.",
+          "chapter": "CHAPTER III",
+          "part": "I"
+        },
+        {
+          "text": "On the distant Guardian Isle to his left, Ammon could see the illuminated white of the Guardian Temple as it stood forever-lit as a beacon of hope.",
+          "chapter": "CHAPTER V",
+          "part": "I"
+        },
+        {
+          "text": "After several more blasts, there was still no reaction from the Temple.",
+          "chapter": "CHAPTER III",
+          "part": "I"
+        },
+        {
+          "text": "In between, however, he was at the Temple, working hard to protect them all.",
+          "chapter": "CHAPTER VII",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "the-corals",
+      "name": "The Corals",
+      "region": "coast",
+      "kind": "water",
+      "blurb": "The reef ground off the island.",
+      "mentions": 12,
+      "chapters": 6,
+      "first_seen": {
+        "num": 3,
+        "name": "CHAPTER III",
+        "part": "I"
+      },
+      "spread": [
+        3,
+        5,
+        14,
+        18,
+        31,
+        32
+      ],
+      "passages": [
+        {
+          "text": "Ammon remembered where the fountain was from his swim over the Corals.",
+          "chapter": "CHAPTER XXXII",
+          "part": "IV"
+        },
+        {
+          "text": "You *did* end the date rather early.” “She asked,” Mikael said, looking out towards the Corals.",
+          "chapter": "CHAPTER V",
+          "part": "I"
+        },
+        {
+          "text": "This purpose had given him direction ever since that first day swimming the Corals with Mikael.",
+          "chapter": "CHAPTER XIV",
+          "part": "II"
+        },
+        {
+          "text": "There were many coral reefs surrounding Cephas Island, though none were quite as vibrant or lively as the Corals.",
+          "chapter": "CHAPTER III",
+          "part": "I"
+        }
+      ]
+    },
+    {
+      "id": "guardian-isle",
+      "name": "Guardian Isle",
+      "region": "coast",
+      "kind": "island",
+      "blurb": "The Guardians' own ground, set off the main island.",
+      "mentions": 8,
+      "chapters": 5,
+      "first_seen": {
+        "num": 3,
+        "name": "CHAPTER III",
+        "part": "I"
+      },
+      "spread": [
+        3,
+        5,
+        26,
+        31,
+        37
+      ],
+      "passages": [
+        {
+          "text": "On the distant Guardian Isle to his left, Ammon could see the illuminated white of the Guardian Temple as it stood forever-lit as a beacon of hope.",
+          "chapter": "CHAPTER V",
+          "part": "I"
+        },
+        {
+          "text": "After a long while, they clambered onto the beach of Guardian Isle.",
+          "chapter": "CHAPTER III",
+          "part": "I"
+        },
+        {
+          "text": "He felt as if swimming in the waves near Guardian Isle many years before.",
+          "chapter": "CHAPTER XXXVII",
+          "part": "IV"
+        },
+        {
+          "text": "Guardian Isle is but a swim away.* He rolled his eyes at the thought, then laughed.",
+          "chapter": "CHAPTER XXVI",
+          "part": "III"
+        }
+      ]
+    }
+  ]
+}

@@ -10,7 +10,9 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as CephasRouteImport } from './routes/cephas'
 import { Route as DashboardRouteImport } from './routes/dashboard'
+import { Route as DesktopRouteImport } from './routes/desktop'
 import { Route as ManuscriptRouteImport } from './routes/manuscript'
 import { Route as RepoRouteImport } from './routes/repo'
 import { Route as SnowflakeRouteImport } from './routes/snowflake'
@@ -22,9 +24,19 @@ const IndexRoute = IndexRouteImport.update({
   path: '/',
   getParentRoute: () => rootRouteImport,
 } as any)
+const CephasRoute = CephasRouteImport.update({
+  id: '/cephas',
+  path: '/cephas',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const DashboardRoute = DashboardRouteImport.update({
   id: '/dashboard',
   path: '/dashboard',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const DesktopRoute = DesktopRouteImport.update({
+  id: '/desktop',
+  path: '/desktop',
   getParentRoute: () => rootRouteImport,
 } as any)
 const ManuscriptRoute = ManuscriptRouteImport.update({
@@ -55,7 +67,9 @@ const CellIdRoute = CellIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/cephas': typeof CephasRoute
   '/dashboard': typeof DashboardRoute
+  '/desktop': typeof DesktopRoute
   '/manuscript': typeof ManuscriptRoute
   '/repo': typeof RepoRoute
   '/snowflake': typeof SnowflakeRoute
@@ -64,7 +78,9 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/cephas': typeof CephasRoute
   '/dashboard': typeof DashboardRoute
+  '/desktop': typeof DesktopRoute
   '/manuscript': typeof ManuscriptRoute
   '/repo': typeof RepoRoute
   '/snowflake': typeof SnowflakeRoute
@@ -74,7 +90,9 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/cephas': typeof CephasRoute
   '/dashboard': typeof DashboardRoute
+  '/desktop': typeof DesktopRoute
   '/manuscript': typeof ManuscriptRoute
   '/repo': typeof RepoRoute
   '/snowflake': typeof SnowflakeRoute
@@ -85,7 +103,9 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/cephas'
     | '/dashboard'
+    | '/desktop'
     | '/manuscript'
     | '/repo'
     | '/snowflake'
@@ -94,7 +114,9 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/cephas'
     | '/dashboard'
+    | '/desktop'
     | '/manuscript'
     | '/repo'
     | '/snowflake'
@@ -103,7 +125,9 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/cephas'
     | '/dashboard'
+    | '/desktop'
     | '/manuscript'
     | '/repo'
     | '/snowflake'
@@ -113,7 +137,9 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  CephasRoute: typeof CephasRoute
   DashboardRoute: typeof DashboardRoute
+  DesktopRoute: typeof DesktopRoute
   ManuscriptRoute: typeof ManuscriptRoute
   RepoRoute: typeof RepoRoute
   SnowflakeRoute: typeof SnowflakeRoute
@@ -130,11 +156,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof IndexRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/cephas': {
+      id: '/cephas'
+      path: '/cephas'
+      fullPath: '/cephas'
+      preLoaderRoute: typeof CephasRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/dashboard': {
       id: '/dashboard'
       path: '/dashboard'
       fullPath: '/dashboard'
       preLoaderRoute: typeof DashboardRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/desktop': {
+      id: '/desktop'
+      path: '/desktop'
+      fullPath: '/desktop'
+      preLoaderRoute: typeof DesktopRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/manuscript': {
@@ -177,7 +217,9 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  CephasRoute: CephasRoute,
   DashboardRoute: DashboardRoute,
+  DesktopRoute: DesktopRoute,
   ManuscriptRoute: ManuscriptRoute,
   RepoRoute: RepoRoute,
   SnowflakeRoute: SnowflakeRoute,

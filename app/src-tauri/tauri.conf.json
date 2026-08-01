@@ -1,0 +1,36 @@
+{
+  "$schema": "https://schema.tauri.app/config/2",
+  "productName": "Legend of Litiguh",
+  "version": "0.1.0",
+  "identifier": "com.legendoflitiguh.codex",
+  "build": {
+    "beforeDevCommand": "npm run dev",
+    "devUrl": "http://localhost:3000",
+    "beforeBuildCommand": "npm run build",
+    "frontendDist": "../.output/public"
+  },
+  "app": {
+    "windows": [
+      {
+        "title": "Legend of Litiguh",
+        "width": 1440,
+        "height": 960,
+        "minWidth": 900,
+        "minHeight": 600,
+        "titleBarStyle": "Overlay",
+        "theme": "Dark"
+      }
+    ],
+    "security": { "csp": null }
+  },
+  "bundle": {
+    "active": true,
+    "targets": ["dmg", "app"],
+    "icon": ["icons/icon.png"],
+    "copyright": "© Brandon L. Barkey",
+    "category": "Book",
+    "shortDescription": "The Legend of Litiguh codex, offline.",
+    "longDescription": "Stone of Matter and its world codex — manuscript, Snowflake design, the Cephas Island atlas, and the Mind Game log — as a desktop app that works without a network.",
+    "macOS": { "minimumSystemVersion": "10.15" }
+  }
+}
