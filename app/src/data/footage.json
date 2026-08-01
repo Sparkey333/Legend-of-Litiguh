@@ -1,9 +1,29 @@
 {
-  "note": "Generated establishing footage, keyed to atlas place ids. Prompts were written from the manuscript passages in app/src/data/atlas.json — the quotation each clip was built from is recorded here so the footage can be checked against canon rather than against memory. URLs are Higgsfield CDN and may expire; job_id is the durable handle.",
+  "note": "Generated establishing footage, keyed to atlas place ids. Prompts were written from the manuscript passages in app/src/data/atlas.json — the quotation each clip was built from is recorded here so the footage can be checked against canon rather than against memory. URLs are Higgsfield CDN and may expire; job_id is the durable handle. Clips carry supersedes/continues where one replaces or follows another.",
   "provider": "higgsfield",
   "model": "kling3_0_turbo",
   "generated": "2026-08-01",
   "clips": [
+    {
+      "place": "cloud-mountain",
+      "title": "Cloud Mountain and Mirror Lake (15s)",
+      "job_id": "20479015-86fa-4fd9-9c65-aee6533b71c9",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_152400_20479015-86fa-4fd9-9c65-aee6533b71c9.mp4",
+      "duration": 15,
+      "aspect": "16:9",
+      "supersedes": "bf2632e9-2a90-482c-a7a6-a4818788c04d",
+      "from_canon": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite. / a crystalline expanse true to its name, settled within a peaceful clearing of trees."
+    },
+    {
+      "place": "mirror-lake",
+      "title": "Into Mirror Lake — the three great fish (15s)",
+      "job_id": "131f96bf-2aa5-43f4-9481-feae0ff5ce1a",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_152720_131f96bf-2aa5-43f4-9481-feae0ff5ce1a.mp4",
+      "duration": 15,
+      "aspect": "16:9",
+      "continues": "20479015-86fa-4fd9-9c65-aee6533b71c9",
+      "from_canon": "Mirror Lake was extremely deep, plunging subsurface through the mountain and beyond. / These were the great fish of Mirror Lake. / every time he visited, the fish were swimming about, brushing the surface and blowing bubbles. / Rumors floated around about how the fish were born from pure energy, preserved and transported by rain clouds from worlds long forgotten."
+    },
     {
       "place": "leviticum",
       "title": "The Leviticum",
