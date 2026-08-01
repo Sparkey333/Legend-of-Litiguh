@@ -1,0 +1,42 @@
+{
+  "name": "legend-of-litiguh",
+  "version": "0.3.1",
+  "private": true,
+  "main": "desktop/main.cjs",
+  "scripts": {
+    "dev": "next dev --hostname 0.0.0.0 --port 6063",
+    "build": "next build",
+    "start": "next start --hostname 0.0.0.0 --port 6063",
+    "lint": "eslint",
+    "sync:drive": "node scripts/sync-drive.js",
+    "desktop": "electron .",
+    "build:mac-dmg": "bash scripts/build-mac-dmg.sh",
+    "assets:higgs": "node scripts/assets-higgs.js",
+    "assets:generate": "node scripts/assets-generate.js",
+    "organize:writing": "node scripts/organize-writing.js"
+  },
+  "dependencies": {
+    "@react-three/drei": "^10.7.7",
+    "@react-three/fiber": "^9.6.1",
+    "@types/three": "^0.185.1",
+    "clsx": "^2.1.1",
+    "framer-motion": "^12.42.2",
+    "googleapis": "^173.0.0",
+    "lucide-react": "^1.24.0",
+    "next": "16.2.10",
+    "react": "19.2.4",
+    "react-dom": "19.2.4",
+    "three": "^0.185.1"
+  },
+  "devDependencies": {
+    "@tailwindcss/postcss": "^4",
+    "@types/node": "^20",
+    "@types/react": "^19",
+    "@types/react-dom": "^19",
+    "electron": "^35.2.1",
+    "eslint": "^9",
+    "eslint-config-next": "16.2.10",
+    "tailwindcss": "^4",
+    "typescript": "^5"
+  }
+}

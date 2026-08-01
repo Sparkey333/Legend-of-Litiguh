@@ -1,0 +1,329 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Legend of Litiguh — Setup &amp; regen keys</title>
+    <meta
+      name="description"
+      content="Clear steps and URLs for Higgsfield, Google Drive, OpenAI, fal, Replicate, and opening the Mac DMG."
+    />
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:wght@500;600;700&family=Source+Sans+3:wght@400;500;600&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        --foam: #faf7f1;
+        --sand: #f3e8d6;
+        --ink: #1a1712;
+        --ink-soft: #4a4338;
+        --stone: #6b5d4d;
+        --matter-deep: #3d3428;
+        --water: #1f7a88;
+        --water-deep: #0d3d4a;
+        --sun: #d4923a;
+        --line: rgba(26, 23, 18, 0.12);
+        --temple: #f2efe8;
+      }
+      * { box-sizing: border-box; }
+      body {
+        margin: 0;
+        color: var(--ink);
+        font-family: "Source Sans 3", system-ui, sans-serif;
+        background:
+          radial-gradient(ellipse 80% 55% at 50% -10%, #f6d9a888 0%, transparent 60%),
+          radial-gradient(ellipse 70% 50% at 85% 20%, #1f7a8844 0%, transparent 55%),
+          linear-gradient(180deg, #faf7f1 0%, #efe4d2 45%, #e4f0f0 100%);
+        min-height: 100vh;
+      }
+      h1, h2, h3 { font-family: "Cormorant Garamond", Georgia, serif; font-weight: 600; }
+      a { color: var(--water-deep); }
+      .shell { width: min(1080px, calc(100% - 2rem)); margin: 0 auto; padding: 2.5rem 0 4rem; }
+      .eyebrow { text-transform: uppercase; letter-spacing: 0.2em; font-size: 0.75rem; color: var(--stone); }
+      .hero {
+        position: relative;
+        overflow: hidden;
+        border-radius: 1rem;
+        border: 1px solid var(--line);
+        min-height: 42vh;
+        display: flex;
+        align-items: flex-end;
+        padding: 2rem;
+        background:
+          linear-gradient(105deg, rgba(250,247,241,0.94) 0%, rgba(247,236,220,0.8) 50%, rgba(126,184,192,0.35) 100%),
+          url("/art/ui/hero-cephas.png") center/cover;
+      }
+      .brand { font-size: clamp(2.4rem, 6vw, 4rem); line-height: 1; margin: 0.4rem 0 0; }
+      .lead { max-width: 36rem; color: var(--ink-soft); }
+      .row { display: flex; flex-wrap: wrap; gap: 0.55rem; margin-top: 1.1rem; }
+      .btn {
+        display: inline-block;
+        border-radius: 0.4rem;
+        padding: 0.7rem 1rem;
+        text-decoration: none;
+        font-size: 0.9rem;
+        font-weight: 500;
+        border: 1px solid transparent;
+        cursor: pointer;
+      }
+      .btn-ink { background: var(--ink); color: var(--temple); }
+      .btn-matter { background: var(--matter-deep); color: var(--temple); }
+      .btn-ghost { background: rgba(250,247,241,0.75); color: var(--ink); border-color: var(--line); }
+      .btn-water { background: color-mix(in oklab, var(--water) 15%, white); color: var(--water-deep); border-color: color-mix(in oklab, var(--water) 35%, white); }
+      .chip {
+        display: inline-block;
+        border: 1px solid var(--line);
+        border-radius: 999px;
+        padding: 0.35rem 0.7rem;
+        font-size: 0.75rem;
+        text-decoration: none;
+        background: rgba(250,247,241,0.85);
+      }
+      .grid { display: grid; gap: 1rem; margin-top: 1.5rem; }
+      @media (min-width: 900px) { .grid { grid-template-columns: 1fr 1fr; } }
+      .card {
+        border: 1px solid var(--line);
+        border-radius: 0.9rem;
+        background: rgba(250,247,241,0.86);
+        padding: 1.15rem 1.2rem;
+      }
+      .card h2 { margin: 0; font-size: 1.35rem; }
+      .card p { color: var(--ink-soft); font-size: 0.92rem; }
+      ol.steps { margin: 0.8rem 0 0; padding-left: 1.15rem; }
+      ol.steps li { margin: 0.65rem 0; }
+      ol.steps strong { display: block; }
+      code, pre {
+        font-family: ui-monospace, SFMono-Regular, Menlo, monospace;
+        font-size: 0.78rem;
+      }
+      pre {
+        background: var(--ink);
+        color: var(--temple);
+        padding: 0.65rem 0.8rem;
+        border-radius: 0.45rem;
+        overflow: auto;
+        margin: 0.45rem 0 0;
+      }
+      .dmg-panel {
+        margin-top: 1.5rem;
+        border-radius: 0.9rem;
+        padding: 1.25rem 1.35rem;
+        background: var(--matter-deep);
+        color: var(--temple);
+      }
+      .dmg-panel p { color: rgba(242,239,232,0.8); }
+      .dmg-panel .btn-ink { background: var(--sun); color: var(--ink); }
+      .dmg-panel .btn-ghost { background: transparent; color: var(--temple); border-color: rgba(255,255,255,0.25); }
+      #open-steps { display: none; margin-top: 0.9rem; }
+      #open-steps.show { display: block; }
+      footer { margin-top: 2rem; font-size: 0.85rem; color: var(--stone); }
+    </style>
+  </head>
+  <body>
+    <main class="shell">
+      <section class="hero">
+        <div>
+          <p class="eyebrow">Setup · keys · Mac DMG</p>
+          <h1 class="brand">Legend of Litiguh</h1>
+          <p class="lead">
+            Clear regen steps with working URLs for Higgsfield and other
+            providers. Download the Studio DMG, then open it on your Mac.
+          </p>
+          <div class="row">
+            <button class="btn btn-ink" id="dl-arm" type="button">
+              Download &amp; open Mac DMG
+            </button>
+            <button class="btn btn-ghost" id="dl-x64" type="button">
+              Intel x64 DMG
+            </button>
+            <a class="btn btn-water" href="/setup">Open in app</a>
+            <a class="btn btn-ghost" href="/">Landing home</a>
+          </div>
+        </div>
+      </section>
+
+      <section class="dmg-panel" id="dmg">
+        <p class="eyebrow" style="color:#e8b86a">After download</p>
+        <h2 style="margin:0.35rem 0 0;font-size:1.6rem">Open the refreshed Studio</h2>
+        <p>
+          Clicking the button saves
+          <code>Legend-of-Litiguh-Studio-macOS.dmg</code> and opens the file URL.
+          Because the build is unsigned, use Gatekeeper’s Right-click path.
+        </p>
+        <div class="row">
+          <button class="btn btn-ink" id="dl-arm-2" type="button">Download &amp; open again</button>
+          <a class="btn btn-ghost" href="/downloads/Legend-of-Litiguh-Studio-macOS.dmg" download>Direct DMG link</a>
+          <a class="btn btn-ghost" href="/connections">Connections status</a>
+        </div>
+        <ol id="open-steps">
+          <li>Find <code>Legend-of-Litiguh-Studio-macOS.dmg</code> in Downloads.</li>
+          <li>Control-click (Right-click) → <strong>Open</strong> → Open.</li>
+          <li>Mount the volume; if macOS blocks the app, Control-click the .app → Open.</li>
+          <li>Optional: drag into Applications, then launch from Launchpad.</li>
+        </ol>
+      </section>
+
+      <section style="margin-top:1.75rem">
+        <p class="eyebrow">Key sites · click to open</p>
+        <h2 style="margin:0.35rem 0">Regen prerequisites</h2>
+        <p class="lead">Create keys at these consoles, paste into <code>.env.local</code>, then run the forge.</p>
+        <div class="row" id="key-sites"></div>
+      </section>
+
+      <section class="grid" id="phases"></section>
+
+      <footer>
+        Twin of the in-app guide at <a href="/setup">/setup</a>.
+        Prefer live status at <a href="/connections">/connections</a> and
+        the forge at <a href="/assets/forge">/assets/forge</a>.
+      </footer>
+    </main>
+
+    <script>
+      const DMG = {
+        arm: "/downloads/Legend-of-Litiguh-Studio-macOS.dmg",
+        x64: "/downloads/Legend-of-Litiguh-Studio-macOS-x64.dmg",
+        nameArm: "Legend-of-Litiguh-Studio-macOS.dmg",
+        nameX64: "Legend-of-Litiguh-Studio-macOS-x64.dmg",
+      };
+
+      const KEY_SITES = [
+        ["Higgsfield Cloud", "https://cloud.higgsfield.ai"],
+        ["Higgsfield MCP", "https://higgsfield.ai/mcp"],
+        ["OpenAI API keys", "https://platform.openai.com/api-keys"],
+        ["fal.ai keys", "https://fal.ai/dashboard/keys"],
+        ["Replicate tokens", "https://replicate.com/account/api-tokens"],
+        ["Google Drive API", "https://console.cloud.google.com/apis/library/drive.googleapis.com"],
+        ["Google OAuth credentials", "https://console.cloud.google.com/apis/credentials"],
+        ["Litiguh Drive folder", "https://drive.google.com/drive/folders/1n-qs33OhjlytqqPyoQMluXfhJ7b_EUpX"],
+        ["Anthropic keys", "https://console.anthropic.com/settings/keys"],
+        ["Google AI Studio", "https://aistudio.google.com/app/apikey"],
+        ["OpenRouter keys", "https://openrouter.ai/keys"],
+        ["Vercel AI Gateway BYOK", "https://vercel.com/docs/ai-gateway/byok"],
+        ["Firecrawl API keys", "https://www.firecrawl.dev/app/api-keys"],
+        ["Amazon KDP bookshelf", "https://kdp.amazon.com/en_US/bookshelf"],
+      ];
+
+      const PHASES = [
+        {
+          title: "1. Create your local env file",
+          summary: "Copy the example profile, then paste keys from the sites above.",
+          steps: [
+            ["Copy the example env", "In the project root, duplicate .env.example to .env.local. Never commit .env.local.", null, "cp .env.example .env.local"],
+            ["Open Connections", "After keys are pasted, /connections shows which providers are ready.", [["Open Connections", "/connections"]], null],
+          ],
+        },
+        {
+          title: "2. Asset providers (Higgsfield first)",
+          summary: "Regen covers, Explore plates, and character alts.",
+          steps: [
+            ["Create a Higgsfield key", "Sign in, create KEY_ID:KEY_SECRET, set HIGGSFIELD_API_KEY.", [["https://cloud.higgsfield.ai", "https://cloud.higgsfield.ai"], ["MCP", "https://higgsfield.ai/mcp"]], null],
+            ["Optional — OpenAI Images", "Set OPENAI_API_KEY for cover alts.", [["OpenAI keys", "https://platform.openai.com/api-keys"]], null],
+            ["Optional — fal.ai", "Set FAL_KEY for skyboxes.", [["fal.ai keys", "https://fal.ai/dashboard/keys"]], null],
+            ["Optional — Replicate", "Set REPLICATE_API_TOKEN.", [["Replicate tokens", "https://replicate.com/account/api-tokens"]], null],
+            ["Run the asset forge", "Live test, then batch queue.", [["Forge", "/assets/forge"], ["Library", "/assets"]], "npm run assets:generate -- --provider=higgsfield"],
+          ],
+        },
+        {
+          title: "3. Google Drive + Prism manuscripts",
+          summary: "Pull SoM/SoW/SoF manuscripts into content/drive-mirror/.",
+          steps: [
+            ["Enable Drive API", "Turn on Google Drive API for your Cloud project.", [["Enable Drive API", "https://console.cloud.google.com/apis/library/drive.googleapis.com"]], null],
+            ["Create OAuth credentials", "Web client; redirect URI http://localhost:6063/api/connections/google/callback", [["Credentials console", "https://console.cloud.google.com/apis/credentials"]], null],
+            ["Paste Client ID + Secret", "Then Connect from /connections.", [["Connect Drive", "/connections"]], null],
+            ["Confirm Litiguh folder", "Add GOOGLE_DRIVE_PRISM_FOLDER_ID when Prism is ready.", [["Drive folder", "https://drive.google.com/drive/folders/1n-qs33OhjlytqqPyoQMluXfhJ7b_EUpX"]], null],
+            ["Sync into the repo", "Use Connections buttons or CLI.", null, "npm run sync:drive"],
+          ],
+        },
+        {
+          title: "4. Writing regen LLMs (optional)",
+          summary: "BYOK models for shorten passes and Book 3 drafts.",
+          steps: [
+            ["OpenAI", "Set OPENAI_API_KEY.", [["OpenAI keys", "https://platform.openai.com/api-keys"]], null],
+            ["Anthropic Claude", "Set ANTHROPIC_API_KEY.", [["Anthropic keys", "https://console.anthropic.com/settings/keys"]], null],
+            ["Google Gemini", "Set GOOGLE_GENERATIVE_AI_API_KEY.", [["AI Studio", "https://aistudio.google.com/app/apikey"]], null],
+            ["Gateway options", "OpenRouter or Vercel AI Gateway BYOK.", [["OpenRouter", "https://openrouter.ai/keys"], ["Vercel BYOK", "https://vercel.com/docs/ai-gateway/byok"]], null],
+          ],
+        },
+        {
+          title: "5. Download & open Mac Studio DMG",
+          summary: "Unsigned build — use Control-click → Open on macOS.",
+          steps: [
+            ["Download the DMG", "Apple Silicon default; Intel uses x64.", [["Apple Silicon", DMG.arm], ["Intel x64", DMG.x64]], null],
+            ["Find it in Downloads", "File: Legend-of-Litiguh-Studio-macOS.dmg", null, null],
+            ["Open (Gatekeeper)", "Control-click the .dmg → Open → Open.", null, null],
+            ["Install optional", "Drag Legend of Litiguh Studio into Applications.", null, null],
+          ],
+        },
+      ];
+
+      function downloadAndOpen(href, filename) {
+        const a = document.createElement("a");
+        a.href = href;
+        a.download = filename;
+        document.body.appendChild(a);
+        a.click();
+        a.remove();
+        setTimeout(() => {
+          window.open(href, "_blank", "noopener,noreferrer");
+          document.getElementById("open-steps").classList.add("show");
+        }, 450);
+      }
+
+      ["dl-arm", "dl-arm-2"].forEach((id) => {
+        document.getElementById(id).addEventListener("click", () =>
+          downloadAndOpen(DMG.arm, DMG.nameArm)
+        );
+      });
+      document.getElementById("dl-x64").addEventListener("click", () =>
+        downloadAndOpen(DMG.x64, DMG.nameX64)
+      );
+
+      const sites = document.getElementById("key-sites");
+      KEY_SITES.forEach(([label, href]) => {
+        const a = document.createElement("a");
+        a.className = "chip";
+        a.href = href;
+        a.target = "_blank";
+        a.rel = "noreferrer";
+        a.textContent = label;
+        sites.appendChild(a);
+      });
+
+      const phases = document.getElementById("phases");
+      PHASES.forEach((phase) => {
+        const card = document.createElement("article");
+        card.className = "card";
+        const linksHtml = (links) =>
+          (links || [])
+            .map(
+              ([label, href]) =>
+                `<a class="chip" href="${href}" ${
+                  href.startsWith("http") ? 'target="_blank" rel="noreferrer"' : ""
+                } ${href.endsWith(".dmg") ? "download" : ""}>${label}</a>`
+            )
+            .join(" ");
+        card.innerHTML = `
+          <h2>${phase.title}</h2>
+          <p>${phase.summary}</p>
+          <ol class="steps">
+            ${phase.steps
+              .map(
+                ([title, detail, links, cmd]) => `
+              <li>
+                <strong>${title}</strong>
+                <span>${detail}</span>
+                <div class="row">${linksHtml(links)}</div>
+                ${cmd ? `<pre>${cmd}</pre>` : ""}
+              </li>`
+              )
+              .join("")}
+          </ol>`;
+        phases.appendChild(card);
+      });
+    </script>
+  </body>
+</html>

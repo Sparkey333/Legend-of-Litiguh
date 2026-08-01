@@ -12,7 +12,9 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as ManuscriptRouteImport } from './routes/manuscript'
+import { Route as RepoRouteImport } from './routes/repo'
 import { Route as SnowflakeRouteImport } from './routes/snowflake'
+import { Route as StudioRouteImport } from './routes/studio'
 import { Route as CellIdRouteImport } from './routes/cell.$id'
 
 const IndexRoute = IndexRouteImport.update({
@@ -30,9 +32,19 @@ const ManuscriptRoute = ManuscriptRouteImport.update({
   path: '/manuscript',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RepoRoute = RepoRouteImport.update({
+  id: '/repo',
+  path: '/repo',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SnowflakeRoute = SnowflakeRouteImport.update({
   id: '/snowflake',
   path: '/snowflake',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const StudioRoute = StudioRouteImport.update({
+  id: '/studio',
+  path: '/studio',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CellIdRoute = CellIdRouteImport.update({
@@ -45,14 +57,18 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/dashboard': typeof DashboardRoute
   '/manuscript': typeof ManuscriptRoute
+  '/repo': typeof RepoRoute
   '/snowflake': typeof SnowflakeRoute
+  '/studio': typeof StudioRoute
   '/cell/$id': typeof CellIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/dashboard': typeof DashboardRoute
   '/manuscript': typeof ManuscriptRoute
+  '/repo': typeof RepoRoute
   '/snowflake': typeof SnowflakeRoute
+  '/studio': typeof StudioRoute
   '/cell/$id': typeof CellIdRoute
 }
 export interface FileRoutesById {
@@ -60,23 +76,48 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/dashboard': typeof DashboardRoute
   '/manuscript': typeof ManuscriptRoute
+  '/repo': typeof RepoRoute
   '/snowflake': typeof SnowflakeRoute
+  '/studio': typeof StudioRoute
   '/cell/$id': typeof CellIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
-  fullPaths: '/' | '/dashboard' | '/manuscript' | '/snowflake' | '/cell/$id'
+  fullPaths:
+    | '/'
+    | '/dashboard'
+    | '/manuscript'
+    | '/repo'
+    | '/snowflake'
+    | '/studio'
+    | '/cell/$id'
   fileRoutesByTo: FileRoutesByTo
-  to: '/' | '/dashboard' | '/manuscript' | '/snowflake' | '/cell/$id'
+  to:
+    | '/'
+    | '/dashboard'
+    | '/manuscript'
+    | '/repo'
+    | '/snowflake'
+    | '/studio'
+    | '/cell/$id'
   id:
-    '__root__' | '/' | '/dashboard' | '/manuscript' | '/snowflake' | '/cell/$id'
+    | '__root__'
+    | '/'
+    | '/dashboard'
+    | '/manuscript'
+    | '/repo'
+    | '/snowflake'
+    | '/studio'
+    | '/cell/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   DashboardRoute: typeof DashboardRoute
   ManuscriptRoute: typeof ManuscriptRoute
+  RepoRoute: typeof RepoRoute
   SnowflakeRoute: typeof SnowflakeRoute
+  StudioRoute: typeof StudioRoute
   CellIdRoute: typeof CellIdRoute
 }
 
@@ -103,11 +144,25 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof ManuscriptRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/repo': {
+      id: '/repo'
+      path: '/repo'
+      fullPath: '/repo'
+      preLoaderRoute: typeof RepoRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/snowflake': {
       id: '/snowflake'
       path: '/snowflake'
       fullPath: '/snowflake'
       preLoaderRoute: typeof SnowflakeRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/studio': {
+      id: '/studio'
+      path: '/studio'
+      fullPath: '/studio'
+      preLoaderRoute: typeof StudioRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cell/$id': {
@@ -124,7 +179,9 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   DashboardRoute: DashboardRoute,
   ManuscriptRoute: ManuscriptRoute,
+  RepoRoute: RepoRoute,
   SnowflakeRoute: SnowflakeRoute,
+  StudioRoute: StudioRoute,
   CellIdRoute: CellIdRoute,
 }
 export const routeTree = rootRouteImport

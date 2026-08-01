@@ -1,0 +1,39 @@
+{
+  "book": "stone-of-matter",
+  "method": "snowflake",
+  "status": "awaiting-drive-import",
+  "oneSentence": "Ammon trains to become a Guardian on Cephas while prophetic dreams pull him toward the hidden Stone of Matter and a war for existence.",
+  "oneParagraph": "On tropical Cephas Island, brothers Ammon and Mikael swear to become Guardians after witnessing the Temple's defense against foreign ships. As Ammon's dreams intensify—glimpses of titans and Creation Stones—training, friendship, and spiritual war collide. The Stone of Matter's power begins to surface in Proelum, and Ammon must choose paths that will reshape his life and the balance of light and dark.",
+  "acts": [
+    {
+      "id": "act-i",
+      "title": "Call of Cephas",
+      "focus": "Island life, Guardian dream, beach assault myth, training begins",
+      "chapterGroups": ["childhood-oath", "training-yard", "first-dreams"]
+    },
+    {
+      "id": "act-ii",
+      "title": "Trials & Shadows",
+      "focus": "Anti-gravity trials, friendships tested, cosmic glimpses, rivals",
+      "chapterGroups": ["trials", "bonds", "dreamscale"]
+    },
+    {
+      "id": "act-iii",
+      "title": "Stone of Matter",
+      "focus": "Revelation of the Stone, choices with cost, door to Water",
+      "chapterGroups": ["revelation", "sacrifice", "aftermath"]
+    }
+  ],
+  "regenGoals": [
+    "Shorten overall length without sanding prose soul",
+    "Clarify cosmic vs mortal timelines early",
+    "Preserve Ammon–Mikael brotherhood peaks",
+    "Signpost intricate plot for 'thinking fantasy' readers"
+  ],
+  "bestScenes": [
+    "cephas-beach-assault",
+    "temple-interior",
+    "training-antigrav",
+    "dream-titans"
+  ]
+}

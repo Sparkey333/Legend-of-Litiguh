@@ -1,0 +1,85 @@
+{
+  "stampedAt": "2026-07-14T18:15:54.824Z",
+  "status": "queued-awaiting-keys",
+  "readiness": {
+    "higgsfield": false,
+    "openai": false,
+    "fal": false,
+    "replicate": false
+  },
+  "setup": {
+    "higgsfield": "https://cloud.higgsfield.ai",
+    "openai": "https://platform.openai.com/api-keys",
+    "fal": "https://fal.ai/dashboard/keys",
+    "replicate": "https://replicate.com/account/api-tokens"
+  },
+  "queue": [
+    {
+      "id": "hf-som-cover-v2",
+      "provider": "higgsfield",
+      "outPath": "public/art/covers/stone-of-matter-hf.png",
+      "prompt": "Legend of Litiguh book cover, Stone of Matter, Cephas Island crimson sunset, white temple, Guardians on beach, amber creation stone, cinematic fantasy, no text"
+    },
+    {
+      "id": "hf-sow-cover-v2",
+      "provider": "higgsfield",
+      "outPath": "public/art/covers/stone-of-water-hf.png",
+      "prompt": "Legend of Litiguh book cover, Stone of Water, turquoise reef gateway, glowing blue creation stone, cinematic fantasy, no text"
+    },
+    {
+      "id": "hf-sof-cover",
+      "provider": "higgsfield",
+      "outPath": "public/art/covers/stone-of-fire-hf.png",
+      "prompt": "Legend of Litiguh book cover, Stone of Fire, ember cliffs molten creation stone, cinematic fantasy, no text"
+    },
+    {
+      "id": "hf-beach-skybox",
+      "provider": "higgsfield",
+      "outPath": "public/art/scenes/cephas-beach-skybox-hf.png",
+      "prompt": "Panoramic environment plate Cephas tropical beach crimson sunset white temple, Legend of Litiguh, no characters, no text"
+    },
+    {
+      "id": "hf-ammon",
+      "provider": "higgsfield",
+      "outPath": "public/art/characters/ammon-hf.png",
+      "prompt": "Character portrait Ammon thoughtful young Guardian trainee tropical fantasy Legend of Litiguh, no text"
+    },
+    {
+      "id": "hf-mikael",
+      "provider": "higgsfield",
+      "outPath": "public/art/characters/mikael-hf.png",
+      "prompt": "Character portrait Mikael Ammon's brother determined Guardian trainee Legend of Litiguh, no text"
+    },
+    {
+      "id": "oai-som-alt",
+      "provider": "openai",
+      "outPath": "public/art/covers/stone-of-matter-oai.png",
+      "prompt": "Epic fantasy book cover Stone of Matter Legend of Litiguh tropical island temple amber stone cinematic, no text"
+    },
+    {
+      "id": "oai-ammon",
+      "provider": "openai",
+      "outPath": "public/art/characters/ammon-oai.png",
+      "prompt": "Fantasy character portrait young man Ammon Guardian trainee Legend of Litiguh, painterly, no text"
+    },
+    {
+      "id": "fal-reef-skybox",
+      "provider": "fal",
+      "outPath": "public/art/scenes/water-reef-skybox-fal.png",
+      "prompt": "Underwater reef gateway environment plate turquoise light blue creation stone Legend of Litiguh, no text"
+    },
+    {
+      "id": "fal-hearth",
+      "provider": "fal",
+      "outPath": "public/art/scenes/hidden-hearth-fal.png",
+      "prompt": "Basalt cave hearth molten creation stone ember light Legend of Litiguh environment, no text"
+    },
+    {
+      "id": "rep-titans",
+      "provider": "replicate",
+      "outPath": "public/art/scenes/dream-titans-rep.png",
+      "prompt": "Cosmic titans above glowing planet seven creation stones light vs dark Legend of Litiguh, no text"
+    }
+  ],
+  "hint": "Set provider keys in .env.local then: npm run assets:generate"
+}

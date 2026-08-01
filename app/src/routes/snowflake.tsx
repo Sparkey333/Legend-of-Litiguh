@@ -1,3 +1,4 @@
+import { SiteNav } from "@/components/SiteNav";
 import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import steps from "@/data/snowflake.json";
@@ -64,6 +65,7 @@ function Snowflake() {
 
   return (
     <main className="min-h-screen bg-background text-foreground">
+      <SiteNav overlay={false} />
       <header className="border-b border-border">
         <div className="mx-auto max-w-6xl px-6 py-10">
           <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
