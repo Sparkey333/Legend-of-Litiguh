@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 import atlas from "@/data/atlas.json";
+import footage from "@/data/footage.json";
 import { SiteNav } from "@/components/SiteNav";
 import {
   SYMBOLS,
@@ -44,6 +45,28 @@ const PROMPT_BY_KIND: Record<string, string> = {
 };
 
 const SEEDS = ["world", "story", "next novel", "game"];
+
+type Clip = {
+  place: string;
+  title: string;
+  job_id: string;
+  url: string;
+  duration: number;
+  from_canon: string;
+  supersedes?: string;
+  continues?: string;
+};
+
+/**
+ * Clips for a place, newest-useful first. A clip that has been superseded is
+ * dropped rather than shown alongside its replacement — the manifest keeps it
+ * as history, but the explorer should only offer the current take.
+ */
+function clipsFor(placeId: string): Clip[] {
+  const all = footage.clips as Clip[];
+  const superseded = new Set(all.map((c) => c.supersedes).filter(Boolean) as string[]);
+  return all.filter((c) => c.place === placeId && !superseded.has(c.job_id));
+}
 
 function Cephas() {
   const places = atlas.places as Array<{
@@ -154,6 +177,29 @@ function Cephas() {
                   </span>
                 </div>
                 <p className="mt-3 text-muted-foreground">{place.blurb}</p>
+
+                {clipsFor(place.id).map((clip) => (
+                  <figure key={clip.job_id} className="mt-6">
+                    <video
+                      src={clip.url}
+                      controls
+                      loop
+                      muted
+                      playsInline
+                      preload="none"
+                      poster="/art/hero-cephas.jpg"
+                      className="w-full rounded-md border border-border bg-black"
+                    />
+                    <figcaption className="mt-2 text-xs text-muted-foreground">
+                      {clip.title} · {clip.duration}s
+                      {clip.continues ? " · continues the flyover above" : ""} · generated
+                      from:{" "}
+                      <span className="italic">
+                        {clip.from_canon.split(" / ")[0]}
+                      </span>
+                    </figcaption>
+                  </figure>
+                ))}
 
                 {place.passages.length ? (
                   <div className="mt-6 space-y-3">

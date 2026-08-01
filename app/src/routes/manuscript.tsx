@@ -1,160 +1,176 @@
-import { createFileRoute, Link } from "@tanstack/react-router";
-import { useSuspenseQuery } from "@tanstack/react-query";
-import { getBookTree } from "@/lib/fractal/cells.functions";
-import litiguhMap from "@/assets/litiguh-map.png.asset.json";
-import cephas from "@/assets/cephas-island.jpg.asset.json";
-import sigil from "@/assets/litiguh-sigil.png.asset.json";
-import { artForOrd, elementForOrd, labelForElement } from "@/lib/fractal/act-art";
+import { createFileRoute } from "@tanstack/react-router";
+import { useState } from "react";
+import book from "@/data/book.json";
+import { SiteNav } from "@/components/SiteNav";
 
-const bookQuery = () => ({
-  queryKey: ["book-tree", "stone-of-matter"],
-  queryFn: () => getBookTree({ data: { slug: "stone-of-matter" } }),
-});
-
+/**
+ * The imported build fetched this tree from Supabase and 500'd without it
+ * ("Connect Supabase in Lovable Cloud"), which broke the route outright while it
+ * sat in the nav. The chapter manifest is already in the repo, so the manuscript
+ * reads from that instead — no backend, and the counts cannot drift from the
+ * extractor that produced them.
+ */
 export const Route = createFileRoute("/manuscript")({
   head: () => ({
     meta: [
-      { title: "Manuscript · Stone of Matter" },
-      { name: "description", content: "The full fractal tree of Stone of Matter — five acts, thirty-nine chapters, ready to expand." },
-      { property: "og:title", content: "Manuscript · Stone of Matter" },
-      { property: "og:description", content: "The full fractal tree — five acts, thirty-nine chapters." },
-      { property: "og:type", content: "website" },
-      { property: "og:url", content: "/manuscript" },
-      { property: "og:image", content: litiguhMap.url },
-      { name: "twitter:image", content: litiguhMap.url },
+      { title: "Manuscript — Stone of Matter" },
+      {
+        name: "description",
+        content:
+          "All 39 chapters of Stone of Matter across four Parts, with word and scene counts from the chapter manifest.",
+      },
     ],
-    links: [{ rel: "canonical", href: "/manuscript" }],
   }),
-  loader: ({ context }) => context.queryClient.ensureQueryData(bookQuery()),
-  component: ManuscriptPage,
+  component: Manuscript,
 });
 
-function ManuscriptPage() {
-  const { data } = useSuspenseQuery(bookQuery());
-  const book = data.book;
-  const cells = data.cells;
-  if (!book) return <div className="p-8">Book not found. Run migrations to seed the manuscript.</div>;
+type Chapter = {
+  num: number;
+  kind: string;
+  name: string;
+  subtitle: string;
+  epigraph: string;
+  words: number;
+  scenes: number;
+  file: string;
+  celestial?: boolean;
+  element?: string;
+};
 
-  const bookCell = cells.find((c) => c.tier === "book");
-  const acts = cells.filter((c) => c.tier === "act").sort((a, b) => a.ord - b.ord);
+const KIND_LABEL: Record<string, string> = {
+  prologue: "Prologue",
+  interlude: "Interlude",
+  epilogue: "Epilogue",
+};
+
+function Manuscript() {
+  // null = everything open, "" = everything collapsed, roman = just that Part.
+  const [openPart, setOpenPart] = useState<string | null>(null);
+  const parts = book.parts;
+  const longest = Math.max(
+    ...parts.flatMap((p) => (p.chapters as Chapter[]).map((c) => c.words)),
+  );
 
   return (
-    <main className="min-h-screen bg-background">
-      <header className="relative overflow-hidden border-b border-border">
-        <img
-          src={litiguhMap.url}
-          alt="Map of Litiguh — the archipelago of the Proelum Cycle"
-          width={1920}
-          height={1200}
-          className="absolute inset-0 h-full w-full object-cover opacity-50"
-        />
-        <div
-          className="absolute inset-0"
-          style={{
-            background:
-              "linear-gradient(180deg, color-mix(in oklab, var(--background) 30%, transparent) 0%, color-mix(in oklab, var(--background) 75%, transparent) 60%, var(--background) 100%)",
-          }}
-        />
-        <div className="relative mx-auto max-w-6xl px-6 py-16">
-          <Link to="/" className="text-xs uppercase tracking-[0.3em] text-muted-foreground hover:text-foreground">
-            ← Home
-          </Link>
-          <div className="mt-6 flex items-center gap-4">
-            <img src={sigil.url} alt="" width={48} height={48} className="h-12 w-auto" />
-            <div>
-              <h1 className="text-4xl font-semibold tracking-tight md:text-5xl">{book.title}</h1>
-              {book.subtitle && <p className="mt-1 text-muted-foreground">{book.subtitle}</p>}
-            </div>
-          </div>
-          {bookCell?.logline && <p className="mt-6 max-w-3xl text-lg">{bookCell.logline}</p>}
+    <main className="min-h-screen bg-background text-foreground">
+      <SiteNav overlay={false} />
+
+      <header className="border-b border-border">
+        <div className="mx-auto max-w-6xl px-6 py-10">
+          <p className="text-xs uppercase tracking-[0.3em] text-muted-foreground">
+            {book.series} · Book I
+          </p>
+          <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
+            {book.title}
+          </h1>
+          <p className="mt-4 max-w-3xl text-muted-foreground">{book.logline}</p>
+          <dl className="mt-6 flex flex-wrap gap-x-8 gap-y-3">
+            {[
+              ["Words", book.totals.body_words.toLocaleString()],
+              ["Chapters", book.totals.chapters],
+              ["Scenes", book.totals.scenes],
+              ["Parts", book.totals.parts],
+            ].map(([k, v]) => (
+              <div key={k as string}>
+                <dt className="text-[0.7rem] uppercase tracking-wider text-muted-foreground">
+                  {k}
+                </dt>
+                <dd className="text-2xl font-semibold tabular-nums">{v}</dd>
+              </div>
+            ))}
+          </dl>
         </div>
       </header>
 
-      <section className="mx-auto max-w-6xl px-6 py-12">
-        <div className="grid gap-10">
-          {acts.map((act) => {
-            const chapters = cells
-              .filter((c) => c.parent_id === act.id)
-              .sort((a, b) => a.ord - b.ord);
-            const el = elementForOrd(act.ord);
-            const label = labelForElement(el);
-            return (
-              <div key={act.id} className="overflow-hidden rounded-lg border border-border bg-card">
-                <div className="relative">
-                  <img
-                    src={artForOrd(act.ord)}
-                    alt={`${act.title} — ${label.name}`}
-                    width={1536}
-                    height={1024}
-                    loading="lazy"
-                    className="h-48 w-full object-cover md:h-64"
-                  />
-                  <div
-                    className="absolute inset-0"
-                    style={{
-                      background:
-                        "linear-gradient(180deg, color-mix(in oklab, var(--background) 25%, transparent) 0%, color-mix(in oklab, var(--background) 85%, transparent) 100%)",
-                    }}
-                  />
-                  <div className="absolute inset-x-0 bottom-0 flex items-baseline justify-between gap-3 px-6 py-4">
-                    <div>
-                      <div className="text-[0.65rem] uppercase tracking-[0.3em]" style={{ color: label.hue }}>
-                        {label.name} · {label.tag}
-                      </div>
-                      <h2 className="mt-1 text-2xl font-semibold tracking-tight">{act.title}</h2>
-                    </div>
-                    <span className="text-xs uppercase tracking-widest text-muted-foreground">
-                      {chapters.length} chapters
-                    </span>
-                  </div>
-                </div>
-                {act.logline && (
-                  <p className="border-b border-border px-6 py-4 text-sm text-muted-foreground">{act.logline}</p>
-                )}
-                {act.ord === 1 && (
-                  <div className="border-b border-border bg-muted/30 px-6 py-6">
-                    <div className="flex flex-col gap-4 md:flex-row md:items-center">
-                      <img
-                        src={cephas.url}
-                        alt="Cephas Island — Ammon's hidden home"
-                        width={800}
-                        height={1200}
-                        loading="lazy"
-                        className="w-full rounded-md border border-border md:w-48"
-                      />
-                      <div className="text-sm text-muted-foreground">
-                        <div className="text-xs uppercase tracking-widest text-foreground">Cephas Island</div>
-                        <p className="mt-2">
-                          The hidden home Ammon and his brother dream of guarding — watched over by
-                          Levitians and Stone-wielders as the world of Proelum begins to shift.
-                        </p>
-                      </div>
-                    </div>
-                  </div>
-                )}
-                <ul className="divide-y divide-border">
-                  {chapters.map((ch) => (
-                    <li key={ch.id}>
-                      <Link
-                        to="/cell/$id"
-                        params={{ id: ch.id }}
-                        className="flex items-center justify-between px-6 py-4 transition hover:bg-accent"
-                      >
-                        <span className="text-sm font-medium">{ch.title}</span>
-                        <span className="text-xs text-muted-foreground">
-                          {typeof (ch.anchors as { word_count?: number })?.word_count === "number"
-                            ? `${(ch.anchors as { word_count: number }).word_count.toLocaleString()} words`
-                            : ""}
+      <div className="mx-auto max-w-6xl space-y-4 px-6 py-10">
+        {parts.map((part) => {
+          const el = book.elements[part.element as keyof typeof book.elements];
+          const chapters = part.chapters as Chapter[];
+          const open = openPart === part.roman || openPart === null;
+          return (
+            <section key={part.roman} className="rounded-lg border border-border bg-card">
+              <button
+                onClick={() => setOpenPart(openPart === part.roman ? "" : part.roman)}
+                aria-expanded={open}
+                className="flex w-full flex-wrap items-baseline justify-between gap-3 px-6 py-4 text-left transition hover:bg-accent/40"
+              >
+                <span className="flex flex-wrap items-baseline gap-3">
+                  <span className="text-[0.7rem] uppercase tracking-widest text-muted-foreground">
+                    Part {part.roman}
+                  </span>
+                  <span className="text-xl font-semibold" style={{ color: el.hue }}>
+                    {part.title}
+                  </span>
+                  <span className="text-xs uppercase tracking-wider text-muted-foreground">
+                    {el.tag}
+                  </span>
+                </span>
+                <span className="text-xs tabular-nums text-muted-foreground">
+                  {chapters.length} chapters · {part.words.toLocaleString()} words ·{" "}
+                  {part.share}%
+                </span>
+              </button>
+
+              {open ? (
+                <ul className="border-t border-border">
+                  {chapters.map((c) => (
+                    <li
+                      key={`${part.roman}-${c.num}-${c.name}`}
+                      className="flex flex-wrap items-baseline gap-x-3 gap-y-1 border-b border-border/60 px-6 py-3 last:border-b-0"
+                    >
+                      <span className="w-8 shrink-0 text-xs tabular-nums text-muted-foreground">
+                        {c.kind === "chapter" ? c.num : "—"}
+                      </span>
+                      <span className="font-medium">{c.name}</span>
+                      {c.subtitle ? (
+                        <span className="text-sm text-muted-foreground">{c.subtitle}</span>
+                      ) : null}
+                      {c.kind !== "chapter" ? (
+                        <span
+                          className="rounded-full border px-2 py-0.5 text-[0.65rem] uppercase tracking-wider"
+                          style={{
+                            borderColor: book.elements.spirit.hue,
+                            color: book.elements.spirit.hue,
+                          }}
+                        >
+                          {KIND_LABEL[c.kind] ?? c.kind}
                         </span>
-                      </Link>
+                      ) : null}
+
+                      <span className="ml-auto flex items-center gap-3">
+                        <span
+                          className="hidden h-1 rounded-full sm:block"
+                          style={{
+                            width: `${Math.max(4, (c.words / longest) * 120)}px`,
+                            background: el.hue,
+                            opacity: 0.55,
+                          }}
+                          aria-hidden
+                        />
+                        <span className="w-24 text-right text-xs tabular-nums text-muted-foreground">
+                          {c.words.toLocaleString()} words
+                        </span>
+                        <span className="w-16 text-right text-xs tabular-nums text-muted-foreground">
+                          {c.scenes} {c.scenes === 1 ? "scene" : "scenes"}
+                        </span>
+                      </span>
                     </li>
                   ))}
                 </ul>
-              </div>
-            );
-          })}
-        </div>
-      </section>
+              ) : null}
+            </section>
+          );
+        })}
+
+        <p className="pt-2 text-xs text-muted-foreground">
+          Counts come from{" "}
+          <code className="rounded bg-muted px-1.5 py-0.5">
+            books/book-01-stone-of-matter/metadata/chapter-manifest.json
+          </code>
+          , generated by <code className="rounded bg-muted px-1.5 py-0.5">tools/extract.py</code>{" "}
+          from the source manuscript.
+        </p>
+      </div>
     </main>
   );
 }
