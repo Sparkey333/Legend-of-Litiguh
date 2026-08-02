@@ -3,6 +3,7 @@ import { createFileRoute } from "@tanstack/react-router";
 import { useMemo, useState } from "react";
 import steps from "@/data/snowflake.json";
 import book from "@/data/book.json";
+import distillation from "@/data/distillation.json";
 
 export const Route = createFileRoute("/snowflake")({
   head: () => ({
@@ -82,6 +83,42 @@ function Snowflake() {
           </p>
         </div>
       </header>
+
+      <section className="border-b border-border bg-muted/30">
+        <div className="mx-auto max-w-6xl px-6 py-8">
+          {distillation.ladders.map((l) => (
+            <div key={l.id} className="mb-6 last:mb-0">
+              <div className="flex flex-wrap items-baseline justify-between gap-3">
+                <h2 className="text-sm font-semibold uppercase tracking-[0.14em] text-muted-foreground">
+                  {l.label}
+                </h2>
+                <span className="text-xs tabular-nums text-muted-foreground">
+                  {l.tally.complete} complete · {l.tally.partial} partial · {l.tally.open} open
+                  {l.tally.deferred ? ` · ${l.tally.deferred} deferred` : ""}
+                </span>
+              </div>
+              <ol className="mt-3 flex flex-wrap gap-1.5">
+                {l.steps.map((st) => (
+                  <li
+                    key={`${l.id}-${st.n}`}
+                    title={`${st.status}${st.next ? ` — next: ${st.next}` : ""}`}
+                    className={`rounded-md border px-2.5 py-1.5 text-xs ${
+                      st.bucket === "complete"
+                        ? "border-foreground/40 bg-foreground/10"
+                        : st.bucket === "partial"
+                          ? "border-border bg-background"
+                          : "border-dashed border-border text-muted-foreground"
+                    }`}
+                  >
+                    <span className="tabular-nums opacity-60">{st.n}</span>{" "}
+                    {st.status.split(/[—.]/)[0].trim()}
+                  </li>
+                ))}
+              </ol>
+            </div>
+          ))}
+        </div>
+      </section>
 
       <div className="mx-auto grid max-w-6xl gap-8 px-6 py-10 md:grid-cols-[260px_1fr]">
         {/* The ladder */}

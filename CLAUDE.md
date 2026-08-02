@@ -41,11 +41,15 @@ the source or the codex:
 ```bash
 python3 tools/build-atlas.py books/book-01-stone-of-matter app/src/data/atlas.json
 python3 tools/build-screenplay.py books/book-01-stone-of-matter app/src/data/screenplay.json
+python3 tools/build-distillation.py books/book-01-stone-of-matter app/src/data/distillation.json
 ```
 
 `atlas.json` is the Cephas Island gazetteer with mention counts and quoted prose per place.
 `screenplay.json` is the 8-episode adaptation parsed into scenes, cues, and locations — the
 PDFs stay authoritative, the extracted text is for searching and diffing only.
+
+`distillation.json` is the state of both ladders, parsed out of each step's own
+`**Status:**` marker — to change a status, edit the step, never the JSON.
 
 `app/src/data/mediums.json` is hand-maintained: it is the conversion contract between
 novel, screenplay, manga, anime, and game. It is policy, not derived data.
