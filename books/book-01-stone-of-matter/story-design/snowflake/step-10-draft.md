@@ -46,3 +46,16 @@ thing to carry forward is the shape this draft actually landed on:
 | Longest chapter | XXVII *The Glass Storm*, 9,231 |
 | Longest scene | XXXIV *Temple Center*, scene 2 of 4, 6,364 |
 | Shortest Part | III *Dark Windows*, 40,712 — the acceleration into Disaster 2 |
+
+---
+
+## Status & refinement
+
+**Status: COMPLETE AND PUBLISHED.**
+
+The draft is the novel: 194,424 body words, 39 chapters, 96 scenes, CIPA EVVY Book Award.
+This step exists to point at it, not to restate it.
+
+**Next iteration.** None for Book 1. The live question is whether Books 2 and 3 run the
+Snowflake forwards, which is the method's actual design, rather than being reconstructed
+backwards the way this one was.

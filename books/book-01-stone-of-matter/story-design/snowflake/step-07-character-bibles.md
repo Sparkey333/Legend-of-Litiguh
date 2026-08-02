@@ -24,3 +24,21 @@ epiphany — is **Step 3**, which stays here because those fields are answered *
   `shared/world-codex/`.
 
 Never duplicate. Cite.
+
+---
+
+## Status & refinement
+
+**Status: BY DESIGN A ROUTER — but its targets are mostly missing.**
+
+The routing decision is right and should not be undone: permanent character facts belong in
+`shared/world-codex/characters/` so Books 2 and 3 read the same dossier, and per-book facts
+stay in Step 3. Never duplicate, cite.
+
+**The gap is the targets.** `shared/world-codex/characters/` currently holds only
+`README.md` (the tiered roster, with real counts) and `ammon-arcanum.md`. Every other
+dossier this file points to does not exist yet.
+
+**Next iteration.** Write `mikael-arcanum.md` and `maison.md` in `shared/world-codex/characters/`,
+following the shape of `ammon-arcanum.md`. Then `lyon.md`. Mark each fact CANON / IMPLIED /
+OPEN as that file does. This step is complete when its table has no dead links.

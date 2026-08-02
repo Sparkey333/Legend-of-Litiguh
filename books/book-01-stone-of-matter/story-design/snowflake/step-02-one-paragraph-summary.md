@@ -66,3 +66,14 @@ The book accelerates into its second disaster, which is correct Snowflake practi
 The ending resolves *this* book's crisis and leaves the series' engine running: six Stones
 unaccounted for, the Greater War unmapped, and Ammon on *A New Path*. See
 `../../../../shared/series-bible/series-arc.md`.
+
+---
+
+## Status & refinement
+
+**Status: COMPLETE.**
+
+Five sentences: setup, three disasters, ending. Three judged variants, same method as Step 1.
+
+**Next iteration.** Re-judge if Step 6 item 4 (the Mikael question) resolves in a way that
+changes the third disaster. The paragraph currently leaves the cost of the ending implicit.

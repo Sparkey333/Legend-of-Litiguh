@@ -1,0 +1,168 @@
+{
+  "note": "Status is parsed out of each step's own Markdown. To change a status, edit the step, not this file.",
+  "ladders": [
+    {
+      "id": "novel",
+      "label": "Novel — Snowflake",
+      "steps": [
+        {
+          "n": 1,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-01-one-sentence-summary.md",
+          "title": "Snowflake Step 1 — One-Sentence Summary",
+          "words": 436,
+          "status": "COMPLETE",
+          "bucket": "complete",
+          "next": "Only worth revisiting if Book 2 changes what Book 1 turns out to have been about. If it does, re-judge rather than edit — the value of this step is the comparison, not the sentence."
+        },
+        {
+          "n": 2,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-02-one-paragraph-summary.md",
+          "title": "Snowflake Step 2 — One-Paragraph Summary",
+          "words": 695,
+          "status": "COMPLETE",
+          "bucket": "complete",
+          "next": "Re-judge if Step 6 item 4 (the Mikael question) resolves in a way that changes the third disaster. The paragraph currently leaves the cost of the ending implicit."
+        },
+        {
+          "n": 3,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-03-character-summaries.md",
+          "title": "Snowflake Step 3 — Character Summaries",
+          "words": 944,
+          "status": "DRAFTED — 7 of the load-bearing cast",
+          "bucket": "partial",
+          "next": "Add Bastion and Sadie first — Bastion is the physical mirror Ammon measures himself against, and Sadie is the only circle member whose parent is an authority figure, which makes her the one whose loyalty is structurally divided. Each needs the same four fields the existing seven have: ambition, goal, conflict, epiphany."
+        },
+        {
+          "n": 4,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-04-one-page-synopsis.md",
+          "title": "Snowflake Step 4 — One-Page Synopsis",
+          "words": 713,
+          "status": "COMPLETE",
+          "bucket": "complete",
+          "next": "Leave it alone unless Step 6's open items change the shape of ¶5. If they do, change this first and re-expand Step 6 from it — never the reverse, or the ladder inverts."
+        },
+        {
+          "n": 5,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-05-character-synopses.md",
+          "title": "Snowflake Step 5 — Character Synopses",
+          "words": 621,
+          "status": "PARTIAL — 2 of 7",
+          "bucket": "partial",
+          "next": "Mikael is the priority and not for sentiment: he is the price of the ending, and there is currently no document that tells his version of the book. After Mikael, Maison — the antagonist who actually works — then Lyon. Each is that character's own one-page telling of the same events, in their voice, not a summary about them."
+        },
+        {
+          "n": 6,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-06-four-page-synopsis.md",
+          "title": "Snowflake Step 6 — Four-Page Synopsis",
+          "words": 1638,
+          "status": "DRAFTED",
+          "bucket": "partial",
+          "next": null
+        },
+        {
+          "n": 7,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-07-character-bibles.md",
+          "title": "Snowflake Step 7 — Character Bibles",
+          "words": 288,
+          "status": "BY DESIGN A ROUTER — but its targets are mostly missing",
+          "bucket": "partial",
+          "next": "Write `mikael-arcanum.md` and `maison.md` in `shared/world-codex/characters/`, following the shape of `ammon-arcanum.md`. Then `lyon.md`. Mark each fact CANON / IMPLIED / OPEN as that file does. This step is complete when its table has no dead links."
+        },
+        {
+          "n": 8,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-08-scene-list.md",
+          "title": "Snowflake Step 8 — Scene List",
+          "words": 3523,
+          "status": "COMPLETE",
+          "bucket": "complete",
+          "next": "Add a column for the screenplay scene each row maps to. The screenplay has 100 scenes against this list's 96, and that mapping is currently only asserted at the episode level in the adaptation README, which is coarser than it needs to be."
+        },
+        {
+          "n": 9,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-09-scene-briefs.md",
+          "title": "Snowflake Step 9 — Scene Briefs",
+          "words": 1104,
+          "status": "SAMPLED — 6 of 96",
+          "bucket": "partial",
+          "next": "The step's purpose is to mark each scene proactive (goal → conflict → setback) or reactive (reaction → dilemma → decision). Doing that classification for all 96 is worth more than writing six more long briefs, because the proactive/reactive alternation is what a pacing problem shows up in. Classify first, then deepen."
+        },
+        {
+          "n": 10,
+          "file": "books/book-01-stone-of-matter/story-design/snowflake/step-10-draft.md",
+          "title": "Snowflake Step 10 — The Draft",
+          "words": 368,
+          "status": "COMPLETE AND PUBLISHED",
+          "bucket": "complete",
+          "next": "None for Book 1. The live question is whether Books 2 and 3 run the Snowflake forwards, which is the method's actual design, rather than being reconstructed backwards the way this one was."
+        }
+      ],
+      "tally": {
+        "complete": 5,
+        "partial": 5,
+        "open": 0,
+        "deferred": 0
+      }
+    },
+    {
+      "id": "screenplay",
+      "label": "Screenplay — 7 tiers",
+      "steps": [
+        {
+          "n": 1,
+          "title": "Series",
+          "status": "COMPLETE by reference",
+          "bucket": "complete",
+          "next": null
+        },
+        {
+          "n": 2,
+          "title": "Season",
+          "status": "DESCRIBED, not designed",
+          "bucket": "partial",
+          "next": "Write the eight-line season arc: one sentence per episode naming its turn. Until that exists, nothing below this tier can be judged, only measured."
+        },
+        {
+          "n": 3,
+          "title": "Episode",
+          "status": "DELIVERED. Mapping is a working map, not a conform",
+          "bucket": "partial",
+          "next": "Name 5, 6 and 7 from the chapters they cover, and verify Episode 2 — the only row inferred from a title rather than anchored to a slug line or named chapter."
+        },
+        {
+          "n": 4,
+          "title": "Act",
+          "status": "ABSENT",
+          "bucket": "open",
+          "next": "Derive candidate act-outs from the transition counts — 8 to 11 per episode, which is roughly consistent — and propose breaks at the scenes where location and tension both change. Then confirm against the intended shape in `../snowflake/step-06-four-page-synopsis.md`."
+        },
+        {
+          "n": 5,
+          "title": "Sequence",
+          "status": "ABSENT",
+          "bucket": "open",
+          "next": null
+        },
+        {
+          "n": 6,
+          "title": "Scene",
+          "status": "COMPLETE and extracted",
+          "bucket": "complete",
+          "next": "Map each of the 100 screen scenes to its novel scene in `../snowflake/step-08-scene-list.md`. This is the single highest-value job left in either ladder — it turns an episode-level working map into a scene-level conform, and it is what makes automated conversion checkable instead of plausible."
+        },
+        {
+          "n": 7,
+          "title": "Shot",
+          "status": "NOT ATTEMPTED, and correctly so",
+          "bucket": "deferred",
+          "next": null
+        }
+      ],
+      "tally": {
+        "complete": 2,
+        "partial": 2,
+        "open": 2,
+        "deferred": 1
+      }
+    }
+  ]
+}

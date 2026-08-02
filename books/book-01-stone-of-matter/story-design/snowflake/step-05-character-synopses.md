@@ -45,3 +45,16 @@ see my family soon. I was content.
 - **Lyon** — the mentor forbidden to help, in which every teaching scene is a triage decision.
 - **Maison** — the antagonist's version, which should be the most reasonable-sounding document in the folder. If Maison's synopsis is not persuasive, he isn't finished.
 - **Torin** — the creator's version, spanning millennia, in which Book 1 is one paragraph.
+
+---
+
+## Status & refinement
+
+**Status: PARTIAL — 2 of 7.**
+
+Ammon and Gwendolyn are drafted. The file names the rest as outstanding.
+
+**Next iteration.** Mikael is the priority and not for sentiment: he is the price of the
+ending, and there is currently no document that tells his version of the book. After Mikael,
+Maison — the antagonist who actually works — then Lyon. Each is that character's own
+one-page telling of the same events, in their voice, not a summary about them.

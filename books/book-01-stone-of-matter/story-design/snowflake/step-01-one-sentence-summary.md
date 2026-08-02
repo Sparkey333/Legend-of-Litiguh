@@ -48,3 +48,16 @@ is called *Dark Desires*.
 Step 2 expands this into five sentences: setup, three disasters, ending. Each of the three
 disasters must be traceable to *"destroys whoever wants it"* — if a disaster doesn't turn on
 desire, it isn't this book's disaster.
+
+---
+
+## Status & refinement
+
+**Status: COMPLETE.**
+
+Three variants were drafted from different lenses and judged on form, truth and power; the
+winner is recorded with its reasoning. Nothing here is outstanding.
+
+**Next iteration.** Only worth revisiting if Book 2 changes what Book 1 turns out to have
+been about. If it does, re-judge rather than edit — the value of this step is the comparison,
+not the sentence.

@@ -132,3 +132,18 @@ into Book 2.
 
 Brief the remaining Part III scenes (XXVII *The Glass Storm*, 9,231 words, is the longest
 chapter in the book and is not yet analysed here). Priority after Step 5.
+
+---
+
+## Status & refinement
+
+**Status: SAMPLED — 6 of 96.**
+
+Briefs exist for scenes 3, 7, 33, 80 and 94, plus all seven scenes of Chapter XXXVI
+*Choices*, plus a rhythm check across the novel. The sampling is well chosen — it covers one
+scene per Part plus the densest chapter in the book — but it is a sample, not the step.
+
+**Next iteration.** The step's purpose is to mark each scene proactive (goal → conflict →
+setback) or reactive (reaction → dilemma → decision). Doing that classification for all 96 is
+worth more than writing six more long briefs, because the proactive/reactive alternation is
+what a pacing problem shows up in. Classify first, then deepen.

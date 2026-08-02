@@ -169,3 +169,17 @@ Sustained single-scene stretches — the book's set pieces.
 | 94 | CHAPTER XXXVII *A New Path* | 3/3 | 4,346 | Ammon | The trees surrounding Ammon were shockingly dense and humid, slowing his progression even furthe… |
 | 95 | EPILOGUE | 1/2 | 258 | Ammon | The five friends from Cephas Island shared a dream that night. They remembered the day the wind … |
 | 96 | EPILOGUE | 2/2 | 552 | — | They watch from the Sun |
+
+---
+
+## Status & refinement
+
+**Status: COMPLETE.**
+
+All 96 scenes as rows, with chapter, word count and viewpoint. This is the tier the whole
+adaptation pipeline pivots on — see `app/src/data/mediums.json`, where the scene is the
+conversion pivot precisely because this list exists and is trustworthy.
+
+**Next iteration.** Add a column for the screenplay scene each row maps to. The screenplay
+has 100 scenes against this list's 96, and that mapping is currently only asserted at the
+episode level in the adaptation README, which is coarser than it needs to be.

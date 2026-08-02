@@ -50,3 +50,16 @@ power, takes a path no Guardian has taken, and leaves Cephas Island changed and 
 with six Stones still loose, a war that was never really about Proelum still running, and
 two lines closing the book: *All endings are beginnings, to someday end themselves* and
 *All that is lost will return in the end.*
+
+---
+
+## Status & refinement
+
+**Status: COMPLETE.**
+
+Five paragraphs, one per sentence of Step 2. This is the strongest document in the ladder
+and is the source Step 6 expands.
+
+**Next iteration.** Leave it alone unless Step 6's open items change the shape of ¶5. If
+they do, change this first and re-expand Step 6 from it — never the reverse, or the ladder
+inverts.

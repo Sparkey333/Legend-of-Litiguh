@@ -84,3 +84,21 @@ Full dossiers live in `shared/world-codex/characters/` — this step is the comp
 | **Conflict** | He is not opposed by force. He is opposed by people declining to want things |
 | **Epiphany** | — |
 | **One-line** | *He does not besiege the island. He enrols.* |
+
+---
+
+## Status & refinement
+
+**Status: DRAFTED — 7 of the load-bearing cast.**
+
+Covers Ammon, Mikael, Lyon, Maison, Chalice, Gwendolyn and the Morningstar. Those are the
+correct seven to do first: they carry the book's argument.
+
+**Not yet covered.** Bastion (124 mentions, 18 chapters), Sadie (60/14), Jonah (93/16),
+Krystal (36/17), Torin, and Guardian Iceland. Counts from
+`../../metadata/entity-index.json`.
+
+**Next iteration.** Add Bastion and Sadie first — Bastion is the physical mirror Ammon
+measures himself against, and Sadie is the only circle member whose parent is an authority
+figure, which makes her the one whose loyalty is structurally divided. Each needs the same
+four fields the existing seven have: ambition, goal, conflict, epiphany.
