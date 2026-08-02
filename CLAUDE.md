@@ -33,6 +33,23 @@ python3 tools/entities.py books/book-01-stone-of-matter/manuscript && mv entitie
 python3 tools/scenelist.py books/book-01-stone-of-matter
 ```
 
+## App data
+
+The app reads generated JSON, never the manuscript directly. Regenerate after any change to
+the source or the codex:
+
+```bash
+python3 tools/build-atlas.py books/book-01-stone-of-matter app/src/data/atlas.json
+python3 tools/build-screenplay.py books/book-01-stone-of-matter app/src/data/screenplay.json
+```
+
+`atlas.json` is the Cephas Island gazetteer with mention counts and quoted prose per place.
+`screenplay.json` is the 8-episode adaptation parsed into scenes, cues, and locations — the
+PDFs stay authoritative, the extracted text is for searching and diffing only.
+
+`app/src/data/mediums.json` is hand-maintained: it is the conversion contract between
+novel, screenplay, manga, anime, and game. It is policy, not derived data.
+
 See `tools/README.md` for what the extractor keys on and the four non-obvious decisions it
 makes.
 

@@ -10,6 +10,7 @@
 
 import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
+import { Route as AdaptationsRouteImport } from './routes/adaptations'
 import { Route as CephasRouteImport } from './routes/cephas'
 import { Route as DashboardRouteImport } from './routes/dashboard'
 import { Route as DesktopRouteImport } from './routes/desktop'
@@ -22,6 +23,11 @@ import { Route as CellIdRouteImport } from './routes/cell.$id'
 const IndexRoute = IndexRouteImport.update({
   id: '/',
   path: '/',
+  getParentRoute: () => rootRouteImport,
+} as any)
+const AdaptationsRoute = AdaptationsRouteImport.update({
+  id: '/adaptations',
+  path: '/adaptations',
   getParentRoute: () => rootRouteImport,
 } as any)
 const CephasRoute = CephasRouteImport.update({
@@ -67,6 +73,7 @@ const CellIdRoute = CellIdRouteImport.update({
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
+  '/adaptations': typeof AdaptationsRoute
   '/cephas': typeof CephasRoute
   '/dashboard': typeof DashboardRoute
   '/desktop': typeof DesktopRoute
@@ -78,6 +85,7 @@ export interface FileRoutesByFullPath {
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
+  '/adaptations': typeof AdaptationsRoute
   '/cephas': typeof CephasRoute
   '/dashboard': typeof DashboardRoute
   '/desktop': typeof DesktopRoute
@@ -90,6 +98,7 @@ export interface FileRoutesByTo {
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
   '/': typeof IndexRoute
+  '/adaptations': typeof AdaptationsRoute
   '/cephas': typeof CephasRoute
   '/dashboard': typeof DashboardRoute
   '/desktop': typeof DesktopRoute
@@ -103,6 +112,7 @@ export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
   fullPaths:
     | '/'
+    | '/adaptations'
     | '/cephas'
     | '/dashboard'
     | '/desktop'
@@ -114,6 +124,7 @@ export interface FileRouteTypes {
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
+    | '/adaptations'
     | '/cephas'
     | '/dashboard'
     | '/desktop'
@@ -125,6 +136,7 @@ export interface FileRouteTypes {
   id:
     | '__root__'
     | '/'
+    | '/adaptations'
     | '/cephas'
     | '/dashboard'
     | '/desktop'
@@ -137,6 +149,7 @@ export interface FileRouteTypes {
 }
 export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
+  AdaptationsRoute: typeof AdaptationsRoute
   CephasRoute: typeof CephasRoute
   DashboardRoute: typeof DashboardRoute
   DesktopRoute: typeof DesktopRoute
@@ -154,6 +167,13 @@ declare module '@tanstack/react-router' {
       path: '/'
       fullPath: '/'
       preLoaderRoute: typeof IndexRouteImport
+      parentRoute: typeof rootRouteImport
+    }
+    '/adaptations': {
+      id: '/adaptations'
+      path: '/adaptations'
+      fullPath: '/adaptations'
+      preLoaderRoute: typeof AdaptationsRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/cephas': {
@@ -217,6 +237,7 @@ declare module '@tanstack/react-router' {
 
 const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
+  AdaptationsRoute: AdaptationsRoute,
   CephasRoute: CephasRoute,
   DashboardRoute: DashboardRoute,
   DesktopRoute: DesktopRoute,

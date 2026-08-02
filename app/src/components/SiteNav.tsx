@@ -8,6 +8,7 @@ const TABS = [
   { to: "/cephas", label: "Cephas" },
   { to: "/snowflake", label: "Snowflake" },
   { to: "/manuscript", label: "Manuscript" },
+  { to: "/adaptations", label: "Adaptations" },
   { to: "/repo", label: "Repo" },
   { to: "/studio", label: "Studio" },
   { to: "/desktop", label: "Desktop" },

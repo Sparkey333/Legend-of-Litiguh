@@ -1,0 +1,2111 @@
+{
+  "title": "Stone of Matter — 8-episode television adaptation",
+  "source": "books/book-01-stone-of-matter/adaptations/screenplay-8-episodes",
+  "authoritative": "the PDFs; this is derived from lossy text extraction",
+  "episodes": [
+    {
+      "n": 1,
+      "title": "Pilot — Prologue → Dinner",
+      "untitled": false,
+      "covers": "Prologue, Ch. I–V",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "EXT: PROELUM - DAY",
+          "int_ext": "EXT",
+          "location": "PROELUM",
+          "time": "DAY",
+          "action_lines": 9,
+          "dialogue_lines": 23,
+          "characters": [
+            "NARRATOR"
+          ]
+        },
+        {
+          "slug": "EXT: SUN - DAY",
+          "int_ext": "EXT",
+          "location": "SUN",
+          "time": "DAY",
+          "action_lines": 23,
+          "dialogue_lines": 102,
+          "characters": [
+            "GWENDOLYN",
+            "NARRATOR",
+            "TORIN"
+          ]
+        },
+        {
+          "slug": "EXT: PROELUM - DAY",
+          "int_ext": "EXT",
+          "location": "PROELUM",
+          "time": "DAY",
+          "action_lines": 205,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: CEPHAS ISLAND - DAY",
+          "int_ext": "EXT",
+          "location": "CEPHAS ISLAND",
+          "time": "DAY",
+          "action_lines": 16,
+          "dialogue_lines": 24,
+          "characters": [
+            "AMMON",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "EXT: GUARDIAN ISLE - CONT",
+          "int_ext": "EXT",
+          "location": "GUARDIAN ISLE",
+          "time": "CONT",
+          "action_lines": 60,
+          "dialogue_lines": 10,
+          "characters": [
+            "AMMON",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "EXT: MIRROR LAKE - DAY",
+          "int_ext": "EXT",
+          "location": "MIRROR LAKE",
+          "time": "DAY",
+          "action_lines": 27,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: MIRROR LAKE - CONT",
+          "int_ext": "INT",
+          "location": "MIRROR LAKE",
+          "time": "CONT",
+          "action_lines": 20,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: OUTER DARKNESS - CONT",
+          "int_ext": "INT",
+          "location": "OUTER DARKNESS",
+          "time": "CONT",
+          "action_lines": 25,
+          "dialogue_lines": 94,
+          "characters": [
+            "DROWNING",
+            "JINN MORNINGSTAR",
+            "VENETIA"
+          ]
+        },
+        {
+          "slug": "EXT: MIRROR LAKE - CONT",
+          "int_ext": "EXT",
+          "location": "MIRROR LAKE",
+          "time": "CONT",
+          "action_lines": 32,
+          "dialogue_lines": 321,
+          "characters": [
+            "AMMON",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - NIGHT",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "NIGHT",
+          "action_lines": 14,
+          "dialogue_lines": 217,
+          "characters": [
+            "LYON",
+            "TORIN"
+          ]
+        },
+        {
+          "slug": "EXT: HIGH FOREST - NIGHT",
+          "int_ext": "EXT",
+          "location": "HIGH FOREST",
+          "time": "NIGHT",
+          "action_lines": 30,
+          "dialogue_lines": 2,
+          "characters": [
+            "AMMON",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: DELKAI HOME - CONT",
+          "int_ext": "INT",
+          "location": "DELKAI HOME",
+          "time": "CONT",
+          "action_lines": 23,
+          "dialogue_lines": 13,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "MIKAEL",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "INT: STUDY - CONT",
+          "int_ext": "INT",
+          "location": "STUDY",
+          "time": "CONT",
+          "action_lines": 16,
+          "dialogue_lines": 167,
+          "characters": [
+            "AMMON",
+            "FATHER DELKAI",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "INT: DINING ROOM - LATER",
+          "int_ext": "INT",
+          "location": "DINING ROOM",
+          "time": "LATER",
+          "action_lines": 11,
+          "dialogue_lines": 46,
+          "characters": [
+            "AMMON",
+            "BASTION AND MIKAEL",
+            "FATHER DELKAI",
+            "KRYSTAL",
+            "MIKAEL",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "INT: DELKAI HOME - NIGHT",
+          "int_ext": "INT",
+          "location": "DELKAI HOME",
+          "time": "NIGHT",
+          "action_lines": 12,
+          "dialogue_lines": 2,
+          "characters": [
+            "AMMON"
+          ]
+        }
+      ],
+      "scene_count": 15,
+      "transitions": 10,
+      "action_lines": 523,
+      "dialogue_lines": 1021,
+      "dialogue_share": 66,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 8
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 6
+        },
+        {
+          "name": "MOTHER DELKAI",
+          "scenes": 3
+        },
+        {
+          "name": "NARRATOR",
+          "scenes": 2
+        },
+        {
+          "name": "TORIN",
+          "scenes": 2
+        },
+        {
+          "name": "FATHER DELKAI",
+          "scenes": 2
+        },
+        {
+          "name": "GWENDOLYN",
+          "scenes": 1
+        },
+        {
+          "name": "DROWNING",
+          "scenes": 1
+        },
+        {
+          "name": "JINN MORNINGSTAR",
+          "scenes": 1
+        },
+        {
+          "name": "VENETIA",
+          "scenes": 1
+        },
+        {
+          "name": "LYON",
+          "scenes": 1
+        },
+        {
+          "name": "BASTION",
+          "scenes": 1
+        },
+        {
+          "name": "BASTION AND MIKAEL",
+          "scenes": 1
+        },
+        {
+          "name": "KRYSTAL",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "CEPHAS ISLAND",
+        "DELKAI HOME",
+        "DINING ROOM",
+        "GUARDIAN ISLE",
+        "HIGH FOREST",
+        "LEVITICUM",
+        "MIRROR LAKE",
+        "OUTER DARKNESS",
+        "PROELUM",
+        "STUDY",
+        "SUN"
+      ]
+    },
+    {
+      "n": 2,
+      "title": "Darkness · Legend of Litiguh · Movie Night",
+      "untitled": false,
+      "covers": "Ch. VI–XII",
+      "confidence": "inferred",
+      "scenes": [
+        {
+          "slug": "EXT: SPACE - NIGHT",
+          "int_ext": "EXT",
+          "location": "SPACE",
+          "time": "NIGHT",
+          "action_lines": 15,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: PROLEUM - CONT",
+          "int_ext": "EXT",
+          "location": "PROLEUM",
+          "time": "CONT",
+          "action_lines": 102,
+          "dialogue_lines": 173,
+          "characters": [
+            "LUCILLE",
+            "STARDUST"
+          ]
+        },
+        {
+          "slug": "EXT: HIGH FOREST - NIGHT",
+          "int_ext": "EXT",
+          "location": "HIGH FOREST",
+          "time": "NIGHT",
+          "action_lines": 66,
+          "dialogue_lines": 131,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "CHALICE",
+            "KRYSTAL",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "EXT: WIND CAVES - CONT",
+          "int_ext": "EXT",
+          "location": "WIND CAVES",
+          "time": "CONT",
+          "action_lines": 86,
+          "dialogue_lines": 209,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "ECHO",
+            "KRYSTAL",
+            "MAN",
+            "MIKAEL",
+            "SADIE",
+            "VIOLA"
+          ]
+        },
+        {
+          "slug": "EXT: LAKE OF LIGHT - NIGHT",
+          "int_ext": "EXT",
+          "location": "LAKE OF LIGHT",
+          "time": "NIGHT",
+          "action_lines": 46,
+          "dialogue_lines": 6,
+          "characters": [
+            "AMMON",
+            "SADIE"
+          ]
+        },
+        {
+          "slug": "EXT: STAGE - CONT",
+          "int_ext": "EXT",
+          "location": "STAGE",
+          "time": "CONT",
+          "action_lines": 3,
+          "dialogue_lines": 11,
+          "characters": [
+            "VOKETH"
+          ]
+        },
+        {
+          "slug": "EXT: LAND - DAY",
+          "int_ext": "EXT",
+          "location": "LAND",
+          "time": "DAY",
+          "action_lines": 44,
+          "dialogue_lines": 87,
+          "characters": [
+            "VOKETH"
+          ]
+        },
+        {
+          "slug": "EXT: LEVITICUM - NIGHT",
+          "int_ext": "EXT",
+          "location": "LEVITICUM",
+          "time": "NIGHT",
+          "action_lines": 8,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: LEVITICUM - CONT",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "CONT",
+          "action_lines": 4,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: STUDY ROOM - CONT",
+          "int_ext": "INT",
+          "location": "STUDY ROOM",
+          "time": "CONT",
+          "action_lines": 17,
+          "dialogue_lines": 42,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "JONAH",
+            "KRYSTAL",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - LATER",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "LATER",
+          "action_lines": 3,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: DREAM - CONT",
+          "int_ext": "INT",
+          "location": "DREAM",
+          "time": "CONT",
+          "action_lines": 46,
+          "dialogue_lines": 36,
+          "characters": [
+            "MATTEO",
+            "PANTHER",
+            "STORM",
+            "VENETIA"
+          ]
+        },
+        {
+          "slug": "INT: OUTER DARKNESS - NIGHT",
+          "int_ext": "INT",
+          "location": "OUTER DARKNESS",
+          "time": "NIGHT",
+          "action_lines": 18,
+          "dialogue_lines": 65,
+          "characters": [
+            "MATTEO",
+            "MORNINGSTAR"
+          ]
+        },
+        {
+          "slug": "INT: STUDY ROOM - CONT",
+          "int_ext": "INT",
+          "location": "STUDY ROOM",
+          "time": "CONT",
+          "action_lines": 3,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: LEVITICUM - CONT",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "CONT",
+          "action_lines": 27,
+          "dialogue_lines": 67,
+          "characters": [
+            "AMMON",
+            "MASTER LYON",
+            "VOICE"
+          ]
+        }
+      ],
+      "scene_count": 15,
+      "transitions": 9,
+      "action_lines": 488,
+      "dialogue_lines": 827,
+      "dialogue_share": 63,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 5
+        },
+        {
+          "name": "BASTION",
+          "scenes": 3
+        },
+        {
+          "name": "KRYSTAL",
+          "scenes": 3
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 3
+        },
+        {
+          "name": "SADIE",
+          "scenes": 2
+        },
+        {
+          "name": "VOKETH",
+          "scenes": 2
+        },
+        {
+          "name": "MATTEO",
+          "scenes": 2
+        },
+        {
+          "name": "LUCILLE",
+          "scenes": 1
+        },
+        {
+          "name": "STARDUST",
+          "scenes": 1
+        },
+        {
+          "name": "CHALICE",
+          "scenes": 1
+        },
+        {
+          "name": "ECHO",
+          "scenes": 1
+        },
+        {
+          "name": "MAN",
+          "scenes": 1
+        },
+        {
+          "name": "VIOLA",
+          "scenes": 1
+        },
+        {
+          "name": "JONAH",
+          "scenes": 1
+        },
+        {
+          "name": "PANTHER",
+          "scenes": 1
+        },
+        {
+          "name": "STORM",
+          "scenes": 1
+        },
+        {
+          "name": "VENETIA",
+          "scenes": 1
+        },
+        {
+          "name": "MORNINGSTAR",
+          "scenes": 1
+        },
+        {
+          "name": "MASTER LYON",
+          "scenes": 1
+        },
+        {
+          "name": "VOICE",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "DREAM",
+        "HIGH FOREST",
+        "LAKE OF LIGHT",
+        "LAND",
+        "LEVITICUM",
+        "OUTER DARKNESS",
+        "PROLEUM",
+        "SPACE",
+        "STAGE",
+        "STUDY ROOM",
+        "WIND CAVES"
+      ]
+    },
+    {
+      "n": 3,
+      "title": "Leviticum · Lumena",
+      "untitled": false,
+      "covers": "Ch. XIV, XVI",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "INT. STUDY - NIGHT",
+          "int_ext": "INT",
+          "location": "STUDY",
+          "time": "NIGHT",
+          "action_lines": 14,
+          "dialogue_lines": 185,
+          "characters": [
+            "LYON",
+            "TORIN"
+          ]
+        },
+        {
+          "slug": "INT: ROOM - DAY",
+          "int_ext": "INT",
+          "location": "ROOM",
+          "time": "DAY",
+          "action_lines": 4,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: KITCHEN - LATER",
+          "int_ext": "INT",
+          "location": "KITCHEN",
+          "time": "LATER",
+          "action_lines": 17,
+          "dialogue_lines": 5,
+          "characters": [
+            "AMMON",
+            "KRYSTAL"
+          ]
+        },
+        {
+          "slug": "INT: CENTRE - LATER",
+          "int_ext": "INT",
+          "location": "CENTRE",
+          "time": "LATER",
+          "action_lines": 18,
+          "dialogue_lines": 136,
+          "characters": [
+            "KID 1",
+            "KID 2",
+            "KID 3",
+            "LAILANI",
+            "LEILANI"
+          ]
+        },
+        {
+          "slug": "INT: FOURTH FLOOR - DAY",
+          "int_ext": "INT",
+          "location": "FOURTH FLOOR",
+          "time": "DAY",
+          "action_lines": 7,
+          "dialogue_lines": 27,
+          "characters": [
+            "AMMON",
+            "JONAH"
+          ]
+        },
+        {
+          "slug": "INT: CENTRE - NIGHT",
+          "int_ext": "INT",
+          "location": "CENTRE",
+          "time": "NIGHT",
+          "action_lines": 11,
+          "dialogue_lines": 49,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "JONAH",
+            "KRYSTAL",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: ROOM - NIGHT",
+          "int_ext": "INT",
+          "location": "ROOM",
+          "time": "NIGHT",
+          "action_lines": 10,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: WORLDS CLASS - DAY",
+          "int_ext": "INT",
+          "location": "WORLDS CLASS",
+          "time": "DAY",
+          "action_lines": 47,
+          "dialogue_lines": 109,
+          "characters": [
+            "AMMON",
+            "BOZOLF",
+            "CHALICE",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: THE MARBLE WING - DAY",
+          "int_ext": "INT",
+          "location": "THE MARBLE WING",
+          "time": "DAY",
+          "action_lines": 7,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: MASTER KODIN'S CLASSROOM - CONT",
+          "int_ext": "INT",
+          "location": "MASTER KODIN'S CLASSROOM",
+          "time": "CONT",
+          "action_lines": 38,
+          "dialogue_lines": 236,
+          "characters": [
+            "AMMON",
+            "JAMIE",
+            "KODIN",
+            "MIKAEL",
+            "STUDENT 1",
+            "STUDENT 2"
+          ]
+        },
+        {
+          "slug": "EXT: GARDEN - DAY",
+          "int_ext": "EXT",
+          "location": "GARDEN",
+          "time": "DAY",
+          "action_lines": 19,
+          "dialogue_lines": 52,
+          "characters": [
+            "AMMON",
+            "JONAH",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: CELLAR - LATER",
+          "int_ext": "INT",
+          "location": "CELLAR",
+          "time": "LATER",
+          "action_lines": 15,
+          "dialogue_lines": 204,
+          "characters": [
+            "AMMON",
+            "CELIA",
+            "JONAH",
+            "LUMENA",
+            "MIKAEL",
+            "TERRA"
+          ]
+        },
+        {
+          "slug": "EXT: GARDEN - DAY",
+          "int_ext": "EXT",
+          "location": "GARDEN",
+          "time": "DAY",
+          "action_lines": 15,
+          "dialogue_lines": 407,
+          "characters": [
+            "AMMON",
+            "CELIA",
+            "JONAH",
+            "LUMENA",
+            "MIKAEL",
+            "TERRA"
+          ]
+        }
+      ],
+      "scene_count": 13,
+      "transitions": 11,
+      "action_lines": 222,
+      "dialogue_lines": 1410,
+      "dialogue_share": 86,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 8
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 6
+        },
+        {
+          "name": "JONAH",
+          "scenes": 5
+        },
+        {
+          "name": "KRYSTAL",
+          "scenes": 2
+        },
+        {
+          "name": "CELIA",
+          "scenes": 2
+        },
+        {
+          "name": "LUMENA",
+          "scenes": 2
+        },
+        {
+          "name": "TERRA",
+          "scenes": 2
+        },
+        {
+          "name": "LYON",
+          "scenes": 1
+        },
+        {
+          "name": "TORIN",
+          "scenes": 1
+        },
+        {
+          "name": "KID 1",
+          "scenes": 1
+        },
+        {
+          "name": "KID 2",
+          "scenes": 1
+        },
+        {
+          "name": "KID 3",
+          "scenes": 1
+        },
+        {
+          "name": "LAILANI",
+          "scenes": 1
+        },
+        {
+          "name": "LEILANI",
+          "scenes": 1
+        },
+        {
+          "name": "BASTION",
+          "scenes": 1
+        },
+        {
+          "name": "BOZOLF",
+          "scenes": 1
+        },
+        {
+          "name": "CHALICE",
+          "scenes": 1
+        },
+        {
+          "name": "JAMIE",
+          "scenes": 1
+        },
+        {
+          "name": "KODIN",
+          "scenes": 1
+        },
+        {
+          "name": "STUDENT 1",
+          "scenes": 1
+        },
+        {
+          "name": "STUDENT 2",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "CELLAR",
+        "CENTRE",
+        "FOURTH FLOOR",
+        "GARDEN",
+        "KITCHEN",
+        "MASTER KODIN'S CLASSROOM",
+        "ROOM",
+        "STUDY",
+        "THE MARBLE WING",
+        "WORLDS CLASS"
+      ]
+    },
+    {
+      "n": 4,
+      "title": "Double Date · Whirlpool",
+      "untitled": false,
+      "covers": "Ch. XVII, XIX",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "INT. CENTRE - DAY",
+          "int_ext": "INT",
+          "location": "CENTRE",
+          "time": "DAY",
+          "action_lines": 13,
+          "dialogue_lines": 65,
+          "characters": [
+            "AMMON",
+            "ELIZABETH",
+            "MIKAEL",
+            "SADIE"
+          ]
+        },
+        {
+          "slug": "EXT: NORTH HILLS - DAY",
+          "int_ext": "EXT",
+          "location": "NORTH HILLS",
+          "time": "DAY",
+          "action_lines": 47,
+          "dialogue_lines": 67,
+          "characters": [
+            "AMMON",
+            "CHALICE",
+            "ELIZABETH",
+            "MIKAEL",
+            "SADIE"
+          ]
+        },
+        {
+          "slug": "EXT: SHADOWS - LATER",
+          "int_ext": "EXT",
+          "location": "SHADOWS",
+          "time": "LATER",
+          "action_lines": 21,
+          "dialogue_lines": 78,
+          "characters": [
+            "AMMON",
+            "CHALICE",
+            "ELIZABETH",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "EXT: EMERALD WHIRLPOOL - CONT",
+          "int_ext": "EXT",
+          "location": "EMERALD WHIRLPOOL",
+          "time": "CONT",
+          "action_lines": 85,
+          "dialogue_lines": 52,
+          "characters": [
+            "AMMON",
+            "CHALICE",
+            "MAISON",
+            "MIKAEL",
+            "SADIE"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - NIGHT",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "NIGHT",
+          "action_lines": 2,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: VOIDS - CONT",
+          "int_ext": "INT",
+          "location": "VOIDS",
+          "time": "CONT",
+          "action_lines": 46,
+          "dialogue_lines": 86,
+          "characters": [
+            "MATTEO",
+            "VENETIA"
+          ]
+        },
+        {
+          "slug": "EXT: DREAM - CONT",
+          "int_ext": "EXT",
+          "location": "DREAM",
+          "time": "CONT",
+          "action_lines": 8,
+          "dialogue_lines": 1,
+          "characters": [
+            "SNOW LEOPARD"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - DAY",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "DAY",
+          "action_lines": 2,
+          "dialogue_lines": 5,
+          "characters": [
+            "AMMON",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: CENTRE - DAY",
+          "int_ext": "INT",
+          "location": "CENTRE",
+          "time": "DAY",
+          "action_lines": 15,
+          "dialogue_lines": 46,
+          "characters": [
+            "MASTER LYON"
+          ]
+        },
+        {
+          "slug": "INT: MASTER LYON'S STUDY - NIGHT",
+          "int_ext": "INT",
+          "location": "MASTER LYON'S STUDY",
+          "time": "NIGHT",
+          "action_lines": 16,
+          "dialogue_lines": 228,
+          "characters": [
+            "LYON",
+            "TORIN"
+          ]
+        }
+      ],
+      "scene_count": 10,
+      "transitions": 10,
+      "action_lines": 255,
+      "dialogue_lines": 628,
+      "dialogue_share": 71,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 5
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 5
+        },
+        {
+          "name": "ELIZABETH",
+          "scenes": 3
+        },
+        {
+          "name": "SADIE",
+          "scenes": 3
+        },
+        {
+          "name": "CHALICE",
+          "scenes": 3
+        },
+        {
+          "name": "MAISON",
+          "scenes": 1
+        },
+        {
+          "name": "MATTEO",
+          "scenes": 1
+        },
+        {
+          "name": "VENETIA",
+          "scenes": 1
+        },
+        {
+          "name": "SNOW LEOPARD",
+          "scenes": 1
+        },
+        {
+          "name": "MASTER LYON",
+          "scenes": 1
+        },
+        {
+          "name": "LYON",
+          "scenes": 1
+        },
+        {
+          "name": "TORIN",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "CENTRE",
+        "DREAM",
+        "EMERALD WHIRLPOOL",
+        "LEVITICUM",
+        "MASTER LYON'S STUDY",
+        "NORTH HILLS",
+        "SHADOWS",
+        "VOIDS"
+      ]
+    },
+    {
+      "n": 5,
+      "title": null,
+      "untitled": true,
+      "covers": "Ch. XV–XVIII",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "INT. CUBE - DAY",
+          "int_ext": "INT",
+          "location": "CUBE",
+          "time": "DAY",
+          "action_lines": 2,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: BOZOLF'S CLASS - DAY",
+          "int_ext": "INT",
+          "location": "BOZOLF'S CLASS",
+          "time": "DAY",
+          "action_lines": 23,
+          "dialogue_lines": 180,
+          "characters": [
+            "AMMON",
+            "BOY",
+            "BOZOLF",
+            "GIRL"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - DAY",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "DAY",
+          "action_lines": 1,
+          "dialogue_lines": 17,
+          "characters": [
+            "AMMON",
+            "JONAH",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: KODIN'S CLASS - CONT",
+          "int_ext": "INT",
+          "location": "KODIN'S CLASS",
+          "time": "CONT",
+          "action_lines": 51,
+          "dialogue_lines": 382,
+          "characters": [
+            "AMMON",
+            "BORELIUS",
+            "JENNY",
+            "KODIN",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "EXT: LEVITICUM - DAY",
+          "int_ext": "EXT",
+          "location": "LEVITICUM",
+          "time": "DAY",
+          "action_lines": 35,
+          "dialogue_lines": 45,
+          "characters": [
+            "AMMON",
+            "BOZOLF",
+            "CHALICE"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - DAY",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "DAY",
+          "action_lines": 2,
+          "dialogue_lines": 1,
+          "characters": [
+            "LYON"
+          ]
+        },
+        {
+          "slug": "INT: MASTER LYON'S CHAMBERS - CONT",
+          "int_ext": "INT",
+          "location": "MASTER LYON'S CHAMBERS",
+          "time": "CONT",
+          "action_lines": 4,
+          "dialogue_lines": 61,
+          "characters": [
+            "AMMON",
+            "BOZOLF",
+            "LYON"
+          ]
+        },
+        {
+          "slug": "INT: LOCKERS - NIGHT",
+          "int_ext": "INT",
+          "location": "LOCKERS",
+          "time": "NIGHT",
+          "action_lines": 9,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: CUBE ARENA - NIGHT",
+          "int_ext": "EXT",
+          "location": "CUBE ARENA",
+          "time": "NIGHT",
+          "action_lines": 197,
+          "dialogue_lines": 270,
+          "characters": [
+            "ALL",
+            "AMMON",
+            "BASTION",
+            "JAQLIN",
+            "JONAH",
+            "KRYSTAL",
+            "MIKAEL",
+            "REFEREE"
+          ]
+        }
+      ],
+      "scene_count": 9,
+      "transitions": 8,
+      "action_lines": 324,
+      "dialogue_lines": 956,
+      "dialogue_share": 75,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 6
+        },
+        {
+          "name": "BOZOLF",
+          "scenes": 3
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 3
+        },
+        {
+          "name": "JONAH",
+          "scenes": 2
+        },
+        {
+          "name": "LYON",
+          "scenes": 2
+        },
+        {
+          "name": "BOY",
+          "scenes": 1
+        },
+        {
+          "name": "GIRL",
+          "scenes": 1
+        },
+        {
+          "name": "BORELIUS",
+          "scenes": 1
+        },
+        {
+          "name": "JENNY",
+          "scenes": 1
+        },
+        {
+          "name": "KODIN",
+          "scenes": 1
+        },
+        {
+          "name": "CHALICE",
+          "scenes": 1
+        },
+        {
+          "name": "ALL",
+          "scenes": 1
+        },
+        {
+          "name": "BASTION",
+          "scenes": 1
+        },
+        {
+          "name": "JAQLIN",
+          "scenes": 1
+        },
+        {
+          "name": "KRYSTAL",
+          "scenes": 1
+        },
+        {
+          "name": "REFEREE",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "BOZOLF'S CLASS",
+        "CUBE",
+        "CUBE ARENA",
+        "KODIN'S CLASS",
+        "LEVITICUM",
+        "LOCKERS",
+        "MASTER LYON'S CHAMBERS"
+      ]
+    },
+    {
+      "n": 6,
+      "title": null,
+      "untitled": true,
+      "covers": "Ch. XVI, XX–XXI",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "INT. DELKAI HOME - NIGHT",
+          "int_ext": "INT",
+          "location": "DELKAI HOME",
+          "time": "NIGHT",
+          "action_lines": 20,
+          "dialogue_lines": 42,
+          "characters": [
+            "AMMON",
+            "FATHER DELKAI",
+            "MIKAEL",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "INT: ROOM - NIGHT",
+          "int_ext": "INT",
+          "location": "ROOM",
+          "time": "NIGHT",
+          "action_lines": 3,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: DREAM - CONT",
+          "int_ext": "EXT",
+          "location": "DREAM",
+          "time": "CONT",
+          "action_lines": 23,
+          "dialogue_lines": 9,
+          "characters": [
+            "AMMON",
+            "MAISON",
+            "SNOW LEOPARD"
+          ]
+        },
+        {
+          "slug": "INT: ROOM - CONT",
+          "int_ext": "INT",
+          "location": "ROOM",
+          "time": "CONT",
+          "action_lines": 6,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: SKY ROOF - CONT",
+          "int_ext": "EXT",
+          "location": "SKY ROOF",
+          "time": "CONT",
+          "action_lines": 27,
+          "dialogue_lines": 73,
+          "characters": [
+            "FATHER DELKAI",
+            "LYON",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "EXT: DELKAI HOME - DAY",
+          "int_ext": "EXT",
+          "location": "DELKAI HOME",
+          "time": "DAY",
+          "action_lines": 3,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: BASTION'S HOME - CONT",
+          "int_ext": "INT",
+          "location": "BASTION'S HOME",
+          "time": "CONT",
+          "action_lines": 54,
+          "dialogue_lines": 58,
+          "characters": [
+            "AMMON",
+            "BASTION"
+          ]
+        },
+        {
+          "slug": "EXT: MIRROR LAKE - NIGHT",
+          "int_ext": "EXT",
+          "location": "MIRROR LAKE",
+          "time": "NIGHT",
+          "action_lines": 178,
+          "dialogue_lines": 58,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "CHALICE",
+            "KRYSTAL",
+            "MIKAEL",
+            "OTHER VOICE",
+            "VOICE",
+            "VOICES"
+          ]
+        },
+        {
+          "slug": "INT: DELKAI HOME - NIGHT",
+          "int_ext": "INT",
+          "location": "DELKAI HOME",
+          "time": "NIGHT",
+          "action_lines": 9,
+          "dialogue_lines": 73,
+          "characters": [
+            "AMMON",
+            "BASTION",
+            "FATHER DELKAI",
+            "KRYSTAL",
+            "MIKAEL",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "EXT: GARDENS - DAY",
+          "int_ext": "EXT",
+          "location": "GARDENS",
+          "time": "DAY",
+          "action_lines": 8,
+          "dialogue_lines": 116,
+          "characters": [
+            "LYON"
+          ]
+        },
+        {
+          "slug": "EXT: TREES - LATER",
+          "int_ext": "EXT",
+          "location": "TREES",
+          "time": "LATER",
+          "action_lines": 19,
+          "dialogue_lines": 425,
+          "characters": [
+            "LYON",
+            "TORIN"
+          ]
+        }
+      ],
+      "scene_count": 11,
+      "transitions": 10,
+      "action_lines": 350,
+      "dialogue_lines": 854,
+      "dialogue_share": 71,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 5
+        },
+        {
+          "name": "FATHER DELKAI",
+          "scenes": 3
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 3
+        },
+        {
+          "name": "MOTHER DELKAI",
+          "scenes": 3
+        },
+        {
+          "name": "LYON",
+          "scenes": 3
+        },
+        {
+          "name": "BASTION",
+          "scenes": 3
+        },
+        {
+          "name": "KRYSTAL",
+          "scenes": 2
+        },
+        {
+          "name": "MAISON",
+          "scenes": 1
+        },
+        {
+          "name": "SNOW LEOPARD",
+          "scenes": 1
+        },
+        {
+          "name": "CHALICE",
+          "scenes": 1
+        },
+        {
+          "name": "OTHER VOICE",
+          "scenes": 1
+        },
+        {
+          "name": "VOICE",
+          "scenes": 1
+        },
+        {
+          "name": "VOICES",
+          "scenes": 1
+        },
+        {
+          "name": "TORIN",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "BASTION'S HOME",
+        "DELKAI HOME",
+        "DREAM",
+        "GARDENS",
+        "MIRROR LAKE",
+        "ROOM",
+        "SKY ROOF",
+        "TREES"
+      ]
+    },
+    {
+      "n": 7,
+      "title": null,
+      "untitled": true,
+      "covers": "Ch. XXII–XXVIII",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "EXT: OUTER DARKNESS - NIGHT",
+          "int_ext": "EXT",
+          "location": "OUTER DARKNESS",
+          "time": "NIGHT",
+          "action_lines": 66,
+          "dialogue_lines": 51,
+          "characters": [
+            "MATTEO",
+            "VENETIA"
+          ]
+        },
+        {
+          "slug": "INT: ROOM - DAY",
+          "int_ext": "INT",
+          "location": "ROOM",
+          "time": "DAY",
+          "action_lines": 3,
+          "dialogue_lines": 14,
+          "characters": [
+            "AMMON",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "EXT: BAY - DAY",
+          "int_ext": "EXT",
+          "location": "BAY",
+          "time": "DAY",
+          "action_lines": 146,
+          "dialogue_lines": 110,
+          "characters": [
+            "AMMON",
+            "AMMON AND MIKAEL",
+            "GUARDIAN ICELAND",
+            "JAQLIN",
+            "MIKAEL"
+          ]
+        },
+        {
+          "slug": "INT: GUARDIAN ISLE - LATER",
+          "int_ext": "INT",
+          "location": "GUARDIAN ISLE",
+          "time": "LATER",
+          "action_lines": 8,
+          "dialogue_lines": 42,
+          "characters": [
+            "AMMON",
+            "GUARDIAN ICELAND"
+          ]
+        },
+        {
+          "slug": "EXT: FOUNTAIN - LATER",
+          "int_ext": "EXT",
+          "location": "FOUNTAIN",
+          "time": "LATER",
+          "action_lines": 8,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: TEMPLE - LATER",
+          "int_ext": "EXT",
+          "location": "TEMPLE",
+          "time": "LATER",
+          "action_lines": 11,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: ANNEX - CONT",
+          "int_ext": "INT",
+          "location": "ANNEX",
+          "time": "CONT",
+          "action_lines": 7,
+          "dialogue_lines": 3,
+          "characters": [
+            "AMMON"
+          ]
+        },
+        {
+          "slug": "EXT: TEMPLE - CONT",
+          "int_ext": "EXT",
+          "location": "TEMPLE",
+          "time": "CONT",
+          "action_lines": 4,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: TEMPLE - CONT",
+          "int_ext": "INT",
+          "location": "TEMPLE",
+          "time": "CONT",
+          "action_lines": 26,
+          "dialogue_lines": 13,
+          "characters": [
+            "ELDERLY WOMAN",
+            "VOICE"
+          ]
+        },
+        {
+          "slug": "EXT: TEMPLE - CONT",
+          "int_ext": "EXT",
+          "location": "TEMPLE",
+          "time": "CONT",
+          "action_lines": 15,
+          "dialogue_lines": 33,
+          "characters": [
+            "AMMON",
+            "GUARDIAN",
+            "GUARDIAN ICELAND",
+            "VOICE"
+          ]
+        },
+        {
+          "slug": "EXT: GARDEN HOUSE - DAY",
+          "int_ext": "EXT",
+          "location": "GARDEN HOUSE",
+          "time": "DAY",
+          "action_lines": 6,
+          "dialogue_lines": 4,
+          "characters": [
+            "GUARDIAN ICELAND",
+            "VOICE"
+          ]
+        },
+        {
+          "slug": "INT: GARDEN HOUSE - CONT",
+          "int_ext": "INT",
+          "location": "GARDEN HOUSE",
+          "time": "CONT",
+          "action_lines": 28,
+          "dialogue_lines": 376,
+          "characters": [
+            "AMMON",
+            "CINDER",
+            "GUARDIAN",
+            "GUARDIAN 2",
+            "GUARDIAN CINDER",
+            "GUARDIAN VENICHE",
+            "GUARDIANS",
+            "LEADER"
+          ]
+        },
+        {
+          "slug": "EXT: GUARDIAN ISLE - DAY",
+          "int_ext": "EXT",
+          "location": "GUARDIAN ISLE",
+          "time": "DAY",
+          "action_lines": 15,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "INT: ROOM - CONT",
+          "int_ext": "INT",
+          "location": "ROOM",
+          "time": "CONT",
+          "action_lines": 43,
+          "dialogue_lines": 128,
+          "characters": [
+            "AMMON",
+            "MIKAEL",
+            "VOICE"
+          ]
+        },
+        {
+          "slug": "EXT: GUARDIAN ISLE - CONT",
+          "int_ext": "EXT",
+          "location": "GUARDIAN ISLE",
+          "time": "CONT",
+          "action_lines": 15,
+          "dialogue_lines": 8,
+          "characters": [
+            "AMMON"
+          ]
+        }
+      ],
+      "scene_count": 15,
+      "transitions": 10,
+      "action_lines": 401,
+      "dialogue_lines": 782,
+      "dialogue_share": 66,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 8
+        },
+        {
+          "name": "GUARDIAN ICELAND",
+          "scenes": 4
+        },
+        {
+          "name": "VOICE",
+          "scenes": 4
+        },
+        {
+          "name": "MIKAEL",
+          "scenes": 3
+        },
+        {
+          "name": "GUARDIAN",
+          "scenes": 2
+        },
+        {
+          "name": "MATTEO",
+          "scenes": 1
+        },
+        {
+          "name": "VENETIA",
+          "scenes": 1
+        },
+        {
+          "name": "AMMON AND MIKAEL",
+          "scenes": 1
+        },
+        {
+          "name": "JAQLIN",
+          "scenes": 1
+        },
+        {
+          "name": "ELDERLY WOMAN",
+          "scenes": 1
+        },
+        {
+          "name": "CINDER",
+          "scenes": 1
+        },
+        {
+          "name": "GUARDIAN 2",
+          "scenes": 1
+        },
+        {
+          "name": "GUARDIAN CINDER",
+          "scenes": 1
+        },
+        {
+          "name": "GUARDIAN VENICHE",
+          "scenes": 1
+        },
+        {
+          "name": "GUARDIANS",
+          "scenes": 1
+        },
+        {
+          "name": "LEADER",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "ANNEX",
+        "BAY",
+        "FOUNTAIN",
+        "GARDEN HOUSE",
+        "GUARDIAN ISLE",
+        "OUTER DARKNESS",
+        "ROOM",
+        "TEMPLE"
+      ]
+    },
+    {
+      "n": 8,
+      "title": "Tunnel · The Three · End",
+      "untitled": false,
+      "covers": "Part IV",
+      "confidence": "anchored",
+      "scenes": [
+        {
+          "slug": "INT. CHAMBER - DAY",
+          "int_ext": "INT",
+          "location": "CHAMBER",
+          "time": "DAY",
+          "action_lines": 114,
+          "dialogue_lines": 252,
+          "characters": [
+            "AMMON",
+            "MAN",
+            "TORIN",
+            "WOMAN"
+          ]
+        },
+        {
+          "slug": "EXT: CEPHAS - DAY",
+          "int_ext": "EXT",
+          "location": "CEPHAS",
+          "time": "DAY",
+          "action_lines": 26,
+          "dialogue_lines": 105,
+          "characters": [
+            "AMMON",
+            "LYON"
+          ]
+        },
+        {
+          "slug": "EXT: DELKAI HOME - DAY",
+          "int_ext": "EXT",
+          "location": "DELKAI HOME",
+          "time": "DAY",
+          "action_lines": 6,
+          "dialogue_lines": 2,
+          "characters": [
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "EXT: SHADOWS - DAY",
+          "int_ext": "EXT",
+          "location": "SHADOWS",
+          "time": "DAY",
+          "action_lines": 61,
+          "dialogue_lines": 1,
+          "characters": [
+            "AMMON"
+          ]
+        },
+        {
+          "slug": "EXT: HIGH FOREST - DAY",
+          "int_ext": "EXT",
+          "location": "HIGH FOREST",
+          "time": "DAY",
+          "action_lines": 11,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: FIELD - FLASHBACK",
+          "int_ext": "EXT",
+          "location": "FIELD",
+          "time": "FLASHBACK",
+          "action_lines": 3,
+          "dialogue_lines": 0,
+          "characters": []
+        },
+        {
+          "slug": "EXT: HIGH FOREST - CONT",
+          "int_ext": "EXT",
+          "location": "HIGH FOREST",
+          "time": "CONT",
+          "action_lines": 9,
+          "dialogue_lines": 2,
+          "characters": [
+            "AMMON"
+          ]
+        },
+        {
+          "slug": "INT: DELKAI HOME - NIGHT",
+          "int_ext": "INT",
+          "location": "DELKAI HOME",
+          "time": "NIGHT",
+          "action_lines": 4,
+          "dialogue_lines": 172,
+          "characters": [
+            "AMMON",
+            "FATHER DELKAI",
+            "MOTHER DELKAI"
+          ]
+        },
+        {
+          "slug": "INT: LEVITICUM - DAY",
+          "int_ext": "INT",
+          "location": "LEVITICUM",
+          "time": "DAY",
+          "action_lines": 16,
+          "dialogue_lines": 32,
+          "characters": [
+            "AMMON",
+            "SADIE"
+          ]
+        },
+        {
+          "slug": "INT: MEDICAL WING - DAY",
+          "int_ext": "INT",
+          "location": "MEDICAL WING",
+          "time": "DAY",
+          "action_lines": 6,
+          "dialogue_lines": 107,
+          "characters": [
+            "AMMON",
+            "JONAH"
+          ]
+        },
+        {
+          "slug": "INT: ARC - DAY",
+          "int_ext": "INT",
+          "location": "ARC",
+          "time": "DAY",
+          "action_lines": 7,
+          "dialogue_lines": 68,
+          "characters": [
+            "AMMON",
+            "BASTION"
+          ]
+        },
+        {
+          "slug": "EXT: HIGH FOREST - DAY",
+          "int_ext": "EXT",
+          "location": "HIGH FOREST",
+          "time": "DAY",
+          "action_lines": 19,
+          "dialogue_lines": 239,
+          "characters": [
+            "AMMON",
+            "KODIN",
+            "NAOMI",
+            "WOMAN"
+          ]
+        }
+      ],
+      "scene_count": 12,
+      "transitions": 9,
+      "action_lines": 282,
+      "dialogue_lines": 980,
+      "dialogue_share": 78,
+      "characters": [
+        {
+          "name": "AMMON",
+          "scenes": 9
+        },
+        {
+          "name": "WOMAN",
+          "scenes": 2
+        },
+        {
+          "name": "MOTHER DELKAI",
+          "scenes": 2
+        },
+        {
+          "name": "MAN",
+          "scenes": 1
+        },
+        {
+          "name": "TORIN",
+          "scenes": 1
+        },
+        {
+          "name": "LYON",
+          "scenes": 1
+        },
+        {
+          "name": "FATHER DELKAI",
+          "scenes": 1
+        },
+        {
+          "name": "SADIE",
+          "scenes": 1
+        },
+        {
+          "name": "JONAH",
+          "scenes": 1
+        },
+        {
+          "name": "BASTION",
+          "scenes": 1
+        },
+        {
+          "name": "KODIN",
+          "scenes": 1
+        },
+        {
+          "name": "NAOMI",
+          "scenes": 1
+        }
+      ],
+      "locations": [
+        "ARC",
+        "CEPHAS",
+        "CHAMBER",
+        "DELKAI HOME",
+        "FIELD",
+        "HIGH FOREST",
+        "LEVITICUM",
+        "MEDICAL WING",
+        "SHADOWS"
+      ]
+    }
+  ],
+  "totals": {
+    "episodes": 8,
+    "scenes": 100,
+    "speaking_characters": 66,
+    "locations": 53
+  },
+  "top_characters": [
+    {
+      "name": "AMMON",
+      "scenes": 54
+    },
+    {
+      "name": "MIKAEL",
+      "scenes": 29
+    },
+    {
+      "name": "BASTION",
+      "scenes": 10
+    },
+    {
+      "name": "LYON",
+      "scenes": 9
+    },
+    {
+      "name": "KRYSTAL",
+      "scenes": 9
+    },
+    {
+      "name": "JONAH",
+      "scenes": 9
+    },
+    {
+      "name": "MOTHER DELKAI",
+      "scenes": 8
+    },
+    {
+      "name": "CHALICE",
+      "scenes": 7
+    },
+    {
+      "name": "TORIN",
+      "scenes": 6
+    },
+    {
+      "name": "FATHER DELKAI",
+      "scenes": 6
+    },
+    {
+      "name": "SADIE",
+      "scenes": 6
+    },
+    {
+      "name": "VOICE",
+      "scenes": 6
+    },
+    {
+      "name": "VENETIA",
+      "scenes": 4
+    },
+    {
+      "name": "MATTEO",
+      "scenes": 4
+    },
+    {
+      "name": "BOZOLF",
+      "scenes": 4
+    },
+    {
+      "name": "GUARDIAN ICELAND",
+      "scenes": 4
+    },
+    {
+      "name": "KODIN",
+      "scenes": 3
+    },
+    {
+      "name": "ELIZABETH",
+      "scenes": 3
+    },
+    {
+      "name": "NARRATOR",
+      "scenes": 2
+    },
+    {
+      "name": "VOKETH",
+      "scenes": 2
+    }
+  ],
+  "top_locations": [
+    {
+      "name": "LEVITICUM",
+      "scenes": 11
+    },
+    {
+      "name": "DELKAI HOME",
+      "scenes": 7
+    },
+    {
+      "name": "ROOM",
+      "scenes": 6
+    },
+    {
+      "name": "HIGH FOREST",
+      "scenes": 5
+    },
+    {
+      "name": "GUARDIAN ISLE",
+      "scenes": 4
+    },
+    {
+      "name": "MIRROR LAKE",
+      "scenes": 4
+    },
+    {
+      "name": "CENTRE",
+      "scenes": 4
+    },
+    {
+      "name": "TEMPLE",
+      "scenes": 4
+    },
+    {
+      "name": "OUTER DARKNESS",
+      "scenes": 3
+    },
+    {
+      "name": "DREAM",
+      "scenes": 3
+    },
+    {
+      "name": "PROELUM",
+      "scenes": 2
+    },
+    {
+      "name": "STUDY",
+      "scenes": 2
+    },
+    {
+      "name": "STUDY ROOM",
+      "scenes": 2
+    },
+    {
+      "name": "GARDEN",
+      "scenes": 2
+    },
+    {
+      "name": "SHADOWS",
+      "scenes": 2
+    },
+    {
+      "name": "GARDEN HOUSE",
+      "scenes": 2
+    },
+    {
+      "name": "SUN",
+      "scenes": 1
+    },
+    {
+      "name": "CEPHAS ISLAND",
+      "scenes": 1
+    },
+    {
+      "name": "DINING ROOM",
+      "scenes": 1
+    },
+    {
+      "name": "SPACE",
+      "scenes": 1
+    }
+  ]
+}

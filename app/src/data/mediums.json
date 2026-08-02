@@ -1,0 +1,166 @@
+{
+  "note": "Every medium tells the same story through a different ladder. Conversion is not paraphrase — it is a move between ladders, and it is only accurate if you are explicit about what the target medium cannot carry and what it must invent. Each pair below records what is preserved, what must be dropped, what must be added, and where the conversion characteristically fails. This file is the contract a conversion runs against; it is data, not prose, so a model can be held to it.",
+
+  "pivot": {
+    "tier": "scene",
+    "why": "The scene is the only tier that survives every medium unchanged in meaning — a unit of continuous action in one place. The novel has 96; the delivered screenplay has 100. That near-identity is what makes conversion tractable: map scene to scene and the ladders above take care of themselves. Map chapter to episode instead and you are guessing, because 39 does not divide into 8.",
+    "novel_scenes": 96,
+    "screenplay_scenes": 100
+  },
+
+  "ladders": {
+    "novel": {
+      "label": "Novel",
+      "method": "Snowflake (Ingermanson), run backwards from the finished book",
+      "status": "complete",
+      "tiers": ["Series", "Book", "Part", "Chapter", "Scene", "Beat", "Sentence"],
+      "units": { "Part": 4, "Chapter": 39, "Scene": 96 }
+    },
+    "screenplay": {
+      "label": "Screenplay (television)",
+      "method": "the same distillation, run backwards from the delivered 8 episodes",
+      "status": "distilled",
+      "tiers": ["Series", "Season", "Episode", "Act", "Sequence", "Scene", "Shot"],
+      "units": { "Season": 1, "Episode": 8, "Scene": 100 }
+    },
+    "manga": {
+      "label": "Manga",
+      "method": "not yet built",
+      "status": "planned",
+      "tiers": ["Series", "Volume", "Chapter", "Page", "Panel", "Beat"],
+      "units": {}
+    },
+    "anime": {
+      "label": "Anime",
+      "method": "not yet built",
+      "status": "planned",
+      "tiers": ["Series", "Cour", "Episode", "Act", "Cut", "Key frame"],
+      "units": {}
+    },
+    "game": {
+      "label": "Video game script",
+      "method": "not yet built",
+      "status": "planned",
+      "tiers": ["Series", "Campaign", "Chapter", "Level", "Encounter", "Node", "Line"],
+      "units": {}
+    }
+  },
+
+  "conversions": [
+    {
+      "from": "novel",
+      "to": "screenplay",
+      "status": "delivered",
+      "preserve": [
+        "Scene boundaries and their order",
+        "Causality — why each scene follows the one before",
+        "What a character wants in the scene, and what stops them",
+        "Dialogue that is already spoken aloud on the page"
+      ],
+      "drop": [
+        "Interiority. Nothing a camera cannot see survives unaided.",
+        "Narrated summary and time compression — 'for the next three years' has no screen equivalent",
+        "Free indirect discourse, the novel's main tool for Ammon's self-deception",
+        "Epigraphs and chapter apparatus"
+      ],
+      "add": [
+        "A scene heading for every scene: interior or exterior, where, when",
+        "Visible action for every interior state that mattered",
+        "Who is physically present, including those who do not speak",
+        "Act breaks — television needs them and the novel has none"
+      ],
+      "fails_when": [
+        "Interior turns become talking-head dialogue. Ammon explaining his temptation aloud is the single most likely break, and it destroys the book's whole method — the point is that he does not admit it, even to himself.",
+        "The celestial tier narrates. It may observe and it may not intervene; a voice-over that explains is intervention by another name.",
+        "Compression collapses Part I. Part I is 27% of the book and exists to make the reader love Cephas before Part III puts a window into it. Cut it to a montage and Part III has nothing to break."
+      ],
+      "evidence": "The delivered adaptation runs 66–86% dialogue by line count, and leans hardest on dialogue in Episode 3 (86%). That is the compression pressure showing up in the data."
+    },
+    {
+      "from": "screenplay",
+      "to": "novel",
+      "status": "contract only",
+      "preserve": [
+        "Dialogue, close to verbatim — it was written to be spoken",
+        "Scene order and location",
+        "Who is present"
+      ],
+      "drop": [
+        "Scene headings, transitions, and cue formatting — these are instructions to a crew, not to a reader",
+        "Camera direction. 'We PUSH IN' is not a sentence in a novel.",
+        "Parentheticals, which become either action or nothing"
+      ],
+      "add": [
+        "Interiority — the reason to write it as a novel at all",
+        "Narrative distance: how close the telling sits to the viewpoint character, and when it moves",
+        "Sensory ground. A slugline names a place; prose has to furnish it.",
+        "Transitions in time that film handles with a cut"
+      ],
+      "fails_when": [
+        "The prose reads as stage direction — present tense, camera-eye, no one thinking.",
+        "Every scene gets equal weight. Screenplays are near-uniform in scene length by design; novels are not, and Stone of Matter runs from a 124-word Prologue to an 8,857-word chapter.",
+        "Dialogue that played on screen goes flat on the page because nothing was added underneath it."
+      ]
+    },
+    {
+      "from": "novel",
+      "to": "manga",
+      "status": "contract only",
+      "preserve": ["Scene boundaries", "Dialogue", "The visual anchor of each scene"],
+      "drop": ["Sustained interiority — a thought bubble is a spice, not a staple", "Long descriptive passages, which become one establishing panel"],
+      "add": [
+        "A panel breakdown per scene, and a page count",
+        "Page turns placed on reveals — the turn is the medium's only cliffhanger",
+        "Sound effects as drawn objects",
+        "Character designs that read at panel size"
+      ],
+      "fails_when": [
+        "Panels are allocated evenly. Pacing in manga is panel density, and an even grid reads as monotone.",
+        "The reveal lands on the left page, where the reader has already seen it."
+      ]
+    },
+    {
+      "from": "novel",
+      "to": "game",
+      "status": "contract only",
+      "preserve": ["The world's rules", "Character intent", "Place — the atlas is already scene-graph shaped"],
+      "drop": [
+        "Fixed scene order, wherever the player is given the wheel",
+        "A single interpretation of any choice the player now makes"
+      ],
+      "add": [
+        "Player agency, and a stated position on what is authored versus chosen",
+        "State: what the game remembers about the player and for how long",
+        "Barks and ambient lines, which have no novel equivalent",
+        "Failure states. The novel has none; a game needs to answer what losing means."
+      ],
+      "fails_when": [
+        "Ammon's fall becomes a player choice. If the player can decline it the book's thesis is gone; if they cannot, the agency was fake. This needs an authorial answer before a line is written.",
+        "The world becomes a backdrop instead of a system — Cephas is written as worth corrupting, and a game has to make that legible in play, not in cutscene."
+      ]
+    }
+  ],
+
+  "rules": [
+    {
+      "id": "scene-pivot",
+      "rule": "Convert at the scene tier. Anything above it is derived from the mapping, never guessed."
+    },
+    {
+      "id": "no-celestial-rescue",
+      "rule": "The celestial tier observes and cannot intervene, in any medium. See shared/series-bible/continuity-rules.md."
+    },
+    {
+      "id": "temptation-not-siege",
+      "rule": "The Morningstar works by temptation from within, never by siege. Compression tends to turn this into a battle because battles are cheaper to stage."
+    },
+    {
+      "id": "declare-inference",
+      "rule": "Any mapping that is inferred rather than anchored to a named chapter or slug line is marked as inferred and stays marked."
+    },
+    {
+      "id": "source-authority",
+      "rule": "The PDFs are authoritative for the screenplay; the .docx is authoritative for the novel. Extracted text is for searching and diffing only."
+    }
+  ]
+}
