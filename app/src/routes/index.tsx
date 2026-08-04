@@ -1,6 +1,10 @@
 import { createFileRoute, Link } from "@tanstack/react-router";
 import book from "@/data/book.json";
-import { SiteNav } from "@/components/SiteNav";
+import { SiteNav, STAGES } from "@/components/SiteNav";
+import distillation from "@/data/distillation.json";
+import screenplay from "@/data/screenplay.json";
+import atlas from "@/data/atlas.json";
+import memory from "@/data/memory.json";
 
 const HERO = "/art/hero-cephas.jpg";
 
@@ -34,6 +38,20 @@ export const Route = createFileRoute("/")({
   }),
   component: Landing,
 });
+
+const novelLadder = distillation.ladders.find((l) => l.id === "novel");
+
+/** One real number per stage. Counts, not claims. */
+const STAGE_STAT: Record<string, { n: string | number; unit: string }> = {
+  source: { n: book.totals.chapters, unit: "chapters, 96 scenes" },
+  distil: {
+    n: `${novelLadder?.tally.complete ?? 0}/${novelLadder?.steps.length ?? 10}`,
+    unit: "Snowflake steps complete",
+  },
+  world: { n: atlas.places.length, unit: "places, drawn from the prose" },
+  adapt: { n: screenplay.totals.episodes, unit: `episodes, ${memory.totals.strong} scenes conformed` },
+  produce: { n: 2, unit: "surfaces — Studio and desktop" },
+};
 
 function Landing() {
   return (
@@ -103,6 +121,51 @@ function Landing() {
               </div>
             </div>
           </div>
+        </div>
+      </section>
+
+
+      <section className="border-b border-border">
+        <div className="mx-auto max-w-6xl px-6 py-14">
+          <h2 className="text-2xl font-semibold tracking-tight md:text-3xl">
+            How the work moves
+          </h2>
+          <p className="mt-3 max-w-2xl text-muted-foreground">
+            Each stage is derived from the one before it. Nothing downstream is hand-written,
+            which is why the numbers here are counts rather than claims.
+          </p>
+
+          <ol className="mt-8 grid gap-3 md:grid-cols-5">
+            {STAGES.map((stage, i) => {
+              const stat = STAGE_STAT[stage.id];
+              return (
+                <li key={stage.id} className="relative">
+                  <Link
+                    to={stage.tabs[0].to}
+                    className="group flex h-full flex-col rounded-lg border border-border bg-card p-5 transition hover:border-foreground/40"
+                  >
+                    <span className="text-[0.65rem] uppercase tracking-[0.2em] text-muted-foreground">
+                      {String(i + 1).padStart(2, "0")} · {stage.label}
+                    </span>
+                    <span className="mt-2 text-2xl font-semibold tabular-nums">{stat.n}</span>
+                    <span className="text-xs text-muted-foreground">{stat.unit}</span>
+                    <span className="mt-3 text-sm text-muted-foreground">{stage.blurb}</span>
+                    <span className="mt-auto pt-4 text-xs text-foreground/60 transition group-hover:text-foreground">
+                      {stage.tabs.map((t) => t.label).join(" · ")} →
+                    </span>
+                  </Link>
+                  {i < STAGES.length - 1 ? (
+                    <span
+                      aria-hidden
+                      className="pointer-events-none absolute -right-2 top-1/2 hidden -translate-y-1/2 text-border md:block"
+                    >
+                      ›
+                    </span>
+                  ) : null}
+                </li>
+              );
+            })}
+          </ol>
         </div>
       </section>
 

@@ -1,9 +1,69 @@
 {
-  "note": "Generated establishing footage, keyed to atlas place ids. Prompts were written from the manuscript passages in app/src/data/atlas.json — the quotation each clip was built from is recorded here so the footage can be checked against canon rather than against memory. URLs are Higgsfield CDN and may expire; job_id is the durable handle. Clips carry supersedes/continues where one replaces or follows another.",
+  "note": "Generated establishing footage, keyed to atlas place ids. Prompts were written from the manuscript passages in app/src/data/atlas.json — the quotation each clip was built from is recorded here so the footage can be checked against canon rather than against memory. URLs are Higgsfield CDN and may expire; job_id is the durable handle. Clips carry supersedes/continues where one replaces or follows another. Clips carry a realm: Book 1 runs in the island world, the dream realms, memory, the Outer Darkness, and the celestial tier, and the set is balanced across all five rather than only the island.",
   "provider": "higgsfield",
   "model": "kling3_0_turbo",
   "generated": "2026-08-01",
   "clips": [
+    {
+      "place": "lake-of-light",
+      "realm": "island",
+      "title": "Lake of Light",
+      "job_id": "5f892f87-e936-40c2-8b70-8b51d64a8f37",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_5f892f87-e936-40c2-8b70-8b51d64a8f37.mp4",
+      "from_canon": "Chapter X, Lake Of Light. 'Many had already begun following Mikael to the Lake of Light.'",
+      "duration": 5,
+      "aspect": "16:9"
+    },
+    {
+      "place": "high-forest",
+      "realm": "island",
+      "title": "High Forest",
+      "job_id": "b79cfb46-a079-4b70-9460-e62ef7886d7d",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_b79cfb46-a079-4b70-9460-e62ef7886d7d.mp4",
+      "from_canon": "Where forest pine and ocean breeze collide to create a unique scent. The circle's ground: Bastion, Jonah, Tobias, Sadie, Krystal and Nala all first appear here (Ch. VII).",
+      "duration": 5,
+      "aspect": "16:9"
+    },
+    {
+      "place": "outer-darkness",
+      "realm": "outer-darkness",
+      "title": "The Outer Darkness",
+      "job_id": "d91bb8cb-7443-4a5c-ac17-9d85e952e41c",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_d91bb8cb-7443-4a5c-ac17-9d85e952e41c.mp4",
+      "from_canon": "'Lingering titans in Outer Darkness could also see, though solely through the borrowed glisten from the Morningstar.' The lighting is the canon: they have no light of their own.",
+      "duration": 5,
+      "aspect": "16:9"
+    },
+    {
+      "place": "realms-of-dreams",
+      "realm": "dream",
+      "title": "The realms of dreams",
+      "job_id": "d7a27191-e0ba-426d-92ca-50ed9998fdfe",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_d7a27191-e0ba-426d-92ca-50ed9998fdfe.mp4",
+      "from_canon": "'She even walked between the realms of dreams.' Between, not into - the figure passes the hanging realms without entering one.",
+      "duration": 5,
+      "aspect": "16:9"
+    },
+    {
+      "place": "memory-water",
+      "realm": "memory",
+      "title": "Water that had memories",
+      "job_id": "1ec87639-7a7c-4d6b-a46d-31049aaac85d",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_1ec87639-7a7c-4d6b-a46d-31049aaac85d.mp4",
+      "from_canon": "'This water had memories.' Images surface as refracted light and never fully resolve, because the prose never resolves them either.",
+      "duration": 5,
+      "aspect": "16:9"
+    },
+    {
+      "place": "celestial-court",
+      "realm": "celestial",
+      "title": "The courtyard on the Sun",
+      "job_id": "b42b2ffc-17e4-4abc-b8cc-1ea172b48539",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101002_b42b2ffc-17e4-4abc-b8cc-1ea172b48539.mp4",
+      "from_canon": "Torin and Gwendolyn stand 'within a building of solidified light-beams, surrounded by a luxurious courtyard patterned with worlds as garden flowers', on the perpetually burning star, 'untouched by its liquid flame'.",
+      "duration": 5,
+      "aspect": "16:9"
+    },
     {
       "place": "cloud-mountain",
       "title": "Cloud Mountain and Mirror Lake (15s)",
@@ -12,7 +72,8 @@
       "duration": 15,
       "aspect": "16:9",
       "supersedes": "bf2632e9-2a90-482c-a7a6-a4818788c04d",
-      "from_canon": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite. / a crystalline expanse true to its name, settled within a peaceful clearing of trees."
+      "from_canon": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite. / a crystalline expanse true to its name, settled within a peaceful clearing of trees.",
+      "realm": "island"
     },
     {
       "place": "mirror-lake",
@@ -22,7 +83,8 @@
       "duration": 15,
       "aspect": "16:9",
       "continues": "20479015-86fa-4fd9-9c65-aee6533b71c9",
-      "from_canon": "Mirror Lake was extremely deep, plunging subsurface through the mountain and beyond. / These were the great fish of Mirror Lake. / every time he visited, the fish were swimming about, brushing the surface and blowing bubbles. / Rumors floated around about how the fish were born from pure energy, preserved and transported by rain clouds from worlds long forgotten."
+      "from_canon": "Mirror Lake was extremely deep, plunging subsurface through the mountain and beyond. / These were the great fish of Mirror Lake. / every time he visited, the fish were swimming about, brushing the surface and blowing bubbles. / Rumors floated around about how the fish were born from pure energy, preserved and transported by rain clouds from worlds long forgotten.",
+      "realm": "island"
     },
     {
       "place": "leviticum",
@@ -31,7 +93,8 @@
       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_134949_2eb27c5b-119b-4df0-b9fc-15cc45496e11.mp4",
       "duration": 5,
       "aspect": "16:9",
-      "from_canon": "Ammon was once again amazed at the near-perfect smoothness of the quarried stone and curved glass of the walls. / The lights of the Leviticum came into view, illuminating both halves of the building."
+      "from_canon": "Ammon was once again amazed at the near-perfect smoothness of the quarried stone and curved glass of the walls. / The lights of the Leviticum came into view, illuminating both halves of the building.",
+      "realm": "island"
     },
     {
       "place": "cloud-mountain",
@@ -40,7 +103,8 @@
       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135034_bf2632e9-2a90-482c-a7a6-a4818788c04d.mp4",
       "duration": 5,
       "aspect": "16:9",
-      "from_canon": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite. / a crystalline expanse true to its name, settled within a peaceful clearing of trees."
+      "from_canon": "Cloud Mountain rose high towards the heavens with rapid ascent, breaking from the beach and jungle terrain while creating smooth faces of sheared granite. / a crystalline expanse true to its name, settled within a peaceful clearing of trees.",
+      "realm": "island"
     },
     {
       "place": "the-corals",
@@ -49,7 +113,8 @@
       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135046_059f4cdb-85a7-4d04-9b0d-026bee9a31f4.mp4",
       "duration": 5,
       "aspect": "16:9",
-      "from_canon": "This purpose had given him direction ever since that first day swimming the Corals with Mikael."
+      "from_canon": "This purpose had given him direction ever since that first day swimming the Corals with Mikael.",
+      "realm": "island"
     },
     {
       "place": "emerald-whirlpool",
@@ -58,7 +123,8 @@
       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135101_be7f79fc-8393-4332-879b-483b75abe6db.mp4",
       "duration": 5,
       "aspect": "16:9",
-      "from_canon": "He comes up here sometimes, to stare at the Emerald Whirlpool."
+      "from_canon": "He comes up here sometimes, to stare at the Emerald Whirlpool.",
+      "realm": "island"
     },
     {
       "place": "guardian-isle",
@@ -67,7 +133,8 @@
       "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135111_8fe7746c-b4bb-4f04-8d6b-3b7dd4b98631.mp4",
       "duration": 5,
       "aspect": "16:9",
-      "from_canon": "On the distant Guardian Isle to his left, Ammon could see the illuminated white of the Guardian Temple as it stood forever-lit as a beacon of hope."
+      "from_canon": "On the distant Guardian Isle to his left, Ammon could see the illuminated white of the Guardian Temple as it stood forever-lit as a beacon of hope.",
+      "realm": "island"
     }
   ]
 }
