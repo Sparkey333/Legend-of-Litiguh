@@ -1,0 +1,65 @@
+{
+  "note": "Generated UI chrome — icon and social card — as distinct from footage.json, which holds in-world establishing shots. These are NOT yet in the repo: this environment's network policy blocks the Higgsfield CDN host, so the files could not be pulled in and committed. Each entry records where the asset lives, what it is for, and the exact path to drop it at so the app picks it up. job_id is the durable handle; CDN urls expire.",
+  "provider": "higgsfield",
+  "model": "nano_banana_pro",
+  "generated": "2026-08-04",
+  "status": "GENERATED, NOT INSTALLED",
+  "install": "Download each url, save it to install_to, then run: python3 tools/install-ui-assets.py",
+  "assets": [
+    {
+      "id": "app-icon-seven-stones",
+      "title": "App icon — the seven Creation Stones",
+      "job_id": "afc56ec1-9d5c-42d6-bed2-0f5c483e9c21",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101022_afc56ec1-9d5c-42d6-bed2-0f5c483e9c21.png",
+      "size": "1024x1024",
+      "install_to": "app/public/art/app-icon-v2.png",
+      "used_by": [
+        "SiteNav mark",
+        "app/src-tauri/icons/ (must be RGBA)",
+        "favicon"
+      ],
+      "from_canon": "Seven Creation Stones. Matter is amber and lit; the other six are present but dim, since Book 1 only ever has Cephas's stone in play.",
+      "supersedes": "c0d93460-7e74-488a-8baa-d41f0885cdbe, which showed one crystal and seven marks rather than seven stones",
+      "verify": "Count the stones before installing. Image models miscount; this has not been visually checked because the CDN host is blocked here."
+    },
+    {
+      "id": "app-icon",
+      "title": "App icon — the Stone of Matter",
+      "job_id": "c0d93460-7e74-488a-8baa-d41f0885cdbe",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_100414_c0d93460-7e74-488a-8baa-d41f0885cdbe.png",
+      "size": "1024x1024",
+      "install_to": "app/public/art/app-icon-v2.png",
+      "used_by": [
+        "app/src/components/SiteNav.tsx — the nav mark",
+        "app/src-tauri/icons/ — desktop bundle icon (must be RGBA)",
+        "app/public/favicon.png"
+      ],
+      "from_canon": "Cephas holds the Stone of Matter, one of seven Creation Stones, each hidden on a Horizon Island — hence one crystal lit and six marks unlit on the ring.",
+      "supersedes": "app/public/art/app-icon.png, which came from the Studio and is a generic orb"
+    },
+    {
+      "id": "social-card",
+      "title": "Social share card",
+      "job_id": "d4b9e461-75a6-42dc-9835-985661613f65",
+      "url": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_100429_d4b9e461-75a6-42dc-9835-985661613f65.png",
+      "size": "1376x768",
+      "install_to": "app/public/art/og-card.jpg",
+      "used_by": [
+        "og:image and twitter:image on every route"
+      ],
+      "note": "Left third is deliberately darkened so a title overlay stays legible. Currently og:image points at hero-cephas.jpg, which is a photograph-style plate rather than a card."
+    }
+  ],
+  "seven_stones": {
+    "note": "Torin shaped Proelum with these seven, each used in its destined order, a thousand years at a time. Any emblem must show seven - Matter lit, six unlit, because only Cephas's stone is in play in Book 1.",
+    "stones": [
+      "Matter",
+      "Voids",
+      "Energy",
+      "Dominion",
+      "Water",
+      "Light",
+      "Phases"
+    ]
+  }
+}
