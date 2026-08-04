@@ -1,6 +1,6 @@
 # Ammon Arcanum
 
-**Protagonist, Book 1.** 846 mentions across 34 of 41 chapters. First named Chapter III,
+**Protagonist, Book 1.** 846 mentions across 34 of 39 chapters. First named Chapter III,
 *Brothers* — and the chapter title is the thesis.
 
 ---

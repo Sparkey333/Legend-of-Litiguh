@@ -1,6 +1,6 @@
 # The Leviticum
 
-**Status: CANON.** 135 mentions across 26 of 41 chapters. Namesake of Part II.
+**Status: CANON.** 135 mentions across 26 of 39 chapters. Namesake of Part II.
 
 ---
 

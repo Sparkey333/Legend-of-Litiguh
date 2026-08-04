@@ -1,6 +1,6 @@
 # Cephas Island
 
-**Status: CANON.** 92 mentions across 32 of 41 chapters — the most widely-distributed
+**Status: CANON.** 92 mentions across 32 of 39 chapters — the most widely-distributed
 proper noun in Book 1 after the two brothers. The novel's home ground.
 
 ---
