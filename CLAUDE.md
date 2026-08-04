@@ -57,6 +57,22 @@ PDFs stay authoritative, the extracted text is for searching and diffing only.
 scene conform. Alignment is lexical evidence with a score and a confidence per pair; nothing
 in it is canon until a human marks it CONFIRMED.
 
+**`shared/CANON-AUTHORITY.md` answers the only question that matters when two documents
+disagree: which one is right.** Read it before editing any world fact.
+
+```bash
+python3 tools/check-canon.py       # numbers in prose vs the manuscript index
+python3 tools/check-links.py       # every citation resolves
+python3 tools/build-workbook.py    # dist/LoL-Master-Reference.xlsx
+python3 tools/build-obsidian.py    # dist/obsidian-vault/
+```
+
+`check-canon.py` is the guard for the repo's central rule. It exits non-zero when codex prose
+states a count the manuscript does not support.
+
+The workbook and the Obsidian vault are both **views with no authority**. Edits made in
+either are lost on the next run.
+
 `tools/check-links.py` verifies every cross-reference in the codex resolves. Run it before
 committing codex changes; it exits non-zero on a dead reference.
 
