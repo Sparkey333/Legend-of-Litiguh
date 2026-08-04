@@ -89,7 +89,7 @@ Both are built from the same derived Markdown — see `tools/README.md`.
 ## Provenance
 
 Everything in `books/book-01-stone-of-matter/manuscript/` is derived mechanically from
-`metadata/StoneOfMatter_Paperback_SOURCE.docx` by `tools/extract.py`. No prose was
+`books/book-01-stone-of-matter/metadata/StoneOfMatter_Paperback_SOURCE.docx` by `tools/extract.py`. No prose was
 rewritten, reordered, or edited. Word counts reconcile against the source to within the
 ~600 words of front matter, part-divider pages, and headings that the extractor
 deliberately routes elsewhere.
