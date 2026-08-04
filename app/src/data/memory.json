@@ -1,0 +1,3546 @@
+{
+  "note": "One index across mediums, plus a PROPOSED novel-to-screenplay scene conform. Alignment is lexical evidence, not judgement: every pair carries a score and a confidence, and nothing here is canon until a human marks it CONFIRMED.",
+  "novel_scenes": [
+    {
+      "medium": "novel",
+      "chapter": "PROLOGUE",
+      "part": "I",
+      "chapter_num": 0,
+      "scene_in_chapter": 1,
+      "words": 126,
+      "excerpt": "# Prologue The planet of Proelum was created kindred to Earth, to be passed through similar crucibles. It was shaped from matter, flooded with water, consumed f"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER I",
+      "part": "I",
+      "chapter_num": 1,
+      "scene_in_chapter": 1,
+      "words": 1679,
+      "excerpt": "# CHAPTER I ## Prelude – Light Creation *1,000 years after the Great Fire…* Two beings stood upon the perpetually burning star called Sun, untouched by its liqu"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER II",
+      "part": "I",
+      "chapter_num": 2,
+      "scene_in_chapter": 1,
+      "words": 4172,
+      "excerpt": "# CHAPTER II ## Prelude – Seven Stones *108 years later…* Wind whipped through Gwendolyn’s hair as she rushed over the surface of the ocean. She had no thought "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER III",
+      "part": "I",
+      "chapter_num": 3,
+      "scene_in_chapter": 1,
+      "words": 1984,
+      "excerpt": "# CHAPTER III ## Brothers *The next day...* Ammon and Mikael leapt from the trees into the radiant, colored sands of Coral Beach. Here they walked the west edge"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER IV",
+      "part": "I",
+      "chapter_num": 4,
+      "scene_in_chapter": 1,
+      "words": 1668,
+      "excerpt": "# CHAPTER IV ## Cloud Mountain *Ten years later…* Ammon pondered how the world was created from the peak of a mountain. Such thoughts often touched his mind. ‘Y"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER IV",
+      "part": "I",
+      "chapter_num": 4,
+      "scene_in_chapter": 2,
+      "words": 2025,
+      "excerpt": "*Ammon floated in his dreams. At first he saw only random scenes of his past. Memories and stories. And then it shifted, becoming something different. Something"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER V",
+      "part": "I",
+      "chapter_num": 5,
+      "scene_in_chapter": 1,
+      "words": 4103,
+      "excerpt": "# CHAPTER V ## Cephas Island Ammon awoke, gasping for air and reality. He felt terrified, as if the creatures would see him. Yet with each breath that calmed hi"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VI",
+      "part": "I",
+      "chapter_num": 6,
+      "scene_in_chapter": 1,
+      "words": 1441,
+      "excerpt": "# CHAPTER VI ## Interlude – The Master Levitian They have found another?” Lyon asked. “Sadly so,” said Torin. He was in suppressed human form, having stepped do"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VII",
+      "part": "I",
+      "chapter_num": 7,
+      "scene_in_chapter": 1,
+      "words": 1567,
+      "excerpt": "# CHAPTER VII ## High Forest Gravity pulled the brothers down the mountain trail. The moon was nearly full, rising far above the horizon before the Sun had vani"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VII",
+      "part": "I",
+      "chapter_num": 7,
+      "scene_in_chapter": 2,
+      "words": 3879,
+      "excerpt": "They swung around their house, leapt up the small stair, and entered through the front door decorated with signs and maps. The warmth of the fireplace and aroma"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VII",
+      "part": "I",
+      "chapter_num": 7,
+      "scene_in_chapter": 3,
+      "words": 1404,
+      "excerpt": "“You done fixing your hair yet, babydoll?” Bastion called out, gathering food on his plate as Ammon appeared. Father watched them goof off from the head of the "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VIII",
+      "part": "I",
+      "chapter_num": 8,
+      "scene_in_chapter": 1,
+      "words": 2159,
+      "excerpt": "# CHAPTER VIII ## Wind Caves Ringing laughter born from old friends filled the air. Mother and Father wished them luck from the porch. They entered the thicket "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VIII",
+      "part": "I",
+      "chapter_num": 8,
+      "scene_in_chapter": 2,
+      "words": 2251,
+      "excerpt": "Centuries before this very night, rain and wind had swirled into the red rock face between the North Hills and the Leviticum, creating two adjacent caves. It wa"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VIII",
+      "part": "I",
+      "chapter_num": 8,
+      "scene_in_chapter": 3,
+      "words": 660,
+      "excerpt": "If you looked around at the Cephasonian islanders, you would see three different types of people. The first type were overjoyed to have the Leviticum at their f"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VIII",
+      "part": "I",
+      "chapter_num": 8,
+      "scene_in_chapter": 4,
+      "words": 2774,
+      "excerpt": "Mikael caught up to Ammon. They continued along the path of floating fireflies and smooth cobblestones until they were forced off by the crowd. Soon, they stood"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER VIII",
+      "part": "I",
+      "chapter_num": 8,
+      "scene_in_chapter": 5,
+      "words": 193,
+      "excerpt": "He strummed the opening arrangement of chords. It was as pleasant and simple as a gentle wave. Oftentimes things passed through the gauntlet of complexity befor"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER IX",
+      "part": "I",
+      "chapter_num": 9,
+      "scene_in_chapter": 1,
+      "words": 351,
+      "excerpt": "# CHAPTER IX ## Song Of Stardust Truth manifests itself, shaping energy into matter. Justice must live for truth, and its creations, to exist. “Intelligence is "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER IX",
+      "part": "I",
+      "chapter_num": 9,
+      "scene_in_chapter": 2,
+      "words": 3379,
+      "excerpt": "*A blanket of stardust spun as the purest of whites, a combination of cloak and sandstorm. It shot through the universe of space, stepping over time, leaving pa"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER IX",
+      "part": "I",
+      "chapter_num": 9,
+      "scene_in_chapter": 3,
+      "words": 470,
+      "excerpt": "Ammon had his audience right where he wanted them. They had walked through shadow together, and emerged with hope. He gradually increased the tempo and volume o"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER IX",
+      "part": "I",
+      "chapter_num": 9,
+      "scene_in_chapter": 4,
+      "words": 248,
+      "excerpt": "There was silence, pure and full. Not an absence of sound, but instead of forgotten worry and doubt in the hearts of men. The last chord from Ammon’s guitar ech"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER X",
+      "part": "I",
+      "chapter_num": 10,
+      "scene_in_chapter": 1,
+      "words": 2532,
+      "excerpt": "# CHAPTER X ## Lake Of Light The crowd erupted with applause. It seemed as if every single person was standing and looking directly at Ammon, beaming with radia"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER X",
+      "part": "I",
+      "chapter_num": 10,
+      "scene_in_chapter": 2,
+      "words": 3803,
+      "excerpt": "Soon they were walking on the rim of the light aura, as if walking along the ocean shore. They still held hands, drifting into the light, speaking as if they we"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER X",
+      "part": "I",
+      "chapter_num": 10,
+      "scene_in_chapter": 3,
+      "words": 832,
+      "excerpt": "They would stay for one more performance. It was the most anticipated, recurring performance of the year. It would be a story from their eldest friend, Vothek t"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER X",
+      "part": "I",
+      "chapter_num": 10,
+      "scene_in_chapter": 4,
+      "words": 794,
+      "excerpt": "*Once there was a normal boy. He lived on what seemed to be a normal land. But it was not a normal land, nor was he a normal boy. The land was a blessed land. A"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER X",
+      "part": "I",
+      "chapter_num": 10,
+      "scene_in_chapter": 5,
+      "words": 190,
+      "excerpt": "As the story ended, another song climbed into the air. It was soft and sweet, soothing those who mourned the end of the story. Ammon looked at each of his frien"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XI",
+      "part": "I",
+      "chapter_num": 11,
+      "scene_in_chapter": 1,
+      "words": 1288,
+      "excerpt": "# CHAPTER XI ## Dark Energy They left the wood of the Lake of Light as if stepping from a dream. Laughing and jesting, they spoke of what they could remember wh"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XI",
+      "part": "I",
+      "chapter_num": 11,
+      "scene_in_chapter": 2,
+      "words": 2273,
+      "excerpt": "*Ammon awoke, though not to real life. He fell into awareness within his dreams. Dread poured over him. It was dark. His body was not his own. He was in another"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XI",
+      "part": "I",
+      "chapter_num": 11,
+      "scene_in_chapter": 3,
+      "words": 2399,
+      "excerpt": "*A wave washed over Ammon, knocking him back from a memory to the present. Or at least, back to whatever time Matteo was now in. For Ammon was still possessing "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XII",
+      "part": "I",
+      "chapter_num": 12,
+      "scene_in_chapter": 1,
+      "words": 1977,
+      "excerpt": "# CHAPTER XII ## Sleepwalker Ammon jerked awake. He was still surrounded by blackness, though it was far different than the Outer Darkness of his dreams. He squ"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XIII",
+      "part": "II",
+      "chapter_num": 13,
+      "scene_in_chapter": 1,
+      "words": 1716,
+      "excerpt": "# CHAPTER XIII ## Interlude – Light Watching *Onesday* Have you seen the boy since the Wind Caves?” Torin asked. “I just spoke with him,” said Lyon, hanging his"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XIV",
+      "part": "II",
+      "chapter_num": 14,
+      "scene_in_chapter": 1,
+      "words": 1814,
+      "excerpt": "# CHAPTER XIV ## The Leviticum Ammon slept hard that night. When he awoke, he felt rejuvenated yet heavy as stone. He slowly lifted his head from his pillow, re"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XIV",
+      "part": "II",
+      "chapter_num": 14,
+      "scene_in_chapter": 2,
+      "words": 1201,
+      "excerpt": "After finishing his food, Ammon started for the fourth floor to meet Jonah. He had promised the boy some gaming time. On his way, he was caught up in a crowd of"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XIV",
+      "part": "II",
+      "chapter_num": 14,
+      "scene_in_chapter": 3,
+      "words": 5129,
+      "excerpt": "Ammon rarely used the elevators. There had been two weeks here he had nursed a broken femur, which had then made the elevator a necessity. He also preferred it "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XIV",
+      "part": "II",
+      "chapter_num": 14,
+      "scene_in_chapter": 4,
+      "words": 401,
+      "excerpt": "*He was walking the Leviticum halls once more. Before him was the same ghostly snow leopard, swinging its massive tail above its head, yawning. This time it was"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XV",
+      "part": "II",
+      "chapter_num": 15,
+      "scene_in_chapter": 1,
+      "words": 3466,
+      "excerpt": "# CHAPTER XV ## Worlds *Twosday* Ammon slept in. When he awoke, he was reminded of the difference between the worlds of dusk and dawn. Light cascaded down from "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XV",
+      "part": "II",
+      "chapter_num": 15,
+      "scene_in_chapter": 2,
+      "words": 2774,
+      "excerpt": "After a brief lunch and walk in the Sun, Ammon and Mikael found their way to the Marble wing. Ammon loved it here. He had once assumed that it was everyone’s fa"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVI",
+      "part": "II",
+      "chapter_num": 16,
+      "scene_in_chapter": 1,
+      "words": 3175,
+      "excerpt": "# CHAPTER XVI ## Gardens You really shouldn’t do that, Ammon,” Jonah said as they made their way to the Gardens. “One of these days Bozolf will be listening. Wh"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVI",
+      "part": "II",
+      "chapter_num": 16,
+      "scene_in_chapter": 2,
+      "words": 1481,
+      "excerpt": "The six of them left the earthen room with careful, deliberate steps. They entered the quarantine together, shut the internal door behind them, then opened the "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVI",
+      "part": "II",
+      "chapter_num": 16,
+      "scene_in_chapter": 3,
+      "words": 2899,
+      "excerpt": "All three of the Arcanums shared bits of knowledge then, while Ammon and Mikael listened intently. It became difficult to distinguish who spoke, for they all sp"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVII",
+      "part": "II",
+      "chapter_num": 17,
+      "scene_in_chapter": 1,
+      "words": 1490,
+      "excerpt": "# CHAPTER XVII ## Circles Of Life *Threesday* It was expected of the younglings to start dating early in life. Finding someone to commit to would help bridle th"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVII",
+      "part": "II",
+      "chapter_num": 17,
+      "scene_in_chapter": 2,
+      "words": 487,
+      "excerpt": "It was her. He knew her to be a female, though she was clearly spectral. She seemed more cloud than animal. More spirit than body. Perhaps more gradient than du"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVII",
+      "part": "II",
+      "chapter_num": 17,
+      "scene_in_chapter": 3,
+      "words": 3611,
+      "excerpt": "*Foursday* Ammon heard himself call out. He felt the wet warmth on his face once more. Suddenly, he realized its source. “Tobias! How’d you get up here, punk?” "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVIII",
+      "part": "II",
+      "chapter_num": 18,
+      "scene_in_chapter": 1,
+      "words": 512,
+      "excerpt": "# CHAPTER XVIII ## Starfish Voices interrupted their reverie. Ammon, Mikael, Liz, and Sadie all looked back from whence they had come, but saw no one. Finally, "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVIII",
+      "part": "II",
+      "chapter_num": 18,
+      "scene_in_chapter": 2,
+      "words": 2077,
+      "excerpt": "​The beach appeared just as beautiful below as it did from above, though in different ways. Views from afar brought the wonder of it all as a pastel painting. A"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVIII",
+      "part": "II",
+      "chapter_num": 18,
+      "scene_in_chapter": 3,
+      "words": 3375,
+      "excerpt": "After a few moments of walking clumsily along the intertwined paths of the hermit crabs, they found the wide drag of a giant blue starfish. Blue dust was all ov"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XVIII",
+      "part": "II",
+      "chapter_num": 18,
+      "scene_in_chapter": 4,
+      "words": 1624,
+      "excerpt": "Ammon felt a coolness shoot through his veins. His heart felt like a brilliant light. And he smiled. He couldn’t hold it back. Chalice was still looking at him,"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XIX",
+      "part": "II",
+      "chapter_num": 19,
+      "scene_in_chapter": 1,
+      "words": 4254,
+      "excerpt": "# CHAPTER XIX ## Emerald Whirlpool Ammon had accepted the challenge for one reason. It was not for Chalice, nor for his own pride. He was doing it out of sincer"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XX",
+      "part": "II",
+      "chapter_num": 20,
+      "scene_in_chapter": 1,
+      "words": 685,
+      "excerpt": "# CHAPTER XX ## Keychain Ammon was soon walking on his own. Sadie and Tobias both stayed close in case he needed support, though he made it back to the Leviticu"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XX",
+      "part": "II",
+      "chapter_num": 20,
+      "scene_in_chapter": 2,
+      "words": 2821,
+      "excerpt": "The talk of social circles began sparking hype for the weekend beach bonfire. The rumors thus far had set the date for the evening of Sixday. It was discussed l"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXI",
+      "part": "II",
+      "chapter_num": 21,
+      "scene_in_chapter": 1,
+      "words": 3000,
+      "excerpt": "# CHAPTER XXI ## Dark Desires A*mmon was there again, though it wasn’t as cold. As his vision came into focus, he realized he could see more that grayscale. He "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXI",
+      "part": "II",
+      "chapter_num": 21,
+      "scene_in_chapter": 2,
+      "words": 866,
+      "excerpt": "*They awoke to the sound of shearing rock as the chamber above them, the chamber of Morning, trembled. Rubble hailed down upon them as they scrambled for orient"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXII",
+      "part": "III",
+      "chapter_num": 22,
+      "scene_in_chapter": 1,
+      "words": 2070,
+      "excerpt": "# CHAPTER XXII ## Interlude – Light Suspicion Master Lyon sat in his dimly-lit study, smiling at the memory of his performance. Many had gaped at his levitation"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIII",
+      "part": "III",
+      "chapter_num": 23,
+      "scene_in_chapter": 1,
+      "words": 2040,
+      "excerpt": "# CHAPTER XXIII ## Cold Blood *Fivesday* Ammon rolled over to his calendar in his cube, and sighed. It was finally the end of the week. The last day of the Prel"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIII",
+      "part": "III",
+      "chapter_num": 23,
+      "scene_in_chapter": 2,
+      "words": 3303,
+      "excerpt": "“Master Bozolf was in Lyon’s office right after class, holding what looked like a book of reasons why you should be denied entry into the Sector Guard Trials,” "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIII",
+      "part": "III",
+      "chapter_num": 23,
+      "scene_in_chapter": 3,
+      "words": 2517,
+      "excerpt": "*The finer particles. Too fine for the human eye to see.* Ammon wondered on Kodin’s words, for they had struck a chord within him which he had never felt before"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIII",
+      "part": "III",
+      "chapter_num": 23,
+      "scene_in_chapter": 4,
+      "words": 861,
+      "excerpt": "Ammon heard whispers the entire walk to the seventh floor. Many had seen what had happened from afar, and many more had already told several friends, who then t"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIV",
+      "part": "III",
+      "chapter_num": 24,
+      "scene_in_chapter": 1,
+      "words": 2725,
+      "excerpt": "# CHAPTER XXIV ## Equilibria Ammon walked away from Master Lyon’s chambers, entered the elevator, waited for the doors to close, then slid down the wall to the "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIV",
+      "part": "III",
+      "chapter_num": 24,
+      "scene_in_chapter": 2,
+      "words": 2777,
+      "excerpt": "They hollered their battle cry, then lined up near the entrance. There was a blue light just above the door. The loud hum from the light fixture echoed in the h"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXV",
+      "part": "III",
+      "chapter_num": 25,
+      "scene_in_chapter": 1,
+      "words": 2381,
+      "excerpt": "# CHAPTER XXV ## Glowfish The magnets pulled the teams back to their doorways. The crowds rioted for the Red Pandas. It was an incredible win. They had claimed "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVI",
+      "part": "III",
+      "chapter_num": 26,
+      "scene_in_chapter": 1,
+      "words": 2181,
+      "excerpt": "# CHAPTER XXVI ## Family Night Mikael and Bastion were waiting for Ammon. Krystal was nowhere to be found, though she arrived another ten minutes after Ammon ha"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVI",
+      "part": "III",
+      "chapter_num": 26,
+      "scene_in_chapter": 2,
+      "words": 2707,
+      "excerpt": "After another half hour they began a slow incline towards the foothills of Cloud Mountain, nearing the staircase to High Forest. The moon was covered by lone wi"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVI",
+      "part": "III",
+      "chapter_num": 26,
+      "scene_in_chapter": 3,
+      "words": 757,
+      "excerpt": "*Ammon stood in a puddle of melted snow. It swirled around him like the Emerald Whirlpool. It pulled many things out from deep inside him. His worries. His fear"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVI",
+      "part": "III",
+      "chapter_num": 26,
+      "scene_in_chapter": 4,
+      "words": 1719,
+      "excerpt": "Ammon awoke in a cold sweat. He looked around, confused at why it was still dark outside. He gazed towards his clock with foggy eyes. He had only been asleep fo"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVII",
+      "part": "III",
+      "chapter_num": 27,
+      "scene_in_chapter": 1,
+      "words": 3236,
+      "excerpt": "# CHAPTER XXVII ## The Glass Storm Ammon awoke to the morning mist creeping through the windows. He couldn’t quite recall when he had returned to bed from the r"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVII",
+      "part": "III",
+      "chapter_num": 27,
+      "scene_in_chapter": 2,
+      "words": 1836,
+      "excerpt": "It was a time for climbing. The morning was still brisk, though growing warmer. Dew was gone from the glass blades of green. Life crept from its burrows one cre"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVII",
+      "part": "III",
+      "chapter_num": 27,
+      "scene_in_chapter": 3,
+      "words": 686,
+      "excerpt": "Silence. Stillness all around. It was still there, even larger now. The black figure in the moon, visibly growing, stretching past the borders of the glowing or"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVII",
+      "part": "III",
+      "chapter_num": 27,
+      "scene_in_chapter": 4,
+      "words": 3480,
+      "excerpt": "Sporadic lightning bolts ripped through the sky, staining his vision with colorless sketches of terrain. It was undistinguishable whether the sounds that follow"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVIII",
+      "part": "III",
+      "chapter_num": 28,
+      "scene_in_chapter": 1,
+      "words": 3206,
+      "excerpt": "# CHAPTER XXVIII ## The Gathering Bastion had seen something in the storm. He had lied to his best friend Ammon about it, yet the truth was he too had seen glow"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXVIII",
+      "part": "III",
+      "chapter_num": 28,
+      "scene_in_chapter": 2,
+      "words": 2274,
+      "excerpt": "The next morning, Bastion rubbed the tiredness out of his eyes, then laid there with the utmost desire to never move from his bed for the rest of his life. If h"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXIX",
+      "part": "IV",
+      "chapter_num": 29,
+      "scene_in_chapter": 1,
+      "words": 3636,
+      "excerpt": "# CHAPTER XXIX ## Interlude – Light Foreseen Lyon left the Gathering with the other Levitians, before pulling off into the trees alone. Though he had not planne"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXX",
+      "part": "IV",
+      "chapter_num": 30,
+      "scene_in_chapter": 1,
+      "words": 2330,
+      "excerpt": "# CHAPTER XXX ## Dark Portals W*hy am I the only one who saw the storm beasts that night? And did I lead them here?* These questions had been circulating in Amm"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXX",
+      "part": "IV",
+      "chapter_num": 30,
+      "scene_in_chapter": 2,
+      "words": 2342,
+      "excerpt": "*Ammon heard a scream. It rippled through his very core, causing him to cringe with fear. He knew he was dreaming, yet he feared for his life all the same.* *“N"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXI",
+      "part": "IV",
+      "chapter_num": 31,
+      "scene_in_chapter": 1,
+      "words": 4305,
+      "excerpt": "# CHAPTER XXXI ## The Trials Begin Ammon! For Cephas-sake man, wake up! I’ve shaken you for like ten minutes now!” He groaned, then opened his eyes to see Mikae"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXII",
+      "part": "IV",
+      "chapter_num": 32,
+      "scene_in_chapter": 1,
+      "words": 2354,
+      "excerpt": "# CHAPTER XXXII ## The First Key Aslight breeze brushed through Ammon’s hair and ruffled the robes of the Guardians. Tide waters bathed their feet. They were al"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXII",
+      "part": "IV",
+      "chapter_num": 32,
+      "scene_in_chapter": 2,
+      "words": 2561,
+      "excerpt": "Iceland nodded in approval. “Your patience in your afflictions will be a great asset to you.” He paused. “If you can keep it.” He looked at Ammon then. Really l"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXII",
+      "part": "IV",
+      "chapter_num": 32,
+      "scene_in_chapter": 3,
+      "words": 3949,
+      "excerpt": "They took him to the left of the temple and around the back. Standing there at medium height was a garden house of glass walls. The misty glass depicted clouds "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXIII",
+      "part": "IV",
+      "chapter_num": 33,
+      "scene_in_chapter": 1,
+      "words": 2247,
+      "excerpt": "# CHAPTER XXXIII ## The Second Key The temple was now a small square on the backdrop of the Isle. Ammon walked amongst the brush. Surrounding trees threw shade "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXIII",
+      "part": "IV",
+      "chapter_num": 33,
+      "scene_in_chapter": 2,
+      "words": 571,
+      "excerpt": "Ammon lifted himself out of the hatch, his arms trembling. Adrenaline was still coursing through his veins. He felt tired, closing the hatch and then sprawling "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXIV",
+      "part": "IV",
+      "chapter_num": 34,
+      "scene_in_chapter": 1,
+      "words": 256,
+      "excerpt": "# CHAPTER XXXIV ## Temple Center B*astion’s creatures. His panda cubs in his home. Ying and Yang. They escaped and grew overnight, both climbing the mountain tr"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXIV",
+      "part": "IV",
+      "chapter_num": 34,
+      "scene_in_chapter": 2,
+      "words": 6364,
+      "excerpt": "Ammon felt his body rejuvenate before his full consciousness returned. Water rushed into every pore, hydrating his very soul. He awoke to the sensation of pure "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXIV",
+      "part": "IV",
+      "chapter_num": 34,
+      "scene_in_chapter": 3,
+      "words": 552,
+      "excerpt": "Ammon awoke upon the western shore of Cephas. He was back in his original clothing, cleaned up and fresh, as if he had fallen asleep on the beach instead of ent"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXIV",
+      "part": "IV",
+      "chapter_num": 34,
+      "scene_in_chapter": 4,
+      "words": 916,
+      "excerpt": "Ammon couldn’t look up. His eyes traced the rocks on the ground, half-hearing and half-absent as they continued along the path. If all his mind were in that mom"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXV",
+      "part": "IV",
+      "chapter_num": 35,
+      "scene_in_chapter": 1,
+      "words": 3308,
+      "excerpt": "# CHAPTER XXXV ## Kokua Alone Facing his parents after his failure had been excruciating. At the time, it felt like one of the hardest things he would ever do. "
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXV",
+      "part": "IV",
+      "chapter_num": 35,
+      "scene_in_chapter": 2,
+      "words": 2371,
+      "excerpt": "Before his emotions could overwhelm him, Ammon swam back to shore and entered the Shadows. He was going to search for L’Nala. He wanted to see her, to pet her s"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 1,
+      "words": 728,
+      "excerpt": "# CHAPTER XXXVI ## Choices The next morning, as Ammon approached the Leviticum from the west, the marble and onyx of the structure reminded him of Kokuabeam. *C"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 2,
+      "words": 1361,
+      "excerpt": "Ammon walked into the hospital wing and asked to see Jonah. The Levitian medic guided him through several rooms into a well-lit bedroom. As she did, she muttere"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 3,
+      "words": 1865,
+      "excerpt": "Bastion was right where Ammon expected him to be, working diligently in the ARC. What Ammon did not expect was Bastion’s current task. He was training a replace"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 4,
+      "words": 2254,
+      "excerpt": "The next day, Ammon went to the Leviticum to collect some items from his cube. He took Tobias with him, both jogging and panting. It was a beautiful day, allowi"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 5,
+      "words": 300,
+      "excerpt": "Ammon ate dinner with his family, updating them on the statuses of Jonah, Bastion, and Krystal. Mother was upset that Jonah was not placed in their home for the"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 6,
+      "words": 430,
+      "excerpt": "*It was watching him. A dark humanoid form, immoveable. It did not breathe. It did not blink. It stood directly behind his body, looming over him. Ammon knew th"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVI",
+      "part": "IV",
+      "chapter_num": 36,
+      "scene_in_chapter": 7,
+      "words": 880,
+      "excerpt": "Ammon awoke in bed drenched in sweat. He had never been so physically affected by a dream. He held his breath then, only to feel his lungs scream that he was al"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVII",
+      "part": "IV",
+      "chapter_num": 37,
+      "scene_in_chapter": 1,
+      "words": 760,
+      "excerpt": "# CHAPTER XXXVII ## A New Path His parents could tell something had changed. Ammon was afraid to leave them. Afraid, not for himself, but for them. Within one m"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVII",
+      "part": "IV",
+      "chapter_num": 37,
+      "scene_in_chapter": 2,
+      "words": 648,
+      "excerpt": "The Sun was beginning its descent from the sky. Ammon was almost at the north side of Cloud Mountain. It was another hour before he reached the foot of the moun"
+    },
+    {
+      "medium": "novel",
+      "chapter": "CHAPTER XXXVII",
+      "part": "IV",
+      "chapter_num": 37,
+      "scene_in_chapter": 3,
+      "words": 4346,
+      "excerpt": "The trees surrounding Ammon were shockingly dense and humid, slowing his progression even further. He was able to duck under most branches and bushes, though so"
+    },
+    {
+      "medium": "novel",
+      "chapter": "EPILOGUE",
+      "part": "IV",
+      "chapter_num": 38,
+      "scene_in_chapter": 1,
+      "words": 260,
+      "excerpt": "# Epilogue The five friends from Cephas Island shared a dream that night. They remembered the day the wind spoke to Ammon, whispering to many on the way, though"
+    },
+    {
+      "medium": "novel",
+      "chapter": "EPILOGUE",
+      "part": "IV",
+      "chapter_num": 38,
+      "scene_in_chapter": 2,
+      "words": 552,
+      "excerpt": "*They watch from the Sun* *Giving life and light from all before them* *To all who will see…* *A great, snow-doused mountain* *With man…* *The galaxy backdrop.*"
+    }
+  ],
+  "screenplay_scenes": [
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 1,
+      "slug": "EXT: PROELUM - DAY",
+      "words": 204,
+      "excerpt": "EXT: PROELUM - DAY Entering the atmosphere of the planet Proelum, it is most reminiscent of life on Earth. Shaped from matter, flooded with water, and consumed "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 2,
+      "slug": "EXT: SUN - DAY",
+      "words": 729,
+      "excerpt": "EXT: SUN - DAY 1,000 years after the Great Fire... Two beings garbed in robes of light stand upon the perpetually burning star called the Sun, untouched by its "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 3,
+      "slug": "EXT: PROELUM - DAY",
+      "words": 1489,
+      "excerpt": "EXT: PROELUM - DAY 108 years later... Wind whips through Gwendolyn's hair as she rushes over the surface of the ocean on Proelum. Guardian of this Horizon islan"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 4,
+      "slug": "EXT: CEPHAS ISLAND - DAY",
+      "words": 263,
+      "excerpt": "EXT: CEPHAS ISLAND - DAY Two young brothers, AMMON DELKAI (8) and MIKAEL DELKAI (6), leap from the trees into the radiant, colored sands of Coral Beach, just of"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 5,
+      "slug": "EXT: GUARDIAN ISLE - CONT",
+      "words": 495,
+      "excerpt": "EXT: GUARDIAN ISLE - CONT After a long while, Ammon and Mikael clamber onto the beach of Guardian Isle. They stretch their arms like birds flapping their wings."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 6,
+      "slug": "EXT: MIRROR LAKE - DAY",
+      "words": 198,
+      "excerpt": "EXT: MIRROR LAKE - DAY Ten years later... Ammon, now eighteen-years-old, sprints up a mountain trail, pulling air deep into his lungs. He stops for a moment, pl"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 7,
+      "slug": "INT: MIRROR LAKE - CONT",
+      "words": 172,
+      "excerpt": "INT: MIRROR LAKE - CONT Underwater, Ammon opens his eyes and spots the three fish. One rushes past him. He continues to swim and kick as another drifts toward h"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 8,
+      "slug": "INT: OUTER DARKNESS - CONT",
+      "words": 738,
+      "excerpt": "INT: OUTER DARKNESS - CONT Ammon floats in his dream state as he shifts into the body of another. A female. It's Venetia. He sees JINN MORNINGSTAR, the Grand Wi"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 9,
+      "slug": "EXT: MIRROR LAKE - CONT",
+      "words": 1924,
+      "excerpt": "EXT: MIRROR LAKE - CONT Ammon wakes and gasps for air. Running to the lake, he splashes his face and lets the ripples in the water settle. He sees his own refle"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 10,
+      "slug": "INT: LEVITICUM - NIGHT",
+      "words": 1296,
+      "excerpt": "INT: LEVITICUM - NIGHT A man named MASTOR LYON, leader of the Cephas Island, stands at a window next to Torin. Torin is in his suppressed human form, having ste"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 11,
+      "slug": "EXT: HIGH FOREST - NIGHT",
+      "words": 224,
+      "excerpt": "EXT: HIGH FOREST - NIGHT The boys continue to race down the mountain trail. A sudden movement in the bushes shake as a smiling, brown-and-black faced dog, TOBIA"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 12,
+      "slug": "INT: DELKAI HOME - CONT",
+      "words": 235,
+      "excerpt": "INT: DELKAI HOME - CONT Inside, dim sources of light glow throughout from lamps and candles that coalesce together in vaulted ceilings. The home is covered in a"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 13,
+      "slug": "INT: STUDY - CONT",
+      "words": 1045,
+      "excerpt": "INT: STUDY - CONT There sits FATHER DELKAI leaning over a massive book and muttering to himself. He strokes his impressive, soft beard with one hand and turns p"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 14,
+      "slug": "INT: DINING ROOM - LATER",
+      "words": 335,
+      "excerpt": "INT: DINING ROOM - LATER Father Delkai sits at the head of the table as he massages Mother Delkai's shoulders. They watch as the boys gather food on their plate"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 1,
+      "scene_in_episode": 15,
+      "slug": "INT: DELKAI HOME - NIGHT",
+      "words": 112,
+      "excerpt": "INT: DELKAI HOME - NIGHT As Ammon, Mikael, Krystal and Bastion prepare to leave, they carry their bags of possessions and stand by the door. Ammon looks at his "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 1,
+      "slug": "EXT: SPACE - NIGHT",
+      "words": 115,
+      "excerpt": "EXT: SPACE - NIGHT Thousands of years ago... A blanket of STARDUST spins as the purest of whites as it shoots through the universe of space, stepping over time,"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 2,
+      "slug": "EXT: PROLEUM - CONT",
+      "words": 1738,
+      "excerpt": "EXT: PROLEUM - CONT A beam of particles shoots from Stardust towards the planet. The particles converge into a small humanoid as it approaches the atmosphere. H"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 3,
+      "slug": "EXT: HIGH FOREST - NIGHT",
+      "words": 1181,
+      "excerpt": "EXT: HIGH FOREST - NIGHT Present Day: Lanterns line an entire path as Ammon, Mikael, Krystal and Bastion start for a stone staircase leading downward. The parti"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 4,
+      "slug": "EXT: WIND CAVES - CONT",
+      "words": 1760,
+      "excerpt": "EXT: WIND CAVES - CONT There is a crowd of chaos. The energy is high. Music from the caves ring at full throttle as a band plays. A performer, VIOLA sings as tw"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 5,
+      "slug": "EXT: LAKE OF LIGHT - NIGHT",
+      "words": 385,
+      "excerpt": "EXT: LAKE OF LIGHT - NIGHT The moon is high in the sky as the group approaches the Lake of Light. Music beckons them from the Lake. It is here that Ammon takes "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 6,
+      "slug": "EXT: STAGE - CONT",
+      "words": 92,
+      "excerpt": "EXT: STAGE - CONT A man named VOTHEK THE STORYTELLER stands on the stage with a serious face, but playful eyes. The group gathers around to listen. VOKETH The s"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 7,
+      "slug": "EXT: LAND - DAY",
+      "words": 910,
+      "excerpt": "EXT: LAND - DAY Flashback: A YOUNG BOY stands amongst the old lands of Proleum from many years ago. VOKETH (V.O.) Once there was a normal boy. He lived on what "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 8,
+      "slug": "EXT: LEVITICUM - NIGHT",
+      "words": 60,
+      "excerpt": "EXT: LEVITICUM - NIGHT Present day: Ammon, Mikael, Krystal and Bastion all laugh and jest as they approach the Leviticum building. Above the main doors is the q"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 9,
+      "slug": "INT: LEVITICUM - CONT",
+      "words": 39,
+      "excerpt": "INT: LEVITICUM - CONT The ground enters the main corridor as they take the first door to the left and continue forward. Lamps and candles are scattered througho"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 10,
+      "slug": "INT: STUDY ROOM - CONT",
+      "words": 344,
+      "excerpt": "INT: STUDY ROOM - CONT Ammon enters a secluded room meant for groups to read or study and finds his younger friend, JONAH, pressing one final button on a glisc "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 11,
+      "slug": "INT: LEVITICUM - LATER",
+      "words": 25,
+      "excerpt": "INT: LEVITICUM - LATER The movie is over and everyone is passed out on their foam mattresses. Ammon has fallen into another dream. CUT TO:"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 12,
+      "slug": "INT: DREAM - CONT",
+      "words": 597,
+      "excerpt": "INT: DREAM - CONT Ammon awakes in his dream on the island of Ilan. It's dark. His body is not his own. He stands inside a masculine body belonging to a young ma"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 13,
+      "slug": "INT: OUTER DARKNESS - NIGHT",
+      "words": 506,
+      "excerpt": "INT: OUTER DARKNESS - NIGHT Matteo stands before his master MORNING in the Outer Darkness where there is no light. He smiles whilst kneeling to him. MATTEO Matt"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 14,
+      "slug": "INT: STUDY ROOM - CONT",
+      "words": 29,
+      "excerpt": "INT: STUDY ROOM - CONT Ammon jerks awake. He looks around the study room of the Leviticum. The projector is off. The room is quiet and peaceful. CUT TO:"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 2,
+      "scene_in_episode": 15,
+      "slug": "INT: LEVITICUM - CONT",
+      "words": 584,
+      "excerpt": "INT: LEVITICUM - CONT Ammon walks out of the study room and into the hall. He heads for the elevator. Pressing it the glowing green button on the wall, the elev"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 1,
+      "slug": "INT. STUDY - NIGHT",
+      "words": 1138,
+      "excerpt": "INT. STUDY - NIGHT Master Lyon hangs his lantern on the wall of his study at the Leviticum. Torin is waiting for him, wavelengths of light bouncing all around h"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 2,
+      "slug": "INT: ROOM - DAY",
+      "words": 30,
+      "excerpt": "INT: ROOM - DAY Ammon slowly lifts his head from the pillow and looks around his cube. It's a a new day. Crawling out of his cube, he gets dressed."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 3,
+      "slug": "INT: KITCHEN - LATER",
+      "words": 150,
+      "excerpt": "INT: KITCHEN - LATER Starting for the Leviticum kitchen, Ammon looks up through all the intersecting bridges, like tiers of a glistening spider web. The small s"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 4,
+      "slug": "INT: CENTRE - LATER",
+      "words": 883,
+      "excerpt": "INT: CENTRE - LATER Ammon fills up his plate of food to the brim and finds his usual table near the middle of the Centre of the Leviticum. There is a water spri"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 5,
+      "slug": "INT: FOURTH FLOOR - DAY",
+      "words": 195,
+      "excerpt": "INT: FOURTH FLOOR - DAY Ammon ascends to the fourth floor where Jonah is playing video games. JONAH Hey Ammon, you came! AMMON Of course I came. I said I would,"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 6,
+      "slug": "INT: CENTRE - NIGHT",
+      "words": 371,
+      "excerpt": "INT: CENTRE - NIGHT Ammon and Jonah head down to the centre again for dinner as they meet up with Mikael, Bastion and Krystal. The group share laughs and inside"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 7,
+      "slug": "INT: ROOM - NIGHT",
+      "words": 90,
+      "excerpt": "INT: ROOM - NIGHT Tired, Ammon walks to his cube for the night. Lying down, he closes his eyes and prepares for sleep. A large shadow looms over Ammon. He sudde"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 8,
+      "slug": "INT: WORLDS CLASS - DAY",
+      "words": 961,
+      "excerpt": "INT: WORLDS CLASS - DAY Ammon and Mikael walk into MASTER BOZOLF's class early the next day. Another student, Maison, is already sitting at the front. The class"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 9,
+      "slug": "INT: THE MARBLE WING - DAY",
+      "words": 63,
+      "excerpt": "INT: THE MARBLE WING - DAY Ammon and Mikael find their way to the Marble wing. It holds subtle tinges of blue laced in its pure-white walls, appearing to be gla"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 10,
+      "slug": "INT: MASTER KODIN'S CLASSROOM - CONT",
+      "words": 1578,
+      "excerpt": "INT: MASTER KODIN'S CLASSROOM - CONT MASTER KODIN's class is like a column of sunshine breaking through storm clouds. 18. Stepping through the doors, they take "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 11,
+      "slug": "EXT: GARDEN - DAY",
+      "words": 454,
+      "excerpt": "EXT: GARDEN - DAY Ammon, Mikael and Jonah are making their way to the Gardens. They are already in the midst of a conversation. JONAH You really shouldn't do th"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 12,
+      "slug": "INT: CELLAR - LATER",
+      "words": 1192,
+      "excerpt": "INT: CELLAR - LATER They open a cellar door and step down into the cool earth. It is well-lit with one light beaming down from the ceiling. A small ring of plan"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 3,
+      "scene_in_episode": 13,
+      "slug": "EXT: GARDEN - DAY",
+      "words": 2332,
+      "excerpt": "EXT: GARDEN - DAY Everyone walks along a trail in the garden. CELIA So tell us boys, what have you been studying lately? TERRA Nothing dear. They have the Trial"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 1,
+      "slug": "INT. CENTRE - DAY",
+      "words": 434,
+      "excerpt": "INT. CENTRE - DAY Ammon and Mikael walk together to the Centre of the Leviticum. MIKAEL Ready for the double date? AMMON I wish you would tell me who she is. MI"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 2,
+      "slug": "EXT: NORTH HILLS - DAY",
+      "words": 674,
+      "excerpt": "EXT: NORTH HILLS - DAY An old wooden sign sits on the right side of a dirt trail listed with three separate warnings: \"Be back before nightfall. Never enter the"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 3,
+      "slug": "EXT: SHADOWS - LATER",
+      "words": 575,
+      "excerpt": "EXT: SHADOWS - LATER Soaking wet, freezing and no clothes, Ammon, Mikael, Sadie and Elizabeth keep a steady pace through the stretching trees and boulders of th"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 4,
+      "slug": "EXT: EMERALD WHIRLPOOL - CONT",
+      "words": 938,
+      "excerpt": "EXT: EMERALD WHIRLPOOL - CONT Shards of rock scratch Ammon's fingers. Sea-foam sprays from below, salting his eyes and wounds. He focuses on climbing upwards wi"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 5,
+      "slug": "INT: LEVITICUM - NIGHT",
+      "words": 28,
+      "excerpt": "INT: LEVITICUM - NIGHT Ammon and Mikael walk back to their cubes at the Leviticum. Ammon rests his head on his bed as he drifts off to sleep."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 6,
+      "slug": "INT: VOIDS - CONT",
+      "words": 759,
+      "excerpt": "INT: VOIDS - CONT Ammon awakes inside the body of the dark one from before, Matteo. He's lying in a massive bed next to a naked Venetia. The body he possess rol"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 7,
+      "slug": "EXT: DREAM - CONT",
+      "words": 77,
+      "excerpt": "EXT: DREAM - CONT Ammon is transported back into his body into a new dream environment. The Snow Leopard stands atop a slate rock. Her tail is twice as long as "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 8,
+      "slug": "INT: LEVITICUM - DAY",
+      "words": 52,
+      "excerpt": "INT: LEVITICUM - DAY Ammon wakes up to Tobias licking his face back in his room. He spots Mikael hunched over and peering into his cube. AMMON Was I talking in "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 9,
+      "slug": "INT: CENTRE - DAY",
+      "words": 382,
+      "excerpt": "INT: CENTRE - DAY Ammon and Mikael join the young ones in the Centre of the Leviticum. 18. The lights dim as Master Lyon descends atop a small platform, which a"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 4,
+      "scene_in_episode": 10,
+      "slug": "INT: MASTER LYON'S STUDY - NIGHT",
+      "words": 1324,
+      "excerpt": "INT: MASTER LYON'S STUDY - NIGHT Master Lyon sits in his dimly-lit study. He's writing by the light of three candles surrounding him. Another light appears in t"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 1,
+      "slug": "INT. CUBE - DAY",
+      "words": 29,
+      "excerpt": "INT. CUBE - DAY Ammon rolls over to his calendar in his cube and sighs. It's the end of the week. The last day of the Prelims. CUT TO:"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 2,
+      "slug": "INT: BOZOLF'S CLASS - DAY",
+      "words": 1171,
+      "excerpt": "INT: BOZOLF'S CLASS - DAY Ammon meets up with Mikael is Master Bozolf's classroom. Chalice is sitting in the back, unusually quiet. He won't look at Mikael. Boz"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 3,
+      "slug": "INT: LEVITICUM - DAY",
+      "words": 103,
+      "excerpt": "INT: LEVITICUM - DAY Jonah catches up to Ammon and Mikael after class. JONAH Master Bozolf was in Lyon's office right after class, holding what looked like a bo"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 4,
+      "slug": "INT: KODIN'S CLASS - CONT",
+      "words": 2504,
+      "excerpt": "INT: KODIN'S CLASS - CONT The room Kodin used for lessons is bright as ever, as the Sun beams through multiple windows and mirrors in the Leviticum refracting a"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 5,
+      "slug": "EXT: LEVITICUM - DAY",
+      "words": 533,
+      "excerpt": "EXT: LEVITICUM - DAY Enjoying the afternoon air, Ammon sits near the Leviticum around smaller groups of people scattered out in the grass for picnics and naps. "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 6,
+      "slug": "INT: LEVITICUM - DAY",
+      "words": 23,
+      "excerpt": "INT: LEVITICUM - DAY Master Lyon catches the sight of Ammon, Bozolf and Chalice in the Leviticum. LYON In my chambers. Speak swiftly."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 7,
+      "slug": "INT: MASTER LYON'S CHAMBERS - CONT",
+      "words": 358,
+      "excerpt": "INT: MASTER LYON'S CHAMBERS - CONT They take a set in wooden chairs next to a couch. AMMON It was Maison. LYON Master Bozolf told me. Master Lyon whips the pict"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 8,
+      "slug": "INT: LOCKERS - NIGHT",
+      "words": 72,
+      "excerpt": "INT: LOCKERS - NIGHT Ammon walks into the locker rooms and finds Mikael and Bastion getting dressed for the Equilibria games. Opening his own locker, Ammon puts"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 5,
+      "scene_in_episode": 9,
+      "slug": "EXT: CUBE ARENA - NIGHT",
+      "words": 2983,
+      "excerpt": "EXT: CUBE ARENA - NIGHT Equilibria - the game of magnets, balance, and strategy takes place in a six sided cubed arena. The audience sits behind clear walls vie"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 1,
+      "slug": "INT. DELKAI HOME - NIGHT",
+      "words": 404,
+      "excerpt": "INT. DELKAI HOME - NIGHT Ammon and Mikael enter their home in the evening. AMMON Mum, Papa. We're home. The brothers snicker as they pull off their shoes. Mothe"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 2,
+      "slug": "INT: ROOM - NIGHT",
+      "words": 30,
+      "excerpt": "INT: ROOM - NIGHT Ammon lies in his bed tucked under his thin sheets and thick quilt. It isn't long after until Ammon fades off into his dreams. CUT TO:"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 3,
+      "slug": "EXT: DREAM - CONT",
+      "words": 246,
+      "excerpt": "EXT: DREAM - CONT Ammon stands in a puddle of melted snow. It swirls around him like the Emerald Whirlpool. The puddle becomes a lake. He floats up and then dow"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 4,
+      "slug": "INT: ROOM - CONT",
+      "words": 51,
+      "excerpt": "INT: ROOM - CONT Ammon awakes in a cold sweat. He gazes towards his clock with foggy eyes. It's still dark outside. Ammon peeks at Mikael asleep and drooling on"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 5,
+      "slug": "EXT: SKY ROOF - CONT",
+      "words": 618,
+      "excerpt": "EXT: SKY ROOF - CONT He opens the angled window as cool wind sweeps through his loose clothing. He crawls out to stand on the wooden panels. There is a loft fil"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 6,
+      "slug": "EXT: DELKAI HOME - DAY",
+      "words": 33,
+      "excerpt": "EXT: DELKAI HOME - DAY Ammon opens the door in the morning sun. Making his way down the wooden steps, he makes his way down another flight of stairs into two ba"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 7,
+      "slug": "INT: BASTION'S HOME - CONT",
+      "words": 684,
+      "excerpt": "INT: BASTION'S HOME - CONT Bastion's home has become a refuge to forever-injured animals. Ammon looks out over the enormous room of the first basement floor. It"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 8,
+      "slug": "EXT: MIRROR LAKE - NIGHT",
+      "words": 1670,
+      "excerpt": "EXT: MIRROR LAKE - NIGHT Running through the trails of the island, Ammon comes to a clearing at Mirror Lake. Walking now to the water, he searches for smooth, f"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 9,
+      "slug": "INT: DELKAI HOME - NIGHT",
+      "words": 474,
+      "excerpt": "INT: DELKAI HOME - NIGHT Ammon and Mikael sit in their home with their friends, Bastion and Krystal, holding each other close. MIKAEL Our parents were sent to t"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 10,
+      "slug": "EXT: GARDENS - DAY",
+      "words": 696,
+      "excerpt": "EXT: GARDENS - DAY Everyone on the island gathers in the gardens in the morning air. Crowds of families are still distraught and restless from the night before."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 6,
+      "scene_in_episode": 11,
+      "slug": "EXT: TREES - LATER",
+      "words": 2455,
+      "excerpt": "EXT: TREES - LATER Master Lyon has left the gathering with the other Levitians and pulls off into the trees alone. He walks the paths before a pillar of light d"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 1,
+      "slug": "EXT: OUTER DARKNESS - NIGHT",
+      "words": 632,
+      "excerpt": "EXT: OUTER DARKNESS - NIGHT In a dream state, a scream rings out. Ammon is back in Matteo's body of the Conqueror once more. Everything is gray. They have been "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 2,
+      "slug": "INT: ROOM - DAY",
+      "words": 104,
+      "excerpt": "INT: ROOM - DAY MIKAEL (O.S.) Ammon! For Cephas-sake man, wake up! I've shaken you for like ten minutes now! Ammon groans and opens his eyes to see Mikael shaki"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 3,
+      "slug": "EXT: BAY - DAY",
+      "words": 1696,
+      "excerpt": "EXT: BAY - DAY Ammon and Mikael break through the trees onto the bay. They're holding light packs. Mikael points out three figures appearing in the thinning fog"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 4,
+      "slug": "INT: GUARDIAN ISLE - LATER",
+      "words": 316,
+      "excerpt": "INT: GUARDIAN ISLE - LATER After much time has gone, Ammon is still holding on. GUARDIAN ICELAND How long do you plan on staying up there? Ammon is confused at "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 5,
+      "slug": "EXT: FOUNTAIN - LATER",
+      "words": 66,
+      "excerpt": "EXT: FOUNTAIN - LATER A tired Ammon approaches the fountain from the gardens after a long walk. He jogs the last few feet and falls forward into the fountain wa"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 6,
+      "slug": "EXT: TEMPLE - LATER",
+      "words": 89,
+      "excerpt": "EXT: TEMPLE - LATER Ammon walks on cobbled paths towards the annex. The outdoors have never looks so clean. He walks up the stairs to the temple and gapes. It's"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 7,
+      "slug": "INT: ANNEX - CONT",
+      "words": 71,
+      "excerpt": "INT: ANNEX - CONT The inside of the annex is decorated with fine ornamentation. Ammon finds his folded robes behind another set of hanging curtains. On top of t"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 8,
+      "slug": "EXT: TEMPLE - CONT",
+      "words": 38,
+      "excerpt": "EXT: TEMPLE - CONT Ammon approaches the large, golden doors of the temple. Etched within them are images of celestial bodies. Smiling suns with defined rays. Mo"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 9,
+      "slug": "INT: TEMPLE - CONT",
+      "words": 306,
+      "excerpt": "INT: TEMPLE - CONT Ammon enters the temple. He's surprised by the amount of light in the area. Some of the images on the walls seem to take new forms. VOICE (O."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 10,
+      "slug": "EXT: TEMPLE - CONT",
+      "words": 313,
+      "excerpt": "EXT: TEMPLE - CONT Ammon shoves open the door and leaps out into the Sun, slamming the door and falling onto cobblestones. He squints to see what is before him."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 11,
+      "slug": "EXT: GARDEN HOUSE - DAY",
+      "words": 50,
+      "excerpt": "EXT: GARDEN HOUSE - DAY Standing there at medium height is a garden house of glass walls. This misty glass depicts clouds and skies. 16. The Guardians enter thr"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 12,
+      "slug": "INT: GARDEN HOUSE - CONT",
+      "words": 2195,
+      "excerpt": "INT: GARDEN HOUSE - CONT Ammon steps through the golden veil. Before him are three rows of marble alters. Three Guardians sits behind each of them like desks. T"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 13,
+      "slug": "EXT: GUARDIAN ISLE - DAY",
+      "words": 132,
+      "excerpt": "EXT: GUARDIAN ISLE - DAY Ammon has been walking amongst brush for the last hour. He searches everywhere for the second key. Ammon flips rocks, kicks brush and l"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 14,
+      "slug": "INT: ROOM - CONT",
+      "words": 986,
+      "excerpt": "INT: ROOM - CONT Ammon descends into the hole. He looks around the room. 29. A flicker of light illuminates the far end of the room. Small pieces of furniture a"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 7,
+      "scene_in_episode": 15,
+      "slug": "EXT: GUARDIAN ISLE - CONT",
+      "words": 141,
+      "excerpt": "EXT: GUARDIAN ISLE - CONT Ammon lifts himself out of the hatch, his arms trembling. He closes the hatch and sprawls out on the sands. Ammon looks up at the sky."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 1,
+      "slug": "INT. CHAMBER - DAY",
+      "words": 2191,
+      "excerpt": "INT. CHAMBER - DAY Water rushes into every pore, hydrating Ammon and coming into full consciousness. Ammon is immersed in a dark body of water. Reaching up to h"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 2,
+      "slug": "EXT: CEPHAS - DAY",
+      "words": 759,
+      "excerpt": "EXT: CEPHAS - DAY Ammon wakes upon the western shore of Cephas. He's back in his original clothing, cleaned up and fresh. Ammon sits up, seeing the Sun at noon-"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 3,
+      "slug": "EXT: DELKAI HOME - DAY",
+      "words": 63,
+      "excerpt": "EXT: DELKAI HOME - DAY Ammon stands on the front porch of his home waiting for his parents to come home from the gardens. Father Delkai and Mother Delkai approa"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 4,
+      "slug": "EXT: SHADOWS - DAY",
+      "words": 474,
+      "excerpt": "EXT: SHADOWS - DAY Ammon sits in the Shadows to the north. Ironsands swirl with the slight pull of passing tides. 14. Thickets of trees reach out from behind hi"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 5,
+      "slug": "EXT: HIGH FOREST - DAY",
+      "words": 78,
+      "excerpt": "EXT: HIGH FOREST - DAY Ammon walks back from the shore with his fishing pole. A twig snaps to his right. He freezes, as does the shadowed creature in front of h"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 6,
+      "slug": "EXT: FIELD - FLASHBACK",
+      "words": 17,
+      "excerpt": "EXT: FIELD - FLASHBACK Ammon remembers the dead pup Maison had murdered in the fields. Her brother."
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 7,
+      "slug": "EXT: HIGH FOREST - CONT",
+      "words": 86,
+      "excerpt": "EXT: HIGH FOREST - CONT L'Nala looks up, cautious once more. She growls at Ammon, her teeth bared. Her growl diminishes to a rumble. He raises his hand slowly, "
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 8,
+      "slug": "INT: DELKAI HOME - NIGHT",
+      "words": 1003,
+      "excerpt": "INT: DELKAI HOME - NIGHT Eating supper with his his parents, Ammon decides to bring something up. AMMON Father. Have you ever studied the connection between hum"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 9,
+      "slug": "INT: LEVITICUM - DAY",
+      "words": 297,
+      "excerpt": "INT: LEVITICUM - DAY Ammon makes his way to the elevators and presses the button for the seventh floor. The elevator then slows as it approaches the fifth floor"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 10,
+      "slug": "INT: MEDICAL WING - DAY",
+      "words": 620,
+      "excerpt": "INT: MEDICAL WING - DAY Jonah has yet to fully heal as The Levitians keep a close eye on him. He is still covered in bandages and wounds. Ammon walks into his h"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 11,
+      "slug": "INT: ARC - DAY",
+      "words": 427,
+      "excerpt": "INT: ARC - DAY Bastion is right where Ammon expected him to be, working in the ARC, but this time he is training a replacement. Bastion greets Ammon with a huge"
+    },
+    {
+      "medium": "screenplay",
+      "episode": 8,
+      "scene_in_episode": 12,
+      "slug": "EXT: HIGH FOREST - DAY",
+      "words": 1445,
+      "excerpt": "EXT: HIGH FOREST - DAY On his way back to High Forest, Ammon runs into Master Kodin leaning on a tree. KODIN You ever wonder what trees think about? 28. AMMON N"
+    }
+  ],
+  "codex_docs": [
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/README.md",
+      "title": "World Codex — Legend of Litiguh",
+      "words": 261
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/characters/README.md",
+      "title": "Cast — Legend of Litiguh",
+      "words": 779
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/characters/ammon-arcanum.md",
+      "title": "Ammon Arcanum",
+      "words": 728
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/cosmology/creation-and-the-celestial-tier.md",
+      "title": "Creation and the Celestial Tier",
+      "words": 654
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/cosmology/the-morningstar-and-outer-darkness.md",
+      "title": "The Morningstar and the Outer Darkness",
+      "words": 591
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/culture-and-daily-life/calendar-and-equilibria.md",
+      "title": "Cephasonian Culture — The Week, and Equilibria",
+      "words": 562
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/factions-and-orders/the-leviticum.md",
+      "title": "The Leviticum",
+      "words": 438
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/glossary.md",
+      "title": "Glossary — Legend of Litiguh",
+      "words": 1027
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/locations/cephas-island.md",
+      "title": "Cephas Island",
+      "words": 719
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/magic-system/creation-stones.md",
+      "title": "The Creation Stones",
+      "words": 543
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/magic-system/understandings-and-the-segmented-mind.md",
+      "title": "Understandings and the Segmented Mind",
+      "words": 742
+    },
+    {
+      "medium": "codex",
+      "path": "shared/world-codex/timeline/master-chronology.md",
+      "title": "Master Chronology",
+      "words": 685
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/heros-journey/journey-x-snowflake-map.md",
+      "title": "The Hero's Journey × The Snowflake — *Stone of Matter*",
+      "words": 856
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/screenplay-ladder/README.md",
+      "title": "The Screenplay Ladder — *Stone of Matter*, 8 episodes",
+      "words": 1150
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/README.md",
+      "title": "Snowflake Method — *Stone of Matter*",
+      "words": 324
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-01-one-sentence-summary.md",
+      "title": "Snowflake Step 1 — One-Sentence Summary",
+      "words": 436
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-02-one-paragraph-summary.md",
+      "title": "Snowflake Step 2 — One-Paragraph Summary",
+      "words": 695
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-03-character-summaries.md",
+      "title": "Snowflake Step 3 — Character Summaries",
+      "words": 944
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-04-one-page-synopsis.md",
+      "title": "Snowflake Step 4 — One-Page Synopsis",
+      "words": 713
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-05-character-synopses.md",
+      "title": "Snowflake Step 5 — Character Synopses",
+      "words": 621
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-06-four-page-synopsis.md",
+      "title": "Snowflake Step 6 — Four-Page Synopsis",
+      "words": 1638
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-07-character-bibles.md",
+      "title": "Snowflake Step 7 — Character Bibles",
+      "words": 288
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-08-scene-list.md",
+      "title": "Snowflake Step 8 — Scene List",
+      "words": 3523
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-09-scene-briefs.md",
+      "title": "Snowflake Step 9 — Scene Briefs",
+      "words": 1104
+    },
+    {
+      "medium": "codex",
+      "path": "books/book-01-stone-of-matter/story-design/snowflake/step-10-draft.md",
+      "title": "Snowflake Step 10 — The Draft",
+      "words": 368
+    }
+  ],
+  "conform": [
+    {
+      "screen": 0,
+      "novel": 0,
+      "score": 0.578,
+      "margin": 0.45,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 1,
+          "score": 0.128
+        },
+        {
+          "novel": 13,
+          "score": 0.117
+        }
+      ]
+    },
+    {
+      "screen": 1,
+      "novel": 1,
+      "score": 0.673,
+      "margin": 0.408,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 7,
+          "score": 0.265
+        },
+        {
+          "novel": 2,
+          "score": 0.226
+        }
+      ]
+    },
+    {
+      "screen": 2,
+      "novel": 2,
+      "score": 0.198,
+      "margin": 0.075,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 1,
+          "score": 0.123
+        },
+        {
+          "novel": 71,
+          "score": 0.111
+        }
+      ]
+    },
+    {
+      "screen": 3,
+      "novel": 3,
+      "score": 0.409,
+      "margin": 0.274,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 76,
+          "score": 0.135
+        },
+        {
+          "novel": 32,
+          "score": 0.128
+        }
+      ]
+    },
+    {
+      "screen": 4,
+      "novel": 3,
+      "score": 0.48,
+      "margin": 0.298,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 6,
+          "score": 0.182
+        },
+        {
+          "novel": 73,
+          "score": 0.148
+        }
+      ]
+    },
+    {
+      "screen": 5,
+      "novel": 4,
+      "score": 0.275,
+      "margin": 0.077,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 64,
+          "score": 0.198
+        },
+        {
+          "novel": 21,
+          "score": 0.127
+        }
+      ]
+    },
+    {
+      "screen": 6,
+      "novel": 33,
+      "score": 0.095,
+      "margin": 0.02,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 77,
+          "score": 0.075
+        },
+        {
+          "novel": 85,
+          "score": 0.071
+        }
+      ]
+    },
+    {
+      "screen": 7,
+      "novel": 5,
+      "score": 0.63,
+      "margin": 0.391,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 71,
+          "score": 0.239
+        },
+        {
+          "novel": 27,
+          "score": 0.239
+        }
+      ]
+    },
+    {
+      "screen": 8,
+      "novel": 6,
+      "score": 0.697,
+      "margin": 0.493,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 75,
+          "score": 0.204
+        },
+        {
+          "novel": 73,
+          "score": 0.189
+        }
+      ]
+    },
+    {
+      "screen": 9,
+      "novel": 7,
+      "score": 0.873,
+      "margin": 0.528,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 1,
+          "score": 0.344
+        },
+        {
+          "novel": 29,
+          "score": 0.277
+        }
+      ]
+    },
+    {
+      "screen": 10,
+      "novel": 8,
+      "score": 0.306,
+      "margin": 0.197,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 80,
+          "score": 0.109
+        },
+        {
+          "novel": 47,
+          "score": 0.095
+        }
+      ]
+    },
+    {
+      "screen": 11,
+      "novel": 9,
+      "score": 0.209,
+      "margin": 0.038,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.171
+        },
+        {
+          "novel": 91,
+          "score": 0.16
+        }
+      ]
+    },
+    {
+      "screen": 12,
+      "novel": 9,
+      "score": 0.587,
+      "margin": 0.388,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.199
+        },
+        {
+          "novel": 10,
+          "score": 0.178
+        }
+      ]
+    },
+    {
+      "screen": 13,
+      "novel": 10,
+      "score": 0.471,
+      "margin": 0.294,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.177
+        },
+        {
+          "novel": 86,
+          "score": 0.119
+        }
+      ]
+    },
+    {
+      "screen": 14,
+      "novel": 10,
+      "score": 0.243,
+      "margin": 0.045,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.198
+        },
+        {
+          "novel": 86,
+          "score": 0.129
+        }
+      ]
+    },
+    {
+      "screen": 15,
+      "novel": 0,
+      "score": 0.15,
+      "margin": 0.021,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 17,
+          "score": 0.129
+        },
+        {
+          "novel": 16,
+          "score": 0.094
+        }
+      ]
+    },
+    {
+      "screen": 16,
+      "novel": 17,
+      "score": 0.692,
+      "margin": 0.573,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 50,
+          "score": 0.119
+        },
+        {
+          "novel": 5,
+          "score": 0.106
+        }
+      ]
+    },
+    {
+      "screen": 17,
+      "novel": 12,
+      "score": 0.508,
+      "margin": 0.198,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 11,
+          "score": 0.31
+        },
+        {
+          "novel": 34,
+          "score": 0.29
+        }
+      ]
+    },
+    {
+      "screen": 18,
+      "novel": 20,
+      "score": 0.59,
+      "margin": 0.41,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 25,
+          "score": 0.179
+        },
+        {
+          "novel": 21,
+          "score": 0.176
+        }
+      ]
+    },
+    {
+      "screen": 19,
+      "novel": 21,
+      "score": 0.388,
+      "margin": 0.181,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 20,
+          "score": 0.206
+        },
+        {
+          "novel": 22,
+          "score": 0.206
+        }
+      ]
+    },
+    {
+      "screen": 20,
+      "novel": 22,
+      "score": 0.406,
+      "margin": 0.29,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 23,
+          "score": 0.116
+        },
+        {
+          "novel": 11,
+          "score": 0.114
+        }
+      ]
+    },
+    {
+      "screen": 21,
+      "novel": 23,
+      "score": 0.545,
+      "margin": 0.427,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 65,
+          "score": 0.118
+        },
+        {
+          "novel": 47,
+          "score": 0.073
+        }
+      ]
+    },
+    {
+      "screen": 22,
+      "novel": 25,
+      "score": 0.282,
+      "margin": 0.086,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 33,
+          "score": 0.196
+        },
+        {
+          "novel": 77,
+          "score": 0.154
+        }
+      ]
+    },
+    {
+      "screen": 23,
+      "novel": 25,
+      "score": 0.14,
+      "margin": 0.14,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": []
+    },
+    {
+      "screen": 24,
+      "novel": 25,
+      "score": 0.477,
+      "margin": 0.27,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 85,
+          "score": 0.207
+        },
+        {
+          "novel": 88,
+          "score": 0.167
+        }
+      ]
+    },
+    {
+      "screen": 25,
+      "novel": null,
+      "score": 0.0,
+      "confidence": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "screen": 26,
+      "novel": 26,
+      "score": 0.477,
+      "margin": 0.303,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 27,
+          "score": 0.174
+        },
+        {
+          "novel": 71,
+          "score": 0.164
+        }
+      ]
+    },
+    {
+      "screen": 27,
+      "novel": 27,
+      "score": 0.434,
+      "margin": 0.183,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 71,
+          "score": 0.251
+        },
+        {
+          "novel": 50,
+          "score": 0.203
+        }
+      ]
+    },
+    {
+      "screen": 28,
+      "novel": 33,
+      "score": 0.306,
+      "margin": 0.151,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 94,
+          "score": 0.155
+        },
+        {
+          "novel": 84,
+          "score": 0.108
+        }
+      ]
+    },
+    {
+      "screen": 29,
+      "novel": 28,
+      "score": 0.408,
+      "margin": 0.176,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 90,
+          "score": 0.232
+        },
+        {
+          "novel": 80,
+          "score": 0.228
+        }
+      ]
+    },
+    {
+      "screen": 30,
+      "novel": 29,
+      "score": 0.679,
+      "margin": 0.434,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 28,
+          "score": 0.245
+        },
+        {
+          "novel": 51,
+          "score": 0.245
+        }
+      ]
+    },
+    {
+      "screen": 31,
+      "novel": null,
+      "score": 0.0,
+      "confidence": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "screen": 32,
+      "novel": 30,
+      "score": 0.173,
+      "margin": 0.078,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 70,
+          "score": 0.095
+        },
+        {
+          "novel": 94,
+          "score": 0.083
+        }
+      ]
+    },
+    {
+      "screen": 33,
+      "novel": 31,
+      "score": 0.705,
+      "margin": 0.563,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 13,
+          "score": 0.142
+        },
+        {
+          "novel": 30,
+          "score": 0.142
+        }
+      ]
+    },
+    {
+      "screen": 34,
+      "novel": 94,
+      "score": 0.204,
+      "margin": 0.01,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 32,
+          "score": 0.193
+        },
+        {
+          "novel": 85,
+          "score": 0.179
+        }
+      ]
+    },
+    {
+      "screen": 35,
+      "novel": 34,
+      "score": 0.221,
+      "margin": 0.022,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 53,
+          "score": 0.198
+        },
+        {
+          "novel": 32,
+          "score": 0.191
+        }
+      ]
+    },
+    {
+      "screen": 36,
+      "novel": 28,
+      "score": 0.057,
+      "margin": 0.003,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 62,
+          "score": 0.054
+        },
+        {
+          "novel": 70,
+          "score": 0.048
+        }
+      ]
+    },
+    {
+      "screen": 37,
+      "novel": 34,
+      "score": 0.514,
+      "margin": 0.269,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 55,
+          "score": 0.244
+        },
+        {
+          "novel": 54,
+          "score": 0.241
+        }
+      ]
+    },
+    {
+      "screen": 38,
+      "novel": 61,
+      "score": 0.158,
+      "margin": 0.051,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 11,
+          "score": 0.106
+        },
+        {
+          "novel": 32,
+          "score": 0.104
+        }
+      ]
+    },
+    {
+      "screen": 39,
+      "novel": 35,
+      "score": 0.702,
+      "margin": 0.416,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 87,
+          "score": 0.285
+        },
+        {
+          "novel": 53,
+          "score": 0.26
+        }
+      ]
+    },
+    {
+      "screen": 40,
+      "novel": 36,
+      "score": 0.38,
+      "margin": 0.21,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 85,
+          "score": 0.17
+        },
+        {
+          "novel": 25,
+          "score": 0.157
+        }
+      ]
+    },
+    {
+      "screen": 41,
+      "novel": 36,
+      "score": 0.599,
+      "margin": 0.305,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 37,
+          "score": 0.293
+        },
+        {
+          "novel": 38,
+          "score": 0.27
+        }
+      ]
+    },
+    {
+      "screen": 42,
+      "novel": 38,
+      "score": 0.598,
+      "margin": 0.013,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 37,
+          "score": 0.585
+        },
+        {
+          "novel": 36,
+          "score": 0.203
+        }
+      ]
+    },
+    {
+      "screen": 43,
+      "novel": 39,
+      "score": 0.637,
+      "margin": 0.414,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 42,
+          "score": 0.223
+        },
+        {
+          "novel": 45,
+          "score": 0.159
+        }
+      ]
+    },
+    {
+      "screen": 44,
+      "novel": 41,
+      "score": 0.431,
+      "margin": 0.228,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 42,
+          "score": 0.203
+        },
+        {
+          "novel": 61,
+          "score": 0.192
+        }
+      ]
+    },
+    {
+      "screen": 45,
+      "novel": 45,
+      "score": 0.441,
+      "margin": 0.038,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 43,
+          "score": 0.403
+        },
+        {
+          "novel": 42,
+          "score": 0.187
+        }
+      ]
+    },
+    {
+      "screen": 46,
+      "novel": 46,
+      "score": 0.424,
+      "margin": 0.149,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 61,
+          "score": 0.275
+        },
+        {
+          "novel": 47,
+          "score": 0.252
+        }
+      ]
+    },
+    {
+      "screen": 47,
+      "novel": 33,
+      "score": 0.306,
+      "margin": 0.151,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 94,
+          "score": 0.155
+        },
+        {
+          "novel": 84,
+          "score": 0.108
+        }
+      ]
+    },
+    {
+      "screen": 48,
+      "novel": 50,
+      "score": 0.524,
+      "margin": 0.057,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 71,
+          "score": 0.467
+        },
+        {
+          "novel": 49,
+          "score": 0.428
+        }
+      ]
+    },
+    {
+      "screen": 49,
+      "novel": 40,
+      "score": 0.35,
+      "margin": 0.208,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 48,
+          "score": 0.142
+        },
+        {
+          "novel": 62,
+          "score": 0.044
+        }
+      ]
+    },
+    {
+      "screen": 50,
+      "novel": 47,
+      "score": 0.301,
+      "margin": 0.176,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 89,
+          "score": 0.125
+        },
+        {
+          "novel": 26,
+          "score": 0.103
+        }
+      ]
+    },
+    {
+      "screen": 51,
+      "novel": 48,
+      "score": 0.4,
+      "margin": 0.173,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 80,
+          "score": 0.227
+        },
+        {
+          "novel": 62,
+          "score": 0.179
+        }
+      ]
+    },
+    {
+      "screen": 52,
+      "novel": 51,
+      "score": 0.733,
+      "margin": 0.465,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 7,
+          "score": 0.269
+        },
+        {
+          "novel": 29,
+          "score": 0.257
+        }
+      ]
+    },
+    {
+      "screen": 53,
+      "novel": 10,
+      "score": 0.11,
+      "margin": 0.007,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 52,
+          "score": 0.103
+        },
+        {
+          "novel": 28,
+          "score": 0.102
+        }
+      ]
+    },
+    {
+      "screen": 54,
+      "novel": 52,
+      "score": 0.679,
+      "margin": 0.458,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 53,
+          "score": 0.222
+        },
+        {
+          "novel": 34,
+          "score": 0.207
+        }
+      ]
+    },
+    {
+      "screen": 55,
+      "novel": 80,
+      "score": 0.294,
+      "margin": 0.043,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 53,
+          "score": 0.251
+        },
+        {
+          "novel": 90,
+          "score": 0.216
+        }
+      ]
+    },
+    {
+      "screen": 56,
+      "novel": 53,
+      "score": 0.797,
+      "margin": 0.435,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 87,
+          "score": 0.362
+        },
+        {
+          "novel": 35,
+          "score": 0.333
+        }
+      ]
+    },
+    {
+      "screen": 57,
+      "novel": 54,
+      "score": 0.399,
+      "margin": 0.169,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 55,
+          "score": 0.23
+        },
+        {
+          "novel": 12,
+          "score": 0.216
+        }
+      ]
+    },
+    {
+      "screen": 58,
+      "novel": 55,
+      "score": 0.243,
+      "margin": 0.113,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.131
+        },
+        {
+          "novel": 89,
+          "score": 0.128
+        }
+      ]
+    },
+    {
+      "screen": 59,
+      "novel": 55,
+      "score": 0.62,
+      "margin": 0.413,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 80,
+          "score": 0.207
+        },
+        {
+          "novel": 24,
+          "score": 0.206
+        }
+      ]
+    },
+    {
+      "screen": 60,
+      "novel": 56,
+      "score": 0.184,
+      "margin": 0.007,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 57,
+          "score": 0.177
+        },
+        {
+          "novel": 58,
+          "score": 0.177
+        }
+      ]
+    },
+    {
+      "screen": 61,
+      "novel": 57,
+      "score": 0.594,
+      "margin": 0.12,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 59,
+          "score": 0.474
+        },
+        {
+          "novel": 56,
+          "score": 0.338
+        }
+      ]
+    },
+    {
+      "screen": 62,
+      "novel": 60,
+      "score": 0.374,
+      "margin": 0.215,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 9,
+          "score": 0.16
+        },
+        {
+          "novel": 52,
+          "score": 0.142
+        }
+      ]
+    },
+    {
+      "screen": 63,
+      "novel": null,
+      "score": 0.0,
+      "confidence": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "screen": 64,
+      "novel": 61,
+      "score": 0.517,
+      "margin": 0.306,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 47,
+          "score": 0.212
+        },
+        {
+          "novel": 46,
+          "score": 0.13
+        }
+      ]
+    },
+    {
+      "screen": 65,
+      "novel": null,
+      "score": 0.0,
+      "confidence": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "screen": 66,
+      "novel": 62,
+      "score": 0.54,
+      "margin": 0.373,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 80,
+          "score": 0.167
+        },
+        {
+          "novel": 53,
+          "score": 0.16
+        }
+      ]
+    },
+    {
+      "screen": 67,
+      "novel": 60,
+      "score": 0.102,
+      "margin": 0.102,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": []
+    },
+    {
+      "screen": 68,
+      "novel": 63,
+      "score": 0.464,
+      "margin": 0.287,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 78,
+          "score": 0.177
+        },
+        {
+          "novel": 86,
+          "score": 0.164
+        }
+      ]
+    },
+    {
+      "screen": 69,
+      "novel": 66,
+      "score": 0.487,
+      "margin": 0.145,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 65,
+          "score": 0.342
+        },
+        {
+          "novel": 68,
+          "score": 0.155
+        }
+      ]
+    },
+    {
+      "screen": 70,
+      "novel": 67,
+      "score": 0.351,
+      "margin": 0.11,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.241
+        },
+        {
+          "novel": 80,
+          "score": 0.217
+        }
+      ]
+    },
+    {
+      "screen": 71,
+      "novel": 68,
+      "score": 0.576,
+      "margin": 0.329,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.248
+        },
+        {
+          "novel": 47,
+          "score": 0.195
+        }
+      ]
+    },
+    {
+      "screen": 72,
+      "novel": 69,
+      "score": 0.772,
+      "margin": 0.425,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 71,
+          "score": 0.347
+        },
+        {
+          "novel": 29,
+          "score": 0.322
+        }
+      ]
+    },
+    {
+      "screen": 73,
+      "novel": 71,
+      "score": 0.505,
+      "margin": 0.156,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 50,
+          "score": 0.349
+        },
+        {
+          "novel": 27,
+          "score": 0.317
+        }
+      ]
+    },
+    {
+      "screen": 74,
+      "novel": 24,
+      "score": 0.309,
+      "margin": 0.146,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 76,
+          "score": 0.163
+        },
+        {
+          "novel": 72,
+          "score": 0.142
+        }
+      ]
+    },
+    {
+      "screen": 75,
+      "novel": 73,
+      "score": 0.352,
+      "margin": 0.015,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 72,
+          "score": 0.337
+        },
+        {
+          "novel": 74,
+          "score": 0.256
+        }
+      ]
+    },
+    {
+      "screen": 76,
+      "novel": 73,
+      "score": 0.306,
+      "margin": 0.048,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 74,
+          "score": 0.258
+        },
+        {
+          "novel": 76,
+          "score": 0.189
+        }
+      ]
+    },
+    {
+      "screen": 77,
+      "novel": null,
+      "score": 0.0,
+      "confidence": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "screen": 78,
+      "novel": 74,
+      "score": 0.117,
+      "margin": 0.021,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 59,
+          "score": 0.096
+        },
+        {
+          "novel": 36,
+          "score": 0.08
+        }
+      ]
+    },
+    {
+      "screen": 79,
+      "novel": null,
+      "score": 0.0,
+      "confidence": "none",
+      "status": "PROPOSED"
+    },
+    {
+      "screen": 80,
+      "novel": 74,
+      "score": 0.225,
+      "margin": 0.046,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 77,
+          "score": 0.178
+        }
+      ]
+    },
+    {
+      "screen": 81,
+      "novel": 74,
+      "score": 0.263,
+      "margin": 0.13,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 48,
+          "score": 0.134
+        },
+        {
+          "novel": 40,
+          "score": 0.067
+        }
+      ]
+    },
+    {
+      "screen": 82,
+      "novel": 74,
+      "score": 0.356,
+      "margin": 0.174,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 73,
+          "score": 0.182
+        },
+        {
+          "novel": 76,
+          "score": 0.124
+        }
+      ]
+    },
+    {
+      "screen": 83,
+      "novel": 75,
+      "score": 0.132,
+      "margin": 0.029,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 24,
+          "score": 0.103
+        },
+        {
+          "novel": 6,
+          "score": 0.068
+        }
+      ]
+    },
+    {
+      "screen": 84,
+      "novel": 75,
+      "score": 0.762,
+      "margin": 0.517,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 73,
+          "score": 0.246
+        },
+        {
+          "novel": 74,
+          "score": 0.201
+        }
+      ]
+    },
+    {
+      "screen": 85,
+      "novel": 18,
+      "score": 0.143,
+      "margin": 0.012,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 8,
+          "score": 0.131
+        },
+        {
+          "novel": 89,
+          "score": 0.115
+        }
+      ]
+    },
+    {
+      "screen": 86,
+      "novel": 76,
+      "score": 0.609,
+      "margin": 0.409,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 90,
+          "score": 0.2
+        },
+        {
+          "novel": 74,
+          "score": 0.192
+        }
+      ]
+    },
+    {
+      "screen": 87,
+      "novel": 77,
+      "score": 0.393,
+      "margin": 0.191,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 76,
+          "score": 0.202
+        },
+        {
+          "novel": 33,
+          "score": 0.087
+        }
+      ]
+    },
+    {
+      "screen": 88,
+      "novel": 79,
+      "score": 0.538,
+      "margin": 0.377,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 93,
+          "score": 0.161
+        },
+        {
+          "novel": 76,
+          "score": 0.16
+        }
+      ]
+    },
+    {
+      "screen": 89,
+      "novel": 80,
+      "score": 0.667,
+      "margin": 0.046,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 81,
+          "score": 0.621
+        },
+        {
+          "novel": 55,
+          "score": 0.267
+        }
+      ]
+    },
+    {
+      "screen": 90,
+      "novel": 88,
+      "score": 0.315,
+      "margin": 0.111,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 8,
+          "score": 0.204
+        },
+        {
+          "novel": 91,
+          "score": 0.17
+        }
+      ]
+    },
+    {
+      "screen": 91,
+      "novel": 82,
+      "score": 0.331,
+      "margin": 0.223,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 23,
+          "score": 0.108
+        },
+        {
+          "novel": 8,
+          "score": 0.1
+        }
+      ]
+    },
+    {
+      "screen": 92,
+      "novel": 8,
+      "score": 0.12,
+      "margin": 0.021,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 83,
+          "score": 0.099
+        },
+        {
+          "novel": 82,
+          "score": 0.091
+        }
+      ]
+    },
+    {
+      "screen": 93,
+      "novel": 61,
+      "score": 0.167,
+      "margin": 0.031,
+      "confidence": "none",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 47,
+          "score": 0.136
+        },
+        {
+          "novel": 13,
+          "score": 0.135
+        }
+      ]
+    },
+    {
+      "screen": 94,
+      "novel": 83,
+      "score": 0.191,
+      "margin": 0.045,
+      "confidence": "weak",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 66,
+          "score": 0.146
+        },
+        {
+          "novel": 46,
+          "score": 0.143
+        }
+      ]
+    },
+    {
+      "screen": 95,
+      "novel": 83,
+      "score": 0.539,
+      "margin": 0.374,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 88,
+          "score": 0.166
+        },
+        {
+          "novel": 68,
+          "score": 0.155
+        }
+      ]
+    },
+    {
+      "screen": 96,
+      "novel": 84,
+      "score": 0.51,
+      "margin": 0.285,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 42,
+          "score": 0.225
+        },
+        {
+          "novel": 39,
+          "score": 0.144
+        }
+      ]
+    },
+    {
+      "screen": 97,
+      "novel": 85,
+      "score": 0.723,
+      "margin": 0.498,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 32,
+          "score": 0.225
+        },
+        {
+          "novel": 25,
+          "score": 0.209
+        }
+      ]
+    },
+    {
+      "screen": 98,
+      "novel": 86,
+      "score": 0.466,
+      "margin": 0.256,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 9,
+          "score": 0.21
+        },
+        {
+          "novel": 88,
+          "score": 0.195
+        }
+      ]
+    },
+    {
+      "screen": 99,
+      "novel": 87,
+      "score": 0.612,
+      "margin": 0.358,
+      "confidence": "strong",
+      "status": "PROPOSED",
+      "alternates": [
+        {
+          "novel": 90,
+          "score": 0.253
+        },
+        {
+          "novel": 28,
+          "score": 0.247
+        }
+      ]
+    }
+  ],
+  "totals": {
+    "novel_scenes": 96,
+    "screenplay_scenes": 100,
+    "codex_docs": 25,
+    "vocabulary": 1904,
+    "strong": 54,
+    "weak": 27,
+    "unmatched": 19
+  }
+}

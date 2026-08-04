@@ -47,16 +47,19 @@ turn. Until that exists, nothing below this tier can be judged, only measured.
 ### Tier 3 — Episode
 Eight episodes. Four carry descriptive titles, four do not.
 
-| Ep | Title | Covers | Confidence |
-|---:|---|---|---|
-| 1 | Pilot — Prologue → Dinner | Prologue, Ch. I–V | Anchored |
-| 2 | Darkness · Legend of Litiguh · Movie Night | Ch. VI–XII | **Inferred** |
-| 3 | Leviticum · Lumena | Ch. XIV, XVI | Anchored |
-| 4 | Double Date · Whirlpool | Ch. XVII, XIX | Anchored |
-| 5 | *(none)* | Ch. XV–XVIII | Anchored by setting |
-| 6 | *(none)* | Ch. XVI, XX–XXI | Anchored by setting |
-| 7 | *(none)* | Ch. XXII–XXVIII | Anchored by setting |
-| 8 | Tunnel · The Three · End | Part IV | Anchored |
+| Ep | Title | Covers (conformed) |
+|---:|---|---|
+| 1 | Pilot — Prologue → Dinner | Prologue, Ch. I–VII |
+| 2 | Darkness · Legend of Litiguh · Movie Night | Ch. VIII–XII |
+| 3 | Leviticum · Lumena | Ch. XIII–XVI |
+| 4 | Double Date · Whirlpool | Ch. XVII–XXII |
+| 5 | *(none)* | Ch. XXIII–XXIV |
+| 6 | *(none)* | Ch. XXVI–XXIX |
+| 7 | *(none)* | Ch. XXX–XXXIII |
+| 8 | Tunnel · The Three · End | Ch. XXXIV–XXXVI |
+
+Coverage is from the scene-level conform, not from titles or settings. See *The season runs
+strictly in chapter order* below for how much the old setting-based map was off by.
 
 **Correction to an earlier reading.** The adaptation README called Episodes 5–7 "untitled"
 and treated that as conspicuous. Checked against the PDFs, **no episode has a title page** —
@@ -64,10 +67,11 @@ every one opens directly on `Fade In:`. The titles for 1–4 and 8 come from the
 not from the documents. So this is a naming gap in the delivery folder, not a gap in the
 scripts, and the middle episodes are no less finished than the rest.
 
-**Status: DELIVERED. Mapping is a working map, not a conform.**
+**Status: DELIVERED, and conformed at scene level — PROPOSED, awaiting human confirmation.**
 
-**Next iteration.** Name 5, 6 and 7 from the chapters they cover, and verify Episode 2 — the
-only row inferred from a title rather than anchored to a slug line or named chapter.
+**Next iteration.** Name 5, 6 and 7 from the chapters they actually cover: Ch. XXIII–XXIV,
+XXVI–XXIX and XXX–XXXIII respectively. Then confirm or reject the 27 weak and 19 unmatched
+scene pairs in `app/src/data/memory.json`, which is where the remaining uncertainty lives.
 
 ### Tier 4 — Act
 **Status: ABSENT.** No act breaks are marked in the delivery. For television this is a real
@@ -92,10 +96,9 @@ Most-used locations: Leviticum (11 scenes), Delkai Home (7), High Forest (5), Gu
 
 **Status: COMPLETE and extracted.**
 
-**Next iteration.** Map each of the 100 screen scenes to its novel scene in
-`../snowflake/step-08-scene-list.md`. This is the single highest-value job left in either
-ladder — it turns an episode-level working map into a scene-level conform, and it is what
-makes automated conversion checkable instead of plausible.
+**Next iteration.** Done in first pass by `tools/build-memory-index.py`: 54 strong, 27 weak,
+19 unmatched, all PROPOSED. The remaining job is human confirmation of the weak and unmatched
+pairs, and marking confirmed rows so they stop being re-proposed.
 
 ### Tier 7 — Shot
 **Status: NOT ATTEMPTED, and correctly so.** Shot breakdown is a directorial document, not a
@@ -115,16 +118,40 @@ adaptation preserved Ammon's self-deception or dissolved it into dialogue.
 **Episode 4 is short.** 27 pages against a 35-page mean, and 10 scenes against 12.5. Whether
 that is deliberate or a delivery gap is still open.
 
-**The season does not run in chapter order.** Episode 4 covers Ch. XVII *Circles of Life*
-and Ch. XIX *Emerald Whirlpool*, while Episode 5 covers Ch. XV–XVIII — so Ch. XVIII
-*Starfish* arrives *after* Ch. XIX on screen. Part II is being interleaved rather than
-transposed, which is a legitimate adaptation move but one that has to be deliberate, because
-it changes what the audience knows when. This is the clearest evidence that the
-episode-level map is too coarse and the scene-level conform is needed.
+**The season runs strictly in chapter order — and the old episode map was wrong.**
 
-> Checked, because it is the kind of thing that is easy to assert wrongly: the word
-> *starfish* does appear in Episodes 4 and 8, but both are incidental — a nickname
-> (*"Let's go, starfish!"*) and a simile. Neither is Chapter XVIII content.
+`tools/build-memory-index.py` aligns all 100 screen scenes against all 96 novel scenes on
+shared proper nouns, and produces 54 strong pairs. Aggregated by episode, the coverage is
+monotonic with no overlap and no reordering:
+
+| Ep | Episode map claimed | Conform shows |
+|---:|---|---|
+| 1 | Prologue, Ch. I–V | **Ch. 0–7** |
+| 2 | Ch. VI–XII | **Ch. 8–12** |
+| 3 | Ch. XIV, XVI | **Ch. 13–16** |
+| 4 | Ch. XVII, XIX | **Ch. 17–22** |
+| 5 | Ch. XV–XVIII | **Ch. 23–24** |
+| 6 | Ch. XVI, XX–XXI | **Ch. 26–29** |
+| 7 | Ch. XXII–XXVIII | **Ch. 30–33** |
+| 8 | Part IV | **Ch. 34–36** |
+
+The map was inferred from episode titles and recurring settings, and settings mislead badly
+here: the Leviticum appears in 11 scenes spread across the whole season, so "anchored by
+setting" anchored Episodes 5–7 roughly 8 chapters too early. Every episode in fact picks up
+where the previous one stopped.
+
+This also retracts a claim made when this file was first written — that Part II is
+interleaved, with Ch. XVIII arriving after Ch. XIX on screen. That followed from the old map
+and is not what the text shows. There is no interleaving.
+
+**Two real gaps the conform exposes.** Ch. XXV *Glowfish* falls between Episode 5 (ends 24)
+and Episode 6 (starts 26) with no strong pair. And Ch. XXXVII *A New Path* and the Epilogue
+sit past Episode 8's last strong pair at Ch. XXXVI — so the season may end before the novel
+does. Both are worth checking against the PDFs directly.
+
+> Checked separately: the word *starfish* appears in Episodes 4 and 8, but both are
+> incidental — a nickname (*"Let's go, starfish!"*) and a simile. Neither is Ch. XVIII
+> content, and Ch. XVIII belongs to Episode 5's neighbourhood under either map.
 
 **Part I gets 2 episodes for 27% of the book.** Episodes 1–2 cover the Prologue through
 Ch. XII. Part I exists to make the reader love Cephas before Part III puts a window into it,

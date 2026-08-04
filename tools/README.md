@@ -24,7 +24,7 @@ python3 tools/build-mobile-codex.py            # -> dist/LoL-Codex-Mobile.html
 ```
 
 `extract.py` writes `_manifest.json` and `_front-matter.md` into the output directory; both
-are relocated into `metadata/` and `manuscript/00-Front-Matter.md` respectively.
+are relocated into `metadata/` and `books/book-01-stone-of-matter/manuscript/00-Front-Matter.md` respectively.
 
 ---
 
@@ -107,7 +107,7 @@ grep -rn '^\*.*\*\*.*\*\*.*\*$' books/book-01-stone-of-matter/manuscript --inclu
   (`CSP - Chapter Title` for most, centred `Normal` for Chapter XIV). Both are handled.
 - **The closing `REVIEW` note** sits after the Epilogue with no `Heading 1`, so it would be
   swallowed into the Epilogue's prose. It is promoted to a boundary and routed to
-  `Back-Matter/Review.md`.
+  `books/book-01-stone-of-matter/manuscript/Back-Matter/Review.md`.
 
 ---
 

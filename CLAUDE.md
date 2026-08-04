@@ -42,6 +42,8 @@ the source or the codex:
 python3 tools/build-atlas.py books/book-01-stone-of-matter app/src/data/atlas.json
 python3 tools/build-screenplay.py books/book-01-stone-of-matter app/src/data/screenplay.json
 python3 tools/build-distillation.py books/book-01-stone-of-matter app/src/data/distillation.json
+python3 tools/build-memory-index.py books/book-01-stone-of-matter app/src/data/memory.json
+python3 tools/check-links.py
 ```
 
 `atlas.json` is the Cephas Island gazetteer with mention counts and quoted prose per place.
@@ -50,6 +52,13 @@ PDFs stay authoritative, the extracted text is for searching and diffing only.
 
 `distillation.json` is the state of both ladders, parsed out of each step's own
 `**Status:**` marker — to change a status, edit the step, never the JSON.
+
+`memory.json` is the cross-medium retrieval index and the PROPOSED novel-to-screenplay
+scene conform. Alignment is lexical evidence with a score and a confidence per pair; nothing
+in it is canon until a human marks it CONFIRMED.
+
+`tools/check-links.py` verifies every cross-reference in the codex resolves. Run it before
+committing codex changes; it exits non-zero on a dead reference.
 
 `app/src/data/mediums.json` is hand-maintained: it is the conversion contract between
 novel, screenplay, manga, anime, and game. It is policy, not derived data.

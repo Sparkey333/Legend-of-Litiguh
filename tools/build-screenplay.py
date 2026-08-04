@@ -126,15 +126,19 @@ def main(book_dir: str, out_path: str) -> None:
 
     # Titles and the chapter map are the analysis already recorded in the
     # adaptation README. Confidence is carried through rather than flattened.
+    # Coverage comes from the scene-level conform in build-memory-index.py --
+    # 54 strong lexical pairs -- not from titles or settings. The older
+    # setting-based map put Episodes 5-7 about eight chapters too early, because
+    # the Leviticum recurs across the whole season.
     META = {
-        1: ("Pilot — Prologue → Dinner", "Prologue, Ch. I–V", "anchored"),
-        2: ("Darkness · Legend of Litiguh · Movie Night", "Ch. VI–XII", "inferred"),
-        3: ("Leviticum · Lumena", "Ch. XIV, XVI", "anchored"),
-        4: ("Double Date · Whirlpool", "Ch. XVII, XIX", "anchored"),
-        5: (None, "Ch. XV–XVIII", "anchored"),
-        6: (None, "Ch. XVI, XX–XXI", "anchored"),
-        7: (None, "Ch. XXII–XXVIII", "anchored"),
-        8: ("Tunnel · The Three · End", "Part IV", "anchored"),
+        1: ("Pilot — Prologue → Dinner", "Prologue, Ch. I–VII", "conformed"),
+        2: ("Darkness · Legend of Litiguh · Movie Night", "Ch. VIII–XII", "conformed"),
+        3: ("Leviticum · Lumena", "Ch. XIII–XVI", "conformed"),
+        4: ("Double Date · Whirlpool", "Ch. XVII–XXII", "conformed"),
+        5: (None, "Ch. XXIII–XXIV", "conformed"),
+        6: (None, "Ch. XXVI–XXIX", "conformed"),
+        7: (None, "Ch. XXX–XXXIII", "conformed"),
+        8: ("Tunnel · The Three · End", "Ch. XXXIV–XXXVI", "conformed"),
     }
 
     episodes = []

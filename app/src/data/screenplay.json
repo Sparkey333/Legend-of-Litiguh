@@ -7,8 +7,8 @@
       "n": 1,
       "title": "Pilot — Prologue → Dinner",
       "untitled": false,
-      "covers": "Prologue, Ch. I–V",
-      "confidence": "anchored",
+      "covers": "Prologue, Ch. I–VII",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "EXT: PROELUM - DAY",
@@ -270,8 +270,8 @@
       "n": 2,
       "title": "Darkness · Legend of Litiguh · Movie Night",
       "untitled": false,
-      "covers": "Ch. VI–XII",
-      "confidence": "inferred",
+      "covers": "Ch. VIII–XII",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "EXT: SPACE - NIGHT",
@@ -557,8 +557,8 @@
       "n": 3,
       "title": "Leviticum · Lumena",
       "untitled": false,
-      "covers": "Ch. XIV, XVI",
-      "confidence": "anchored",
+      "covers": "Ch. XIII–XVI",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "INT. STUDY - NIGHT",
@@ -837,8 +837,8 @@
       "n": 4,
       "title": "Double Date · Whirlpool",
       "untitled": false,
-      "covers": "Ch. XVII, XIX",
-      "confidence": "anchored",
+      "covers": "Ch. XVII–XXII",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "INT. CENTRE - DAY",
@@ -1036,8 +1036,8 @@
       "n": 5,
       "title": null,
       "untitled": true,
-      "covers": "Ch. XV–XVIII",
-      "confidence": "anchored",
+      "covers": "Ch. XXIII–XXIV",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "INT. CUBE - DAY",
@@ -1240,8 +1240,8 @@
       "n": 6,
       "title": null,
       "untitled": true,
-      "covers": "Ch. XVI, XX–XXI",
-      "confidence": "anchored",
+      "covers": "Ch. XXVI–XXIX",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "INT. DELKAI HOME - NIGHT",
@@ -1458,8 +1458,8 @@
       "n": 7,
       "title": null,
       "untitled": true,
-      "covers": "Ch. XXII–XXVIII",
-      "confidence": "anchored",
+      "covers": "Ch. XXX–XXXIII",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "EXT: OUTER DARKNESS - NIGHT",
@@ -1726,8 +1726,8 @@
       "n": 8,
       "title": "Tunnel · The Three · End",
       "untitled": false,
-      "covers": "Part IV",
-      "confidence": "anchored",
+      "covers": "Ch. XXXIV–XXXVI",
+      "confidence": "conformed",
       "scenes": [
         {
           "slug": "INT. CHAMBER - DAY",

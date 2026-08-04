@@ -22,9 +22,11 @@ text for searching and diffing against the manuscript — extraction is lossy on
 
 ## Mapping to the novel
 
-Anchored where an episode filename or slug line names a chapter directly; inferred elsewhere
-and marked as such. This is a **working map, not a verified conform** — check against the
-PDFs before relying on any row for production.
+> **Superseded.** The table below was inferred from filenames and settings, and the
+> scene-level conform in `app/src/data/memory.json` shows it is wrong for Episodes 3–8 —
+> Episodes 5–7 by roughly eight chapters. The corrected coverage is in
+> `../../story-design/screenplay-ladder/README.md`. The table is kept here as the record of
+> what was believed before the conform was run.
 
 | Ep | Opens on | Covers | Confidence |
 |---|---|---|---|
