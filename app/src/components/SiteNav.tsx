@@ -25,6 +25,7 @@ export const STAGES = [
     label: "World",
     blurb: "Facts, held in one place",
     tabs: [
+      { to: "/worlds", label: "Worlds" },
       { to: "/cephas", label: "Cephas" },
       { to: "/repo", label: "Codex" },
     ],

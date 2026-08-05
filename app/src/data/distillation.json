@@ -54,7 +54,7 @@
           "n": 6,
           "file": "books/book-01-stone-of-matter/story-design/snowflake/step-06-four-page-synopsis.md",
           "title": "Snowflake Step 6 — Four-Page Synopsis",
-          "words": 1638,
+          "words": 1702,
           "status": "DRAFTED",
           "bucket": "partial",
           "next": null
@@ -63,10 +63,10 @@
           "n": 7,
           "file": "books/book-01-stone-of-matter/story-design/snowflake/step-07-character-bibles.md",
           "title": "Snowflake Step 7 — Character Bibles",
-          "words": 288,
-          "status": "BY DESIGN A ROUTER — but its targets are mostly missing",
+          "words": 294,
+          "status": "BY DESIGN A ROUTER — 4 of the load-bearing dossiers now exist",
           "bucket": "partial",
-          "next": "Write `mikael-arcanum.md` and `maison.md` in `shared/world-codex/characters/`, following the shape of `ammon-arcanum.md`. Then `lyon.md`. Mark each fact CANON / IMPLIED / OPEN as that file does. This step is complete when its table has no dead links."
+          "next": "Write `lyon.md` — the Master Levitian, who appears as a snow leopard and whom Ammon finds both frightening and trustworthy — then `bastion.md` and `sadie.md`. Mark each fact CANON / IMPLIED / OPEN. This step is complete when its table has no dead links."
         },
         {
           "n": 8,
@@ -124,9 +124,9 @@
         {
           "n": 3,
           "title": "Episode",
-          "status": "DELIVERED. Mapping is a working map, not a conform",
+          "status": "DELIVERED, and conformed at scene level — PROPOSED, awaiting human confirmation",
           "bucket": "partial",
-          "next": "Name 5, 6 and 7 from the chapters they cover, and verify Episode 2 — the only row inferred from a title rather than anchored to a slug line or named chapter."
+          "next": "Name 5, 6 and 7 from the chapters they actually cover: Ch. XXIII–XXIV, XXVI–XXIX and XXX–XXXIII respectively. Then confirm or reject the 27 weak and 19 unmatched scene pairs in `app/src/data/memory.json`, which is where the remaining uncertainty lives."
         },
         {
           "n": 4,
@@ -147,7 +147,7 @@
           "title": "Scene",
           "status": "COMPLETE and extracted",
           "bucket": "complete",
-          "next": "Map each of the 100 screen scenes to its novel scene in `../snowflake/step-08-scene-list.md`. This is the single highest-value job left in either ladder — it turns an episode-level working map into a scene-level conform, and it is what makes automated conversion checkable instead of plausible."
+          "next": "Done in first pass by `tools/build-memory-index.py`: 54 strong, 27 weak, 19 unmatched, all PROPOSED. The remaining job is human confirmation of the weak and unmatched pairs, and marking confirmed rows so they stop being re-proposed."
         },
         {
           "n": 7,
