@@ -57,7 +57,7 @@ def main() -> int:
             if raw.startswith(("http://", "https://", "mailto:")):
                 continue
             # Globs and template placeholders describe a shape, not a file.
-            if any(ch in raw for ch in "*${}") or "0N" in raw:
+            if any(ch in raw for ch in "*${}<>…") or "0N" in raw:
                 continue
             checked += 1
             # Relative to the citing file first, then to the repo root — the
