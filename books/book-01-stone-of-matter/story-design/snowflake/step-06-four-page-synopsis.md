@@ -152,8 +152,13 @@ should, in order:
    without refusing the power* is an interpretation. It is the right reading of Step 4 and
    of the ending's design, but Chapters XXXIV–XXXVII should be re-read to confirm the novel
    stages it that way before this sentence goes to a publisher.
-4. **Settle the Mikael question.** This synopsis states Mikael is the stake. Whether the
-   ending costs Ammon his brother in fact or only in threat is deliberately not asserted
-   here, because it should be checked rather than remembered.
+4. ~~**Settle the Mikael question.**~~ **RESOLVED.** Mikael is alive. *Mikael was gone and
+   Ammon was alone* sits in Ch. XXXV *Kokua Alone* and describes the Trials separating them,
+   not a death; the closing chapters show *Mikael was in his bed, eyes wide in fear of
+   entering the Sector Guard training alone, unaware of where his brother had gone.* The
+   ending costs Ammon his brother **in separation, not bereavement**, and the loss runs the
+   other way from how it is usually staged — Ammon leaves, Mikael is left behind and not
+   told. Page 4 above is correct as written. Full entry in
+   `shared/world-codex/characters/mikael-arcanum.md`.
 
-Items 2–4 are **OPEN** and each is answerable from the manuscript alone.
+Items 2–3 remain **OPEN** and each is answerable from the manuscript alone.

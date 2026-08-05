@@ -29,16 +29,17 @@ Never duplicate. Cite.
 
 ## Status & refinement
 
-**Status: BY DESIGN A ROUTER — but its targets are mostly missing.**
+**Status: BY DESIGN A ROUTER — 4 of the load-bearing dossiers now exist.**
 
 The routing decision is right and should not be undone: permanent character facts belong in
 `shared/world-codex/characters/` so Books 2 and 3 read the same dossier, and per-book facts
 stay in Step 3. Never duplicate, cite.
 
-**The gap is the targets.** `shared/world-codex/characters/` currently holds only
-`README.md` (the tiered roster, with real counts) and `ammon-arcanum.md`. Every other
-dossier this file points to does not exist yet.
+**The gap is closing.** `shared/world-codex/characters/` now holds `ammon-arcanum.md`,
+`mikael-arcanum.md`, `conqueror.md` and `maison.md`, alongside the tiered roster in
+`README.md`. The Stones and their wielders live in
+`shared/world-codex/cosmology/creation-stones-and-wielders.md`.
 
-**Next iteration.** Write `mikael-arcanum.md` and `maison.md` in `shared/world-codex/characters/`,
-following the shape of `ammon-arcanum.md`. Then `lyon.md`. Mark each fact CANON / IMPLIED /
-OPEN as that file does. This step is complete when its table has no dead links.
+**Next iteration.** Write `lyon.md` — the Master Levitian, who appears as a snow leopard and
+whom Ammon finds both frightening and trustworthy — then `bastion.md` and `sadie.md`. Mark
+each fact CANON / IMPLIED / OPEN. This step is complete when its table has no dead links.

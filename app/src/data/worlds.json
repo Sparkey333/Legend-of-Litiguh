@@ -1,0 +1,290 @@
+{
+  "note": "The world as a graph rather than a list. Nodes are realms and the places inside them; edges are crossings the prose states, each carrying its evidence. An edge without a quotation should not be drawn. Secrets are the canon things the book deliberately leaves unresolved.",
+  "realms": [
+    {
+      "id": "island",
+      "name": "Cephas Island",
+      "kind": "waking",
+      "gloss": "The home ground. 27% of the novel exists to make it worth losing.",
+      "hue": "oklch(0.72 0.14 145)",
+      "places": [
+        {
+          "id": "leviticum",
+          "name": "The Leviticum",
+          "mentions": 137,
+          "kind": "institution"
+        },
+        {
+          "id": "high-forest",
+          "name": "High Forest",
+          "mentions": 45,
+          "kind": "forest"
+        },
+        {
+          "id": "cloud-mountain",
+          "name": "Cloud Mountain",
+          "mentions": 33,
+          "kind": "peak"
+        },
+        {
+          "id": "the-gardens",
+          "name": "The Gardens",
+          "mentions": 24,
+          "kind": "structure"
+        },
+        {
+          "id": "wind-caves",
+          "name": "The Wind Caves",
+          "mentions": 23,
+          "kind": "cave"
+        },
+        {
+          "id": "emerald-whirlpool",
+          "name": "Emerald Whirlpool",
+          "mentions": 18,
+          "kind": "water"
+        },
+        {
+          "id": "mirror-lake",
+          "name": "Mirror Lake",
+          "mentions": 14,
+          "kind": "water"
+        },
+        {
+          "id": "north-hills",
+          "name": "North Hills",
+          "mentions": 14,
+          "kind": "hills"
+        },
+        {
+          "id": "the-temple",
+          "name": "The Temple",
+          "mentions": 14,
+          "kind": "structure"
+        },
+        {
+          "id": "the-corals",
+          "name": "The Corals",
+          "mentions": 12,
+          "kind": "water"
+        },
+        {
+          "id": "guardian-isle",
+          "name": "Guardian Isle",
+          "mentions": 8,
+          "kind": "island"
+        },
+        {
+          "id": "lake-of-light",
+          "name": "Lake of Light",
+          "mentions": null,
+          "kind": "scene"
+        }
+      ]
+    },
+    {
+      "id": "dream",
+      "name": "The Dream Realms",
+      "kind": "crossing",
+      "gloss": "Layered and built. Conqueror performs architectural surgeries on them.",
+      "hue": "oklch(0.70 0.14 300)",
+      "places": [
+        {
+          "id": "realms-of-dreams",
+          "name": "The realms of dreams",
+          "mentions": null,
+          "kind": "scene"
+        }
+      ]
+    },
+    {
+      "id": "memory",
+      "name": "Memory",
+      "kind": "crossing",
+      "gloss": "Water holds it; Conqueror stores two of Venetia's in a heart of stone.",
+      "hue": "oklch(0.74 0.10 220)",
+      "places": [
+        {
+          "id": "memory-water",
+          "name": "Water that had memories",
+          "mentions": null,
+          "kind": "scene"
+        }
+      ]
+    },
+    {
+      "id": "celestial",
+      "name": "The Celestial Tier",
+      "kind": "watching",
+      "gloss": "A courtyard of solidified light on the Sun. Forbidden to intervene.",
+      "hue": "oklch(0.86 0.11 95)",
+      "places": [
+        {
+          "id": "celestial-court",
+          "name": "The courtyard on the Sun",
+          "mentions": null,
+          "kind": "scene"
+        }
+      ]
+    },
+    {
+      "id": "outer-darkness",
+      "name": "The Outer Darkness",
+      "kind": "dark",
+      "gloss": "Titans see only by borrowed glisten from the Morningstar.",
+      "hue": "oklch(0.45 0.09 300)",
+      "places": [
+        {
+          "id": "outer-darkness",
+          "name": "The Outer Darkness",
+          "mentions": null,
+          "kind": "scene"
+        }
+      ]
+    },
+    {
+      "id": "beyond",
+      "name": "Beyond the Island",
+      "kind": "waking",
+      "gloss": "Monoruin and the other Horizon Islands.",
+      "hue": "oklch(0.68 0.08 60)",
+      "places": [
+        {
+          "id": "monoruin",
+          "name": "Monoruin",
+          "mentions": 16,
+          "kind": "landmass"
+        }
+      ]
+    }
+  ],
+  "edges": [
+    {
+      "from": "celestial",
+      "to": "island",
+      "label": "watches, cannot act",
+      "kind": "forbidden",
+      "evidence": "Interference would disintegrate the world, and defeat the purpose of mortal life."
+    },
+    {
+      "from": "celestial",
+      "to": "outer-darkness",
+      "label": "released the Morningstar",
+      "kind": "origin",
+      "evidence": "At Torin's word Gwendolyn releases Jinn, the Grand Wielder of Darkness — 'but it is the way.'"
+    },
+    {
+      "from": "outer-darkness",
+      "to": "dream",
+      "label": "builds and captures",
+      "kind": "hostile",
+      "evidence": "Conqueror had captured it in another layer of dream realm, dragging it here and performing its architectural surgeries."
+    },
+    {
+      "from": "outer-darkness",
+      "to": "island",
+      "label": "temptation, never siege",
+      "kind": "hostile",
+      "evidence": "Her people resisted the urges placed in their hearts until they didn't."
+    },
+    {
+      "from": "dream",
+      "to": "island",
+      "label": "crossed while sleeping",
+      "kind": "crossing",
+      "evidence": "She even walked between the realms of dreams. Ch. XII is titled Sleepwalker."
+    },
+    {
+      "from": "memory",
+      "to": "island",
+      "label": "held in water",
+      "kind": "crossing",
+      "evidence": "This water had memories."
+    },
+    {
+      "from": "memory",
+      "to": "outer-darkness",
+      "label": "carried out",
+      "kind": "crossing",
+      "evidence": "He took two of the memories of Venetia and placed them in his heart of stone."
+    },
+    {
+      "from": "beyond",
+      "to": "island",
+      "label": "drifted apart",
+      "kind": "origin",
+      "evidence": "The Wind Caves were said to have been on Cephas Island since it had drifted from Monoruin."
+    }
+  ],
+  "secrets": [
+    {
+      "id": "three-fish",
+      "realm": "island",
+      "at": "Mirror Lake",
+      "name": "The three great fish",
+      "why": "Guardians of the water, each heavier than two full-grown humans. No origin tale survives; rumour says they were born from pure energy, carried by rain clouds from worlds long forgotten.",
+      "status": "CANON, origin OPEN"
+    },
+    {
+      "id": "drowning",
+      "realm": "outer-darkness",
+      "at": "unlocated",
+      "name": "Drowning, the Prison of Phases",
+      "why": "Holds the essence of reshaping truth, and is 'nowhere to be seen' when the dark tier assembles. Named, powerful, and absent.",
+      "status": "CANON, whereabouts OPEN"
+    },
+    {
+      "id": "titans",
+      "realm": "outer-darkness",
+      "at": "the void",
+      "name": "The lingering titans",
+      "why": "They see solely through borrowed glisten from the Morningstar. They have no light of their own and are never explained.",
+      "status": "CANON, nature OPEN"
+    },
+    {
+      "id": "stone-of-light",
+      "realm": "beyond",
+      "at": "unnamed island",
+      "name": "The Stone of Light",
+      "why": "Named exactly once, with no wielder, island or property attached. The only one of the seven left completely unfurnished.",
+      "status": "OPEN by design"
+    },
+    {
+      "id": "venetia-referent",
+      "realm": "beyond",
+      "at": "unknown",
+      "name": "The thing officially named Venetia",
+      "why": "'Its official name was Venetia, though it was rarely referred to by that name.' Something is named after the Prison of Voids, and the book never says what.",
+      "status": "OPEN"
+    }
+  ],
+  "stones": [
+    "Matter",
+    "Voids",
+    "Energy",
+    "Dominion",
+    "Water",
+    "Light",
+    "Phases"
+  ],
+  "clips": {
+    "lake-of-light": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_5f892f87-e936-40c2-8b70-8b51d64a8f37.mp4",
+    "high-forest": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_b79cfb46-a079-4b70-9460-e62ef7886d7d.mp4",
+    "outer-darkness": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_d91bb8cb-7443-4a5c-ac17-9d85e952e41c.mp4",
+    "realms-of-dreams": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_d7a27191-e0ba-426d-92ca-50ed9998fdfe.mp4",
+    "memory-water": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101001_1ec87639-7a7c-4d6b-a46d-31049aaac85d.mp4",
+    "celestial-court": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260804_101002_b42b2ffc-17e4-4abc-b8cc-1ea172b48539.mp4",
+    "cloud-mountain": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_152400_20479015-86fa-4fd9-9c65-aee6533b71c9.mp4",
+    "mirror-lake": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_152720_131f96bf-2aa5-43f4-9481-feae0ff5ce1a.mp4",
+    "leviticum": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_134949_2eb27c5b-119b-4df0-b9fc-15cc45496e11.mp4",
+    "the-corals": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135046_059f4cdb-85a7-4d04-9b0d-026bee9a31f4.mp4",
+    "emerald-whirlpool": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135101_be7f79fc-8393-4332-879b-483b75abe6db.mp4",
+    "guardian-isle": "https://d8j0ntlcm91z4.cloudfront.net/user_3GIUur2SS2F0j4FthvKoUQ8VEFn/hf_20260801_135111_8fe7746c-b4bb-4f04-8d6b-3b7dd4b98631.mp4"
+  },
+  "totals": {
+    "realms": 6,
+    "places": 17,
+    "crossings": 8,
+    "secrets": 5
+  }
+}
