@@ -124,7 +124,7 @@ repo root, not with `../../`.**
    long briefs, because pacing problems show up in the alternation.
 3. **Snowflake step 5** — Mikael's own telling first. He is the price of the ending and no
    document tells the book from his side.
-4. **Dossiers** — `lyon.md`, `bastion.md`, `sadie.md`. Shape: `characters/ammon-arcanum.md`.
+4. **Dossiers** — `lyon.md`, `bastion.md`, `sadie.md`. Shape: `shared/world-codex/characters/ammon-arcanum.md`.
 5. **Screenplay act breaks** — absent, and needed before the script is schedulable.
 6. **Two conform gaps** — Ch. XXV *Glowfish* has no strong pair; Ch. XXXVII and the Epilogue
    sit past Ep 8's last match, so the season may end before the novel does.
