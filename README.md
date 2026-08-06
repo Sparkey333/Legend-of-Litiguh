@@ -9,6 +9,10 @@ world codex that Books 2 and 3 inherit rather than duplicate.
 
 ---
 
+
+> **New here?** Read [`HANDOFF.md`](HANDOFF.md) — current state, what is open,
+> what is blocked, and how to continue. Then [`shared/CANON-AUTHORITY.md`](shared/CANON-AUTHORITY.md).
+
 ## Layout
 
 ```

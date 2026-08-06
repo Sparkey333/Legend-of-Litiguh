@@ -3,7 +3,7 @@
 **Status: CANON.** 90 mentions. Wielder of the **Stone of Dominion**; Venetia's lover. The
 most-mentioned figure of the dark tier, and the one written with the most interiority.
 
-See `cosmology/creation-stones-and-wielders.md` for the Stone.
+See `../cosmology/creation-stones-and-wielders.md` for the Stone.
 
 ---
 
