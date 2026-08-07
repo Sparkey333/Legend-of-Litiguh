@@ -21,16 +21,25 @@
         "theme": "Dark"
       }
     ],
-    "security": { "csp": null }
+    "security": {
+      "csp": null
+    }
   },
   "bundle": {
     "active": true,
-    "targets": ["dmg", "app"],
-    "icon": ["icons/icon.png"],
-    "copyright": "© Brandon L. Barkey",
-    "category": "Book",
+    "targets": [
+      "dmg",
+      "app"
+    ],
+    "icon": [
+      "icons/icon.png"
+    ],
+    "copyright": "\u00a9 Brandon L. Barkey",
+    "category": "Reference",
     "shortDescription": "The Legend of Litiguh codex, offline.",
-    "longDescription": "Stone of Matter and its world codex — manuscript, Snowflake design, the Cephas Island atlas, and the Mind Game log — as a desktop app that works without a network.",
-    "macOS": { "minimumSystemVersion": "10.15" }
+    "longDescription": "Stone of Matter and its world codex \u2014 manuscript, Snowflake design, the Cephas Island atlas, and the Mind Game log \u2014 as a desktop app that works without a network.",
+    "macOS": {
+      "minimumSystemVersion": "10.15"
+    }
   }
 }
