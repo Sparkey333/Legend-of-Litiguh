@@ -1,0 +1,118 @@
+name: Build macOS app
+
+# Builds the .dmg on a real macOS runner, because Tauri shells out to hdiutil and
+# codesign to produce one and neither exists off macOS. This is what makes the
+# desktop build reproducible without a Mac in the loop.
+#
+#   push to the branch  -> .dmg as a downloadable artifact (kept 90 days)
+#   push a v* tag       -> .dmg attached to a GitHub Release, permanent link
+#   manual              -> Actions tab, "Run workflow"
+
+on:
+  push:
+    branches: ["claude/**", "main"]
+    tags: ["v*"]
+    # Only rebuild when something that affects the app changes.
+    paths:
+      - "app/**"
+      - "tools/**"
+      - "books/**"
+      - "shared/**"
+      - ".github/workflows/build-macos.yml"
+  workflow_dispatch:
+
+concurrency:
+  group: macos-${{ github.ref }}
+  cancel-in-progress: true
+
+jobs:
+  build:
+    runs-on: macos-latest          # Apple Silicon
+    timeout-minutes: 60
+    permissions:
+      contents: write              # needed to attach the .dmg to a Release
+
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-node@v4
+        with:
+          node-version: "22"
+          cache: npm
+          cache-dependency-path: app/package-lock.json
+
+      - uses: actions/setup-python@v5
+        with:
+          python-version: "3.12"
+
+      - name: Install Rust with both Apple targets
+        uses: dtolnay/rust-toolchain@stable
+        with:
+          targets: aarch64-apple-darwin,x86_64-apple-darwin
+
+      # The Rust dependency tree is the slow part of a cold build.
+      - uses: swatinem/rust-cache@v2
+        with:
+          workspaces: app/src-tauri -> target
+
+      - name: Install Python dependencies
+        run: pip install --quiet python-docx pypdf openpyxl pillow
+
+      - name: Regenerate app data from the manuscript
+        run: |
+          python3 tools/build-atlas.py        books/book-01-stone-of-matter app/src/data/atlas.json
+          python3 tools/build-screenplay.py   books/book-01-stone-of-matter app/src/data/screenplay.json
+          python3 tools/build-memory-index.py books/book-01-stone-of-matter app/src/data/memory.json
+          python3 tools/build-distillation.py books/book-01-stone-of-matter app/src/data/distillation.json
+          python3 tools/build-worlds.py
+
+      # The canon guard is a build gate: if codex prose contradicts the
+      # manuscript index, the app should not ship carrying that number.
+      - name: Canon guard
+        run: python3 tools/check-canon.py
+
+      - name: Install app dependencies
+        working-directory: app
+        run: npm ci || npm install
+
+      - name: Build universal .dmg
+        working-directory: app
+        run: npx --yes @tauri-apps/cli@latest build --target universal-apple-darwin
+
+      - name: Locate the artifacts
+        id: find
+        run: |
+          DMG=$(find app/src-tauri/target -name '*.dmg' | head -1)
+          echo "dmg=$DMG" >> "$GITHUB_OUTPUT"
+          echo "Built $DMG ($(du -h "$DMG" | cut -f1))"
+
+      - name: Also build the offline HTML editions
+        run: |
+          python3 tools/build-landing.py
+          python3 tools/build-mobile-codex.py
+          python3 tools/build-workbook.py
+
+      - uses: actions/upload-artifact@v4
+        with:
+          name: legend-of-litiguh-macos
+          path: |
+            ${{ steps.find.outputs.dmg }}
+            dist/LoL-Landing.html
+            dist/LoL-Codex-Mobile.html
+            dist/LoL-Master-Reference.xlsx
+          retention-days: 90
+          if-no-files-found: error
+
+      - name: Attach to the Release on a tag
+        if: startsWith(github.ref, 'refs/tags/v')
+        uses: softprops/action-gh-release@v2
+        with:
+          files: |
+            ${{ steps.find.outputs.dmg }}
+            dist/LoL-Landing.html
+            dist/LoL-Codex-Mobile.html
+          body: |
+            Desktop build of the Legend of Litiguh codex, plus the offline HTML editions.
+
+            The `.dmg` is **unsigned** — signing needs an Apple Developer ID. To open it
+            the first time: right-click the app and choose Open.
