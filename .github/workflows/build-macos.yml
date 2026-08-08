@@ -75,9 +75,35 @@ jobs:
         working-directory: app
         run: npm ci || npm install
 
+      - name: Report signing status
+        id: signing
+        run: |
+          if [ -n "${{ secrets.APPLE_CERTIFICATE }}" ]; then
+            echo "signed=true" >> "$GITHUB_OUTPUT"
+            echo "Developer ID present — the build will be signed and notarized."
+          else
+            echo "signed=false" >> "$GITHUB_OUTPUT"
+            echo "::warning::No APPLE_CERTIFICATE secret. Building UNSIGNED — Gatekeeper will warn on first open. See docs/CODE-SIGNING.md."
+          fi
+
       - name: Build universal .dmg
         working-directory: app
+        env:
+          # Tauri reads these directly. Empty values mean an unsigned build.
+          APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
+          APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
+          APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
+          APPLE_ID: ${{ secrets.APPLE_ID }}
+          APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
+          APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: npx --yes @tauri-apps/cli@latest build --target universal-apple-darwin
+
+      - name: Verify the signature
+        if: steps.signing.outputs.signed == 'true'
+        run: |
+          APP=$(find app/src-tauri/target -name '*.app' -maxdepth 6 | head -1)
+          codesign --verify --deep --strict --verbose=2 "$APP"
+          spctl --assess --type execute --verbose "$APP"
 
       - name: Locate the artifacts
         id: find
