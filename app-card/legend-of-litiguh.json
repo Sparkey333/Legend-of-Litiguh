@@ -1,0 +1,192 @@
+{
+  "slug": "legend-of-litiguh",
+  "name": "Legend of Litiguh",
+  "subtitle": "Book 1 — Stone of Matter",
+  "kind": "Master codex + desktop app",
+  "book_dir": "books/book-01-stone-of-matter",
+  "repo": "Sparkey333/Legend-of-Litiguh",
+  "accent": "#d4a843",
+
+  "note": "The POLICY half of the app card. Everything here is a human decision — a status somebody set, a gate somebody has to walk through. The DERIVED half (counts, guards, ladders, git) is read out of the repo at build time by tools/build-app-card.py and is never written here. NO CREDENTIAL VALUE MAY BE STORED IN THIS FILE. The builder refuses to run if one appears. Real values go in app-card/local.json, which is gitignored.",
+
+  "shipping": [
+    {
+      "gate": "Compiles",
+      "state": "done",
+      "owner": "repo",
+      "detail": "cargo check passes; the non-RGBA icon bug that would have broken it is fixed."
+    },
+    {
+      "gate": "Builds in CI",
+      "state": "done",
+      "owner": "repo",
+      "detail": "macos-latest runner, universal target. Every push to the branch.",
+      "where": ".github/workflows/build-macos.yml"
+    },
+    {
+      "gate": ".dmg artifact",
+      "state": "done",
+      "owner": "repo",
+      "detail": "10.1 MB universal .dmg, 90-day retention, zipped with the HTML editions and the workbook.",
+      "where": "https://github.com/Sparkey333/Legend-of-Litiguh/actions"
+    },
+    {
+      "gate": "Signed",
+      "state": "blocked",
+      "owner": "you",
+      "detail": "Needs a Developer ID Application certificate. The workflow signs the moment the secret exists — and verifies with codesign --verify --deep --strict plus spctl --assess, so a build claiming to be signed has been checked, not assumed.",
+      "where": "docs/CODE-SIGNING.md"
+    },
+    {
+      "gate": "Notarized",
+      "state": "blocked",
+      "owner": "you",
+      "detail": "Follows signing automatically. Adds 5–15 min to the job while Apple's service answers.",
+      "where": "docs/CODE-SIGNING.md"
+    },
+    {
+      "gate": "Stapled",
+      "state": "blocked",
+      "owner": "you",
+      "detail": "Follows notarization automatically. Staples the ticket so the .dmg validates offline."
+    },
+    {
+      "gate": "Permanent download URL",
+      "state": "blocked",
+      "owner": "you",
+      "detail": "Pushing a v* tag attaches the .dmg to a Release and gives a login-free link. The tag push 403s from the agent container; run it from your Mac.",
+      "where": "git push origin v0.1.0"
+    },
+    {
+      "gate": "Landing page published",
+      "state": "done",
+      "owner": "repo",
+      "detail": "Self-contained, offline, no login required.",
+      "where": "https://claude.ai/code/artifact/472b3bf0-db7d-430b-91d4-b60569f4b121"
+    }
+  ],
+
+  "identity": {
+    "note": "A ledger of what exists, never of what it is. Every entry records presence and where to go get it. `state` is one of: held / missing / not-enrolled.",
+    "entries": [
+      {
+        "key": "program_membership",
+        "label": "Apple Developer Program",
+        "state": "not-enrolled",
+        "get_it_at": "https://developer.apple.com/programs/ — $99/yr, individual is enough",
+        "note": "Approval takes 24–48h. Every gate below waits on this one."
+      },
+      {
+        "key": "team_id",
+        "label": "Team ID",
+        "state": "missing",
+        "shape": "10 characters",
+        "lives_in": "GitHub secret APPLE_TEAM_ID",
+        "get_it_at": "https://developer.apple.com/account → Membership"
+      },
+      {
+        "key": "developer_id_cert",
+        "label": "Developer ID Application certificate",
+        "state": "missing",
+        "shape": ".p12, base64-encoded",
+        "lives_in": "GitHub secret APPLE_CERTIFICATE",
+        "get_it_at": "Xcode → Settings → Accounts → Manage Certificates → + → Developer ID Application",
+        "note": "NOT 'Apple Development' and NOT 'Mac App Distribution'. Picking the wrong one is the usual first mistake."
+      },
+      {
+        "key": "cert_password",
+        "label": "Certificate password",
+        "state": "missing",
+        "lives_in": "GitHub secret APPLE_CERTIFICATE_PASSWORD",
+        "get_it_at": "You choose it when exporting the .p12 from Keychain Access."
+      },
+      {
+        "key": "signing_identity",
+        "label": "Signing identity string",
+        "state": "missing",
+        "shape": "Developer ID Application: NAME (TEAMID)",
+        "lives_in": "GitHub secret APPLE_SIGNING_IDENTITY",
+        "get_it_at": "security find-identity -v -p codesigning"
+      },
+      {
+        "key": "apple_id",
+        "label": "Apple ID (notarization account)",
+        "state": "missing",
+        "lives_in": "GitHub secret APPLE_ID",
+        "get_it_at": "Your existing Apple ID email."
+      },
+      {
+        "key": "app_specific_password",
+        "label": "App-specific password",
+        "state": "missing",
+        "shape": "xxxx-xxxx-xxxx-xxxx",
+        "lives_in": "GitHub secret APPLE_PASSWORD",
+        "get_it_at": "https://appleid.apple.com → Sign-In and Security → App-Specific Passwords",
+        "note": "Your ordinary Apple ID password will not work for notarization."
+      }
+    ]
+  },
+
+  "guards_note": "check-canon.py passes. check-links.py exits non-zero on 7 dead references, all of them inside vendored content — the TanStack starter's route README and the Studio's own notes. Nothing in the codex is broken. This note explains a known failure; it does not suppress one, and the card still prints FAIL so the day the count changes you will see it.",
+
+  "parity": {
+    "surfaces": ["Web app", "Desktop .dmg", "Mobile HTML", "EPUB", "Workbook", "Obsidian"],
+    "features": [
+      { "name": "Manuscript", "cells": ["yes", "yes", "yes", "yes", "no", "yes"] },
+      { "name": "Snowflake ladder", "cells": ["yes", "yes", "yes", "no", "yes", "yes"] },
+      { "name": "Screenplay ladder", "cells": ["yes", "yes", "yes", "no", "yes", "yes"] },
+      { "name": "World codex", "cells": ["yes", "yes", "yes", "no", "yes", "yes"] },
+      { "name": "Cephas atlas", "cells": ["yes", "yes", "yes", "no", "yes", "yes"] },
+      { "name": "Cross-medium conform", "cells": ["yes", "yes", "no", "no", "yes", "no"] },
+      { "name": "Worlds graph", "cells": ["yes", "yes", "no", "no", "no", "no"] },
+      { "name": "Studio (OAuth)", "cells": ["yes", "no", "no", "no", "no", "no"] },
+      { "name": "Works offline", "cells": ["partial", "yes", "yes", "yes", "yes", "yes"] },
+      { "name": "Full-text search", "cells": ["yes", "yes", "partial", "yes", "yes", "yes"] }
+    ]
+  },
+
+  "outstanding": [
+    {
+      "item": "Confirm the scene conform",
+      "owner": "you",
+      "where": "app/src/data/memory.json",
+      "detail": "27 weak + 19 unmatched novel↔screen pairs, all still PROPOSED. The only place in the repo where something is asserted but unchecked."
+    },
+    {
+      "item": "Snowflake step 9 — classify all 96 scenes",
+      "owner": "either",
+      "where": "books/book-01-stone-of-matter/story-design/snowflake/",
+      "detail": "6 briefs of 96. Worth more than six longer briefs: pacing problems show up in the proactive/reactive alternation."
+    },
+    {
+      "item": "Snowflake step 5 — Mikael's synopsis",
+      "owner": "either",
+      "where": "books/book-01-stone-of-matter/story-design/snowflake/",
+      "detail": "2 of 7 done. He is the price of the ending and no document tells the book from his side."
+    },
+    {
+      "item": "Character dossiers — Lyon, Bastion, Sadie",
+      "owner": "either",
+      "where": "shared/world-codex/characters/",
+      "detail": "Shape to copy: ammon-arcanum.md"
+    },
+    {
+      "item": "Screenplay act breaks",
+      "owner": "either",
+      "where": "books/book-01-stone-of-matter/story-design/screenplay-ladder/",
+      "detail": "Act and sequence tiers are absent. For television that is a real gap — act-outs are what make a script schedulable."
+    },
+    {
+      "item": "Install the generated media",
+      "owner": "you",
+      "where": "app/src/data/footage.json, app/src/data/ui-assets.json",
+      "detail": "13 clips + 3 UI assets exist with durable job IDs. The agent's network policy 403s the CDN; download each and drop it at its install_to path."
+    },
+    {
+      "item": "cell.$id.tsx returns 500",
+      "owner": "you",
+      "where": "app/src/routes/cell.$id.tsx",
+      "detail": "Unlinked orphan from the abandoned Supabase layer. Rebuild on local data or delete — a product call, deliberately left un-made."
+    }
+  ]
+}

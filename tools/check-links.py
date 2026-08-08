@@ -15,8 +15,9 @@ Backtick paths are only treated as references when they look like repo paths
     python3 tools/check-links.py
 """
 from __future__ import annotations
-import re, sys
+import re, subprocess, sys
 from collections import defaultdict
+from functools import lru_cache
 from pathlib import Path
 
 ROOT = Path(__file__).resolve().parent.parent
@@ -41,6 +42,17 @@ def candidates(text: str):
         v = m.group(1).strip()
         if "/" in v and v.endswith(EXTS) and " " not in v:
             yield v, "code"
+
+
+@lru_cache(maxsize=None)
+def ignored(raw: str) -> bool:
+    """Is this path one .gitignore deliberately excludes? `git check-ignore` answers for
+    the real ignore rules rather than a second copy of them kept here."""
+    try:
+        return subprocess.run(["git", "check-ignore", "-q", raw], cwd=ROOT,
+                              capture_output=True, timeout=10).returncode == 0
+    except Exception:
+        return False
 
 
 def main() -> int:
@@ -70,6 +82,10 @@ def main() -> int:
                 if target.suffix == ".md" and target in known:
                     out_edges[f.resolve()].add(target)
                     in_edges[target].add(f.resolve())
+            elif ignored(raw):
+                # A path the repo deliberately refuses to track is absent on purpose.
+                # Documenting where such a file goes is the opposite of a dead reference.
+                checked -= 1
             else:
                 broken.append((f, raw, kind))
 
