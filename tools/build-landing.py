@@ -21,7 +21,7 @@ def data_uri(p: Path) -> str:
     return f"data:{mime};base64,{base64.b64encode(p.read_bytes()).decode()}"
 
 
-def main(out_path: str = "dist/LoL-Landing.html") -> None:
+def main(out_path: str = "dist/LoL-Landing.html", artifact: bool = False) -> None:
     book = json.loads((DATA / "book.json").read_text())
     atlas = json.loads((DATA / "atlas.json").read_text())
     screen = json.loads((DATA / "screenplay.json").read_text())
@@ -105,6 +105,10 @@ body{{background:var(--bg);color:var(--fg);font:16px/1.6 ui-sans-serif,system-ui
  radial-gradient(ellipse 75% 85% at 18% 45%,rgba(10,15,24,.9) 0%,rgba(10,15,24,.6) 45%,transparent 78%),
  linear-gradient(180deg,rgba(10,15,24,.55) 0%,transparent 35%,rgba(10,15,24,.6) 78%,var(--bg) 100%)}}
 .hero .inner{{position:relative;padding:5rem 0 4rem}}
+.hero{{color:#e8edf5}}
+.hero h1{{color:#e8edf5}}
+.hero .eyebrow,.hero .award .eyebrow{{color:#a8b8ca}}
+.hero .lede{{color:#c8d3e0}}
 .eyebrow{{font-size:.7rem;letter-spacing:.3em;text-transform:uppercase;color:var(--mut)}}
 h1{{font-size:clamp(2.4rem,9vw,4.5rem);line-height:1.02;letter-spacing:-.02em;margin:.75rem 0 0;font-weight:650}}
 .lede{{margin-top:1.25rem;max-width:38rem;font-size:clamp(1rem,3.6vw,1.2rem);color:var(--mut)}}
@@ -202,6 +206,25 @@ code{{background:rgba(148,163,184,.15);padding:.1rem .35rem;border-radius:.25rem
 </div></footer>
 </body></html>"""
 
+    if artifact:
+        # Strip the standalone skeleton; keep <title>, <style> and the content.
+        body = html.split("<body>", 1)[1].rsplit("</body>", 1)[0]
+        style = html.split("<style>", 1)[1].split("</style>", 1)[0]
+        title = f"{book['title']} \u2014 {book['series']}"
+        # Bare :root is light; dark is redefined token-only, guarded both ways.
+        style = style.replace(
+            "@media(prefers-color-scheme:light){:root{--bg:#f8fafc;--fg:#0f172a;"
+            "--mut:#475569;--line:#e2e8f0;--card:#fff}}",
+            "")
+        style = style.replace(
+            ":root{--bg:#0a0f18;--fg:#e8edf5;--mut:#94a3b8;--line:#1e293b;--card:#111827}",
+            ":root{--bg:#f8fafc;--fg:#0f172a;--mut:#475569;--line:#e2e8f0;--card:#fff}\n"
+            "@media(prefers-color-scheme:dark){:root:not([data-theme=\"light\"]){"
+            "--bg:#0a0f18;--fg:#e8edf5;--mut:#94a3b8;--line:#1e293b;--card:#111827}}\n"
+            ":root[data-theme=\"dark\"]{--bg:#0a0f18;--fg:#e8edf5;--mut:#94a3b8;"
+            "--line:#1e293b;--card:#111827}")
+        html = f"<title>{title}</title>\n<style>{style}</style>\n{body}"
+
     dest = ROOT / out_path
     dest.parent.mkdir(parents=True, exist_ok=True)
     dest.write_text(html, encoding="utf-8")
@@ -209,4 +232,5 @@ code{{background:rgba(148,163,184,.15);padding:.1rem .35rem;border-radius:.25rem
 
 
 if __name__ == "__main__":
-    main(sys.argv[1] if len(sys.argv) > 1 else "dist/LoL-Landing.html")
+    args = [a for a in sys.argv[1:] if a != "--artifact"]
+    main(args[0] if args else "dist/LoL-Landing.html", artifact="--artifact" in sys.argv)
