@@ -58,6 +58,27 @@ def main(out_path: str = "dist/LoL-Landing.html") -> None:
       <strong>{n}</strong><span class="unit">{unit}</span><p>{blurb}</p></li>'''
         for label, n, unit, blurb in stages)
 
+    STONES = [
+        ("Matter", "Gwendolyn", "the Lady Wielder of Matter", "#d9a441", True),
+        ("Voids", "Venetia", "her Prison; the Morningstar holds it", "#7c5cff", False),
+        ("Energy", "Naomi / Reverence", "contested; the Prison unnamed", "#3fd0d4", False),
+        ("Dominion", "Conqueror", "commands against nature", "#e0574c", False),
+        ("Water", "unnamed", "the dark host led a flood through it", "#4a8fe0", False),
+        ("Light", "\u2014", "named once, nothing attached", "#f2f0e6", False),
+        ("Phases", "Drowning", "the essence of reshaping truth", "#b98cc9", False),
+    ]
+    stones = "".join(
+        f'''<li class="stone{" lit" if lit else ""}" style="--hue:{hue}">
+      <span class="sname">{name}</span>
+      <span class="swho">{who}</span>
+      <span class="snote">{note}</span></li>'''
+        for name, who, note, hue, lit in STONES)
+
+    realms = "".join(
+        f'''<li class="realm" style="--hue:{r["hue"]}">
+      <strong>{r["name"]}</strong><span>{r["gloss"]}</span></li>'''
+        for r in worlds["realms"])
+
     secrets = "".join(
         f'''<li><div class="srow"><strong>{s['name']}</strong><span
       class="tag">{s['status']}</span></div><p>{s['why']}</p></li>'''
@@ -107,6 +128,18 @@ ul,ol{{list-style:none}}
 .srow{{display:flex;flex-wrap:wrap;gap:.5rem;justify-content:space-between;align-items:baseline}}
 .tag{{font-size:.62rem;letter-spacing:.1em;text-transform:uppercase;color:var(--mut)}}
 .secrets p{{margin-top:.5rem;font-size:.88rem;color:var(--mut)}}
+.stones{{display:grid;gap:.6rem;margin-top:2rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}}
+.stone{{border:1px solid var(--line);border-left:3px solid var(--hue);border-radius:.6rem;
+ background:var(--card);padding:.9rem 1rem;opacity:.62}}
+.stone.lit{{opacity:1;box-shadow:0 0 0 1px var(--hue) inset}}
+.sname{{display:block;color:var(--hue);font-weight:620}}
+.swho{{display:block;margin-top:.15rem;font-size:.9rem}}
+.snote{{display:block;margin-top:.3rem;font-size:.78rem;color:var(--mut)}}
+.realms{{display:grid;gap:.6rem;margin-top:2rem;grid-template-columns:repeat(auto-fit,minmax(13rem,1fr))}}
+.realm{{border:1px solid var(--line);border-top:3px solid var(--hue);border-radius:.6rem;
+ background:var(--card);padding:.9rem 1rem}}
+.realm strong{{color:var(--hue)}}
+.realm span{{display:block;margin-top:.3rem;font-size:.82rem;color:var(--mut)}}
 footer{{padding:3rem 0;color:var(--mut);font-size:.82rem}}
 code{{background:rgba(148,163,184,.15);padding:.1rem .35rem;border-radius:.25rem;font-size:.85em}}
 </style></head><body>
@@ -138,6 +171,21 @@ code{{background:rgba(148,163,184,.15);padding:.1rem .35rem;border-radius:.25rem
   <p>Four movements, and a fifth thing running underneath all of them: the celestial tier,
      watching, forbidden to intervene.</p>
   <div class="parts">{parts}</div>
+</div></section>
+
+<section><div class="wrap">
+  <h2>The seven Creation Stones</h2>
+  <p>Torin shaped the world with these seven, each in its destined order, a thousand years at
+     a time. A Stone is not carried — it is housed in a person, and that person is called its
+     <strong>Prison</strong>. Only Matter is in play in Book&nbsp;I.</p>
+  <ul class="stones">{stones}</ul>
+</div></section>
+
+<section><div class="wrap">
+  <h2>Five realms, running at once</h2>
+  <p>The island is not the only world the book runs in. Every crossing between them is drawn
+     from a line of the prose.</p>
+  <ul class="realms">{realms}</ul>
 </div></section>
 
 <section><div class="wrap">
