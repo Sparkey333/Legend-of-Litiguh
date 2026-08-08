@@ -86,10 +86,17 @@ jobs:
             echo "::warning::No APPLE_CERTIFICATE secret. Building UNSIGNED — Gatekeeper will warn on first open. See docs/CODE-SIGNING.md."
           fi
 
-      - name: Build universal .dmg
+      # Two builds, one of which runs. They differ only in the env block, and that
+      # is the whole point: Tauri decides to sign by checking whether
+      # APPLE_CERTIFICATE is *set*, not whether it is non-empty. A single step
+      # with `APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}` and no secret
+      # configured defines the variable as an empty string, so Tauri runs
+      # `security import` on nothing and the bundle fails. The unsigned path must
+      # therefore set no APPLE_* variables at all.
+      - name: Build universal .dmg (signed)
+        if: steps.signing.outputs.signed == 'true'
         working-directory: app
         env:
-          # Tauri reads these directly. Empty values mean an unsigned build.
           APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}
           APPLE_CERTIFICATE_PASSWORD: ${{ secrets.APPLE_CERTIFICATE_PASSWORD }}
           APPLE_SIGNING_IDENTITY: ${{ secrets.APPLE_SIGNING_IDENTITY }}
@@ -98,10 +105,15 @@ jobs:
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
         run: npx --yes @tauri-apps/cli@latest build --target universal-apple-darwin
 
+      - name: Build universal .dmg (unsigned)
+        if: steps.signing.outputs.signed == 'false'
+        working-directory: app
+        run: npx --yes @tauri-apps/cli@latest build --target universal-apple-darwin
+
       - name: Verify the signature
         if: steps.signing.outputs.signed == 'true'
         run: |
-          APP=$(find app/src-tauri/target -name '*.app' -maxdepth 6 | head -1)
+          APP=$(find app/src-tauri/target -maxdepth 6 -name '*.app' | head -1)
           codesign --verify --deep --strict --verbose=2 "$APP"
           spctl --assess --type execute --verbose "$APP"
 
@@ -140,5 +152,6 @@ jobs:
           body: |
             Desktop build of the Legend of Litiguh codex, plus the offline HTML editions.
 
-            The `.dmg` is **unsigned** — signing needs an Apple Developer ID. To open it
-            the first time: right-click the app and choose Open.
+            Signed and notarized: **${{ steps.signing.outputs.signed }}**. When that reads
+            `false` the `.dmg` still installs, but Gatekeeper warns on first open —
+            right-click the app and choose Open. See `docs/CODE-SIGNING.md`.
