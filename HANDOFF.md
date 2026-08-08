@@ -33,7 +33,7 @@ seven-row ladder that says which file wins when two disagree.
 |---|---|
 | Books | 88 files — manuscript, metadata, adaptations, story design |
 | Shared codex | 27 files — world, cosmology, characters, series bible |
-| Tools | 17 Python + 1 shell |
+| Tools | 17 Python + 2 shell |
 | App routes | 9 live |
 | Generated data | 12 JSON files |
 
@@ -143,12 +143,29 @@ repo root, not with `../../`.**
 ## 6. Blocked, and why
 
 **The macOS `.dmg` cannot be built in a Linux container.** Tauri shells out to `hdiutil` and
-`codesign`, which are macOS-only. There is no flag or cross-compile. The scaffold is verified
-to compile (`cargo check` passes) and the icon bug that would have broken it is fixed.
+`codesign`, which are macOS-only. There is no flag or cross-compile.
+
+**Solved, not worked around:** `.github/workflows/build-macos.yml` builds it on a
+`macos-latest` runner. Every push to the branch produces a universal `.dmg` as a workflow
+artifact (90 days); a `v*` tag attaches it to a Release for a permanent link. Locally, on a
+Mac:
 
 ```bash
 cd app && npm install && npm install -D @tauri-apps/cli && npx tauri build
 ```
+
+**The `.dmg` is unsigned until an Apple Developer ID exists.** The workflow reads six
+secrets and signs, notarizes, staples, and *verifies* (`codesign --verify --deep --strict`
+plus `spctl --assess`) when `APPLE_CERTIFICATE` is present; with no secrets it takes a
+separate build path that sets no `APPLE_*` variables at all and ships an unsigned `.dmg`
+with a warning. Obtaining the certificate is the one step that cannot be automated —
+`docs/CODE-SIGNING.md` is the five-step guide.
+
+Note for anyone editing that workflow: the two build steps look redundant and are not.
+Tauri decides to sign by checking whether `APPLE_CERTIFICATE` is *set*, not whether it holds
+anything, so a single step with `APPLE_CERTIFICATE: ${{ secrets.APPLE_CERTIFICATE }}` and no
+secret configured defines it as an empty string and the bundle dies in `security import`.
+That regression happened once already.
 
 **Generated media could not be committed.** The session environment's network policy returns
 403 on the Higgsfield CDN. 13 clips and 3 UI assets exist and are recorded with URLs and
