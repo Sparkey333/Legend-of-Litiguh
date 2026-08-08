@@ -8,3 +8,6 @@ app/dist/
 
 # generated views
 dist/obsidian-vault/
+
+# real credential values for the app card — never committed, see app-card/README.md
+app-card/local.json

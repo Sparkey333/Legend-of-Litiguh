@@ -74,7 +74,26 @@ The workbook and the Obsidian vault are both **views with no authority**. Edits 
 either are lost on the next run.
 
 `tools/check-links.py` verifies every cross-reference in the codex resolves. Run it before
-committing codex changes; it exits non-zero on a dead reference.
+committing codex changes; it exits non-zero on a dead reference. A path that `.gitignore`
+deliberately excludes is not counted — documenting where an untracked file goes is the
+opposite of a dead link.
+
+## The app card
+
+```bash
+python3 tools/build-app-card.py       # dist/LoL-App-Card.html + .json
+```
+
+Where the project stands, on one page: the shipping ladder (build → sign → notarize →
+staple → release), the credential ledger, feature parity across the six surfaces, and what is
+still outstanding with who can clear it. `/app-card` is the skill that runs it and downloads
+the result.
+
+Same split as everything else. `app-card/<slug>.json` is **policy** — human decisions, edited
+by hand. Counts, ladder tallies, guard verdicts and git state are **derived** at build time
+and never written there. **No credential value may be stored in the tracked card**; it records
+presence and where to go get it, and the builder exits non-zero rather than render a secret.
+Real values go in `app-card/local.json`, which is gitignored.
 
 `app/src/data/mediums.json` is hand-maintained: it is the conversion contract between
 novel, screenplay, manga, anime, and game. It is policy, not derived data.

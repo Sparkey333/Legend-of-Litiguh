@@ -129,6 +129,10 @@ jobs:
           python3 tools/build-landing.py
           python3 tools/build-mobile-codex.py
           python3 tools/build-workbook.py
+          # The card reports the build it ships inside, so it is built here rather
+          # than committed stale. check-links is allowed to fail it — 7 of its dead
+          # references live in vendored content and are not this repo's to fix.
+          python3 tools/build-app-card.py
 
       - uses: actions/upload-artifact@v4
         with:
@@ -137,6 +141,7 @@ jobs:
             ${{ steps.find.outputs.dmg }}
             dist/LoL-Landing.html
             dist/LoL-Codex-Mobile.html
+            dist/LoL-App-Card.html
             dist/LoL-Master-Reference.xlsx
           retention-days: 90
           if-no-files-found: error
