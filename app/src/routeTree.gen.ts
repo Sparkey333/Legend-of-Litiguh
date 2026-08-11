@@ -12,12 +12,10 @@ import { Route as rootRouteImport } from './routes/__root'
 import { Route as IndexRouteImport } from './routes/index'
 import { Route as AdaptationsRouteImport } from './routes/adaptations'
 import { Route as CephasRouteImport } from './routes/cephas'
-import { Route as DashboardRouteImport } from './routes/dashboard'
-import { Route as DesktopRouteImport } from './routes/desktop'
 import { Route as ManuscriptRouteImport } from './routes/manuscript'
 import { Route as RepoRouteImport } from './routes/repo'
+import { Route as RepublishRouteImport } from './routes/republish'
 import { Route as SnowflakeRouteImport } from './routes/snowflake'
-import { Route as StudioRouteImport } from './routes/studio'
 import { Route as WorldsRouteImport } from './routes/worlds'
 
 const IndexRoute = IndexRouteImport.update({
@@ -35,16 +33,6 @@ const CephasRoute = CephasRouteImport.update({
   path: '/cephas',
   getParentRoute: () => rootRouteImport,
 } as any)
-const DashboardRoute = DashboardRouteImport.update({
-  id: '/dashboard',
-  path: '/dashboard',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const DesktopRoute = DesktopRouteImport.update({
-  id: '/desktop',
-  path: '/desktop',
-  getParentRoute: () => rootRouteImport,
-} as any)
 const ManuscriptRoute = ManuscriptRouteImport.update({
   id: '/manuscript',
   path: '/manuscript',
@@ -55,14 +43,14 @@ const RepoRoute = RepoRouteImport.update({
   path: '/repo',
   getParentRoute: () => rootRouteImport,
 } as any)
+const RepublishRoute = RepublishRouteImport.update({
+  id: '/republish',
+  path: '/republish',
+  getParentRoute: () => rootRouteImport,
+} as any)
 const SnowflakeRoute = SnowflakeRouteImport.update({
   id: '/snowflake',
   path: '/snowflake',
-  getParentRoute: () => rootRouteImport,
-} as any)
-const StudioRoute = StudioRouteImport.update({
-  id: '/studio',
-  path: '/studio',
   getParentRoute: () => rootRouteImport,
 } as any)
 const WorldsRoute = WorldsRouteImport.update({
@@ -75,24 +63,20 @@ export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
   '/adaptations': typeof AdaptationsRoute
   '/cephas': typeof CephasRoute
-  '/dashboard': typeof DashboardRoute
-  '/desktop': typeof DesktopRoute
   '/manuscript': typeof ManuscriptRoute
   '/repo': typeof RepoRoute
+  '/republish': typeof RepublishRoute
   '/snowflake': typeof SnowflakeRoute
-  '/studio': typeof StudioRoute
   '/worlds': typeof WorldsRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
   '/adaptations': typeof AdaptationsRoute
   '/cephas': typeof CephasRoute
-  '/dashboard': typeof DashboardRoute
-  '/desktop': typeof DesktopRoute
   '/manuscript': typeof ManuscriptRoute
   '/repo': typeof RepoRoute
+  '/republish': typeof RepublishRoute
   '/snowflake': typeof SnowflakeRoute
-  '/studio': typeof StudioRoute
   '/worlds': typeof WorldsRoute
 }
 export interface FileRoutesById {
@@ -100,12 +84,10 @@ export interface FileRoutesById {
   '/': typeof IndexRoute
   '/adaptations': typeof AdaptationsRoute
   '/cephas': typeof CephasRoute
-  '/dashboard': typeof DashboardRoute
-  '/desktop': typeof DesktopRoute
   '/manuscript': typeof ManuscriptRoute
   '/repo': typeof RepoRoute
+  '/republish': typeof RepublishRoute
   '/snowflake': typeof SnowflakeRoute
-  '/studio': typeof StudioRoute
   '/worlds': typeof WorldsRoute
 }
 export interface FileRouteTypes {
@@ -114,36 +96,30 @@ export interface FileRouteTypes {
     | '/'
     | '/adaptations'
     | '/cephas'
-    | '/dashboard'
-    | '/desktop'
     | '/manuscript'
     | '/repo'
+    | '/republish'
     | '/snowflake'
-    | '/studio'
     | '/worlds'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
     | '/adaptations'
     | '/cephas'
-    | '/dashboard'
-    | '/desktop'
     | '/manuscript'
     | '/repo'
+    | '/republish'
     | '/snowflake'
-    | '/studio'
     | '/worlds'
   id:
     | '__root__'
     | '/'
     | '/adaptations'
     | '/cephas'
-    | '/dashboard'
-    | '/desktop'
     | '/manuscript'
     | '/repo'
+    | '/republish'
     | '/snowflake'
-    | '/studio'
     | '/worlds'
   fileRoutesById: FileRoutesById
 }
@@ -151,12 +127,10 @@ export interface RootRouteChildren {
   IndexRoute: typeof IndexRoute
   AdaptationsRoute: typeof AdaptationsRoute
   CephasRoute: typeof CephasRoute
-  DashboardRoute: typeof DashboardRoute
-  DesktopRoute: typeof DesktopRoute
   ManuscriptRoute: typeof ManuscriptRoute
   RepoRoute: typeof RepoRoute
+  RepublishRoute: typeof RepublishRoute
   SnowflakeRoute: typeof SnowflakeRoute
-  StudioRoute: typeof StudioRoute
   WorldsRoute: typeof WorldsRoute
 }
 
@@ -183,20 +157,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof CephasRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/dashboard': {
-      id: '/dashboard'
-      path: '/dashboard'
-      fullPath: '/dashboard'
-      preLoaderRoute: typeof DashboardRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/desktop': {
-      id: '/desktop'
-      path: '/desktop'
-      fullPath: '/desktop'
-      preLoaderRoute: typeof DesktopRouteImport
-      parentRoute: typeof rootRouteImport
-    }
     '/manuscript': {
       id: '/manuscript'
       path: '/manuscript'
@@ -211,18 +171,18 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof RepoRouteImport
       parentRoute: typeof rootRouteImport
     }
+    '/republish': {
+      id: '/republish'
+      path: '/republish'
+      fullPath: '/republish'
+      preLoaderRoute: typeof RepublishRouteImport
+      parentRoute: typeof rootRouteImport
+    }
     '/snowflake': {
       id: '/snowflake'
       path: '/snowflake'
       fullPath: '/snowflake'
       preLoaderRoute: typeof SnowflakeRouteImport
-      parentRoute: typeof rootRouteImport
-    }
-    '/studio': {
-      id: '/studio'
-      path: '/studio'
-      fullPath: '/studio'
-      preLoaderRoute: typeof StudioRouteImport
       parentRoute: typeof rootRouteImport
     }
     '/worlds': {
@@ -239,12 +199,10 @@ const rootRouteChildren: RootRouteChildren = {
   IndexRoute: IndexRoute,
   AdaptationsRoute: AdaptationsRoute,
   CephasRoute: CephasRoute,
-  DashboardRoute: DashboardRoute,
-  DesktopRoute: DesktopRoute,
   ManuscriptRoute: ManuscriptRoute,
   RepoRoute: RepoRoute,
+  RepublishRoute: RepublishRoute,
   SnowflakeRoute: SnowflakeRoute,
-  StudioRoute: StudioRoute,
   WorldsRoute: WorldsRoute,
 }
 export const routeTree = rootRouteImport

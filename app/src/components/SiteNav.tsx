@@ -9,6 +9,12 @@ import { Link } from "@tanstack/react-router";
  */
 export const STAGES = [
   {
+    id: "republish",
+    label: "Republish",
+    blurb: "The second edition",
+    tabs: [{ to: "/republish", label: "Republish" }],
+  },
+  {
     id: "source",
     label: "Source",
     blurb: "What exists",
@@ -36,15 +42,9 @@ export const STAGES = [
     blurb: "The same story, other ladders",
     tabs: [{ to: "/adaptations", label: "Adaptations" }],
   },
-  {
-    id: "produce",
-    label: "Produce",
-    blurb: "Where it gets made",
-    tabs: [
-      { to: "/studio", label: "Studio" },
-      { to: "/desktop", label: "Desktop" },
-    ],
-  },
+  // The "Produce" stage held /studio and /desktop — build instructions for this
+  // app, and a tour of a different unshipped one. Developer scaffolding in a
+  // product surface. Removed with the routes.
 ] as const;
 
 export function SiteNav({ overlay = true }: { overlay?: boolean }) {
@@ -58,9 +58,7 @@ export function SiteNav({ overlay = true }: { overlay?: boolean }) {
           height={36}
           className="h-9 w-9 rounded-full ring-1 ring-border"
         />
-        <span className="text-sm font-semibold uppercase tracking-[0.18em]">
-          Legend of Litiguh
-        </span>
+        <span className="text-sm font-semibold uppercase tracking-[0.18em]">Legend of Litiguh</span>
       </Link>
 
       <div className="flex flex-wrap items-center gap-x-1 gap-y-1 text-sm">

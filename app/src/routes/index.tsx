@@ -5,6 +5,7 @@ import distillation from "@/data/distillation.json";
 import screenplay from "@/data/screenplay.json";
 import atlas from "@/data/atlas.json";
 import memory from "@/data/memory.json";
+import publishing from "@/data/publishing.json";
 
 const HERO = "/art/hero-cephas.jpg";
 
@@ -43,14 +44,20 @@ const novelLadder = distillation.ladders.find((l) => l.id === "novel");
 
 /** One real number per stage. Counts, not claims. */
 const STAGE_STAT: Record<string, { n: string | number; unit: string }> = {
+  republish: {
+    n: publishing.summary.in_print,
+    unit: `editions on sale · ${publishing.summary.blocking.length} blocking`,
+  },
   source: { n: book.totals.chapters, unit: "chapters, 96 scenes" },
   distil: {
     n: `${novelLadder?.tally.complete ?? 0}/${novelLadder?.steps.length ?? 10}`,
     unit: "Snowflake steps complete",
   },
   world: { n: atlas.places.length, unit: "places, drawn from the prose" },
-  adapt: { n: screenplay.totals.episodes, unit: `episodes, ${memory.totals.strong} scenes conformed` },
-  produce: { n: 2, unit: "surfaces — Studio and desktop" },
+  adapt: {
+    n: screenplay.totals.episodes,
+    unit: `episodes, ${memory.totals.strong} scenes conformed`,
+  },
 };
 
 function Landing() {
@@ -88,22 +95,22 @@ function Landing() {
           </h1>
           <p className="mt-7 max-w-2xl text-lg leading-relaxed text-muted-foreground md:text-xl">
             One manuscript. {book.totals.parts} Parts. {book.totals.chapters} chapters.{" "}
-            {book.totals.scenes} scenes. Broken into a working codex — the world, the
-            Snowflake design, and the shot-level fractal underneath it.
+            {book.totals.scenes} scenes. Broken into a working codex — the world, the Snowflake
+            design, and the shot-level fractal underneath it.
           </p>
 
           <div className="mt-10 flex flex-wrap gap-3">
             <Link
-              to="/snowflake"
+              to="/republish"
               className="inline-flex items-center rounded-md bg-foreground px-6 py-3 text-sm font-medium text-background transition hover:opacity-90"
             >
-              Enter the fractal
+              Revise &amp; republish
             </Link>
             <Link
-              to="/studio"
+              to="/snowflake"
               className="inline-flex items-center rounded-md border border-border bg-background/50 px-6 py-3 text-sm font-medium backdrop-blur transition hover:bg-accent"
             >
-              Release studio
+              Enter the fractal
             </Link>
           </div>
 
@@ -112,27 +119,31 @@ function Landing() {
               className="flex h-14 w-14 shrink-0 items-center justify-center rounded-full border text-[0.55rem] font-semibold uppercase leading-tight tracking-wider"
               style={{ borderColor: book.elements.spirit.hue, color: book.elements.spirit.hue }}
             >
-              EVVY
+              4★
             </div>
+            {/*
+              This badge read "CIPA EVVY Book Award" and nothing substantiates
+              that claim — see shared/publishing/rights.json. The Red Ribbon is
+              the award that is documented, and its editing score is the reason
+              the second edition exists. Do not restore the EVVY without a
+              certificate.
+            */}
             <div className="text-xs uppercase tracking-[0.25em] text-muted-foreground">
-              CIPA EVVY Book Award
+              Red Ribbon Winner
               <div className="mt-1 text-[0.7rem] tracking-widest text-muted-foreground/70">
-                Colorado Independent Publishers Association
+                The Wishing Shelf Book Awards
               </div>
             </div>
           </div>
         </div>
       </section>
 
-
       <section className="border-b border-border">
         <div className="mx-auto max-w-6xl px-6 py-14">
-          <h2 className="text-2xl font-semibold tracking-tight md:text-3xl">
-            How the work moves
-          </h2>
+          <h2 className="text-2xl font-semibold tracking-tight md:text-3xl">How the work moves</h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            Each stage is derived from the one before it. Nothing downstream is hand-written,
-            which is why the numbers here are counts rather than claims.
+            Each stage is derived from the one before it. Nothing downstream is hand-written, which
+            is why the numbers here are counts rather than claims.
           </p>
 
           <ol className="mt-8 grid gap-3 md:grid-cols-5">
@@ -172,8 +183,8 @@ function Landing() {
       <section className="mx-auto max-w-6xl px-6 py-20">
         <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">The four Parts</h2>
         <p className="mt-3 max-w-2xl text-muted-foreground">
-          The novel is built in four movements, and a fifth thing that runs underneath all
-          of them: the celestial tier, watching, forbidden to intervene.
+          The novel is built in four movements, and a fifth thing that runs underneath all of them:
+          the celestial tier, watching, forbidden to intervene.
         </p>
 
         <div className="mt-10 grid gap-4 sm:grid-cols-2 md:grid-cols-4">
@@ -233,8 +244,8 @@ function Landing() {
         <div className="mx-auto max-w-6xl px-6 py-20">
           <h2 className="text-3xl font-semibold tracking-tight md:text-4xl">The seven tiers</h2>
           <p className="mt-3 max-w-2xl text-muted-foreground">
-            Every cell of the story carries the same DNA — a logline, five beats, a visual
-            anchor, a palette. Zoom in and the pattern repeats.
+            Every cell of the story carries the same DNA — a logline, five beats, a visual anchor, a
+            palette. Zoom in and the pattern repeats.
           </p>
           <ol className="mt-10 grid grid-cols-2 gap-3 md:grid-cols-7">
             {["Series", "Book", "Act", "Arc", "Chapter", "Scene", "Shot"].map((t, i) => (

@@ -157,9 +157,12 @@ code{{background:rgba(148,163,184,.15);padding:.1rem .35rem;border-radius:.25rem
     <p class="lede">One manuscript. {t['parts']} Parts. {t['chapters']} chapters.
       {t['scenes']} scenes. Broken into a working codex — the world, the Snowflake design,
       and the shot-level fractal underneath it.</p>
-    <div class="award"><div class="ring">EVVY</div>
-      <div class="eyebrow">CIPA EVVY Book Award<br>
-      <span style="letter-spacing:.15em;opacity:.75">Colorado Independent Publishers Association</span></div></div>
+    <!-- Was "CIPA EVVY Book Award". Nothing substantiates that claim; the Red Ribbon
+         is the one that is documented. See shared/publishing/rights.json before
+         restoring anything here — this page is public marketing copy. -->
+    <div class="award"><div class="ring">4&#9733;</div>
+      <div class="eyebrow">Red Ribbon Winner<br>
+      <span style="letter-spacing:.15em;opacity:.75">The Wishing Shelf Book Awards</span></div></div>
   </div></div>
 </header>
 

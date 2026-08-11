@@ -9,5 +9,19 @@ app/dist/
 # generated views
 dist/obsidian-vault/
 
+# The novel itself, generated into the app by tools/build-manuscript.py.
+# This repository is public and the book is an all-rights-reserved published
+# work — the prose is built in at package time and never committed.
+app/src/data/chapters/
+
+# Secrets. There was no env rule here at all, which is the kind of gap that only
+# shows up once.
+.env
+.env.*
+!.env.example
+*.pem
+*.p8
+*.p12
+
 # real credential values for the app card — never committed, see app-card/README.md
 app-card/local.json
