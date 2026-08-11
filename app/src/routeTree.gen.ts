@@ -19,7 +19,6 @@ import { Route as RepoRouteImport } from './routes/repo'
 import { Route as SnowflakeRouteImport } from './routes/snowflake'
 import { Route as StudioRouteImport } from './routes/studio'
 import { Route as WorldsRouteImport } from './routes/worlds'
-import { Route as CellIdRouteImport } from './routes/cell.$id'
 
 const IndexRoute = IndexRouteImport.update({
   id: '/',
@@ -71,11 +70,6 @@ const WorldsRoute = WorldsRouteImport.update({
   path: '/worlds',
   getParentRoute: () => rootRouteImport,
 } as any)
-const CellIdRoute = CellIdRouteImport.update({
-  id: '/cell/$id',
-  path: '/cell/$id',
-  getParentRoute: () => rootRouteImport,
-} as any)
 
 export interface FileRoutesByFullPath {
   '/': typeof IndexRoute
@@ -88,7 +82,6 @@ export interface FileRoutesByFullPath {
   '/snowflake': typeof SnowflakeRoute
   '/studio': typeof StudioRoute
   '/worlds': typeof WorldsRoute
-  '/cell/$id': typeof CellIdRoute
 }
 export interface FileRoutesByTo {
   '/': typeof IndexRoute
@@ -101,7 +94,6 @@ export interface FileRoutesByTo {
   '/snowflake': typeof SnowflakeRoute
   '/studio': typeof StudioRoute
   '/worlds': typeof WorldsRoute
-  '/cell/$id': typeof CellIdRoute
 }
 export interface FileRoutesById {
   __root__: typeof rootRouteImport
@@ -115,7 +107,6 @@ export interface FileRoutesById {
   '/snowflake': typeof SnowflakeRoute
   '/studio': typeof StudioRoute
   '/worlds': typeof WorldsRoute
-  '/cell/$id': typeof CellIdRoute
 }
 export interface FileRouteTypes {
   fileRoutesByFullPath: FileRoutesByFullPath
@@ -130,7 +121,6 @@ export interface FileRouteTypes {
     | '/snowflake'
     | '/studio'
     | '/worlds'
-    | '/cell/$id'
   fileRoutesByTo: FileRoutesByTo
   to:
     | '/'
@@ -143,7 +133,6 @@ export interface FileRouteTypes {
     | '/snowflake'
     | '/studio'
     | '/worlds'
-    | '/cell/$id'
   id:
     | '__root__'
     | '/'
@@ -156,7 +145,6 @@ export interface FileRouteTypes {
     | '/snowflake'
     | '/studio'
     | '/worlds'
-    | '/cell/$id'
   fileRoutesById: FileRoutesById
 }
 export interface RootRouteChildren {
@@ -170,7 +158,6 @@ export interface RootRouteChildren {
   SnowflakeRoute: typeof SnowflakeRoute
   StudioRoute: typeof StudioRoute
   WorldsRoute: typeof WorldsRoute
-  CellIdRoute: typeof CellIdRoute
 }
 
 declare module '@tanstack/react-router' {
@@ -245,13 +232,6 @@ declare module '@tanstack/react-router' {
       preLoaderRoute: typeof WorldsRouteImport
       parentRoute: typeof rootRouteImport
     }
-    '/cell/$id': {
-      id: '/cell/$id'
-      path: '/cell/$id'
-      fullPath: '/cell/$id'
-      preLoaderRoute: typeof CellIdRouteImport
-      parentRoute: typeof rootRouteImport
-    }
   }
 }
 
@@ -266,7 +246,6 @@ const rootRouteChildren: RootRouteChildren = {
   SnowflakeRoute: SnowflakeRoute,
   StudioRoute: StudioRoute,
   WorldsRoute: WorldsRoute,
-  CellIdRoute: CellIdRoute,
 }
 export const routeTree = rootRouteImport
   ._addFileChildren(rootRouteChildren)

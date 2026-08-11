@@ -8,9 +8,16 @@ re-deriving it. Written at the end of a working session; **17 commits** on
 
 ## 1. What this is
 
-A master codex for the **Legend of Litiguh** series. Book 1, *Stone of Matter*, is fully
-ingested: 194,424 body words, 39 chapters, 96 scenes, CIPA EVVY Book Award. Books 2–3 are
-scaffolded.
+A master codex for the **Legend of Litiguh** series, and the workbench for revising and
+republishing it. Book 1, *Stone of Matter*, is fully ingested: 194,424 body words, 39
+chapters, 96 scenes.
+
+**Two corrections to what this file used to say.** *Stone of Water* is not "scaffolded,
+awaiting source material" — it has been **published since 2019** (ISBN 9781677875108, Kindle
+B082XK76QB); its manuscript simply lives in the local archive rather than here. And the
+**CIPA EVVY Book Award claim is unsubstantiated** — the documented award is a Wishing Shelf
+Red Ribbon. See `shared/publishing/rights.json`; the EVVY is still printed in six places
+including the app's home page and must be produced or struck.
 
 It is not a folder of notes. It is a **derivation pipeline** with guards:
 

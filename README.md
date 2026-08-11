@@ -33,8 +33,10 @@ books/
     adaptations/            The 8-episode television screenplay (PDF + extracted text)
     metadata/               Source .docx, extracted cover/interior art, chapter manifest,
                             entity index
-  book-02-tbd/              Scaffolded, awaiting source material
-  book-03-tbd/              Scaffolded, awaiting source material
+  book-02-tbd/              NOT ingested — but Stone of Water is PUBLISHED
+                            (ISBN 9781677875108, Kindle B082XK76QB, 2019).
+                            The manuscript is in the local archive, not here.
+  book-03-tbd/              Scaffolded. Stone of Dominion — title provisional
 
 tools/                      The extraction scripts, so every derived file is reproducible
 inbox/                      Drop zone for material not yet ingested

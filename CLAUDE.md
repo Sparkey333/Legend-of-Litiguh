@@ -1,7 +1,12 @@
 # Repo guide
 
 Master codex for the **Legend of Litiguh** series. Book 1 (*Stone of Matter*) is fully
-ingested; Books 2–3 are scaffolded.
+ingested. Book 2 (*Stone of Water*) is **published but not ingested** — its manuscript is in
+the local archive, not this repo. Book 3 is scaffolded.
+
+**Book 1 is a published product, not a draft.** ISBN 9781093422160, 2019, with a Kindle
+edition, an ACX audiobook, reviews, and an award. The purpose of the app is revising it and
+republishing it — see `shared/publishing/` for editions, rights, and the revision brief.
 
 ## Ground rules
 
