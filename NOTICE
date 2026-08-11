@@ -1,0 +1,79 @@
+Legend of Litiguh — what is licensed here, and what is not
+==========================================================
+
+This repository contains two kinds of thing, under two different terms. Read
+this before copying anything out of it.
+
+
+THE SOFTWARE — MIT, see LICENSE-CODE
+------------------------------------
+
+    tools/          the derivation pipeline and the guards
+    app/src/        the desktop application
+    app/src-tauri/  the desktop shell
+    .github/        build workflows
+
+Use it, fork it, sell it. It is genuinely open.
+
+
+THE WORK — ALL RIGHTS RESERVED
+------------------------------
+
+    books/          the manuscripts and the screenplays
+    shared/         the world codex, the series bible, the publishing dossier
+    dist/           the EPUB, the mobile codex, and the distributable bundle
+    app/src/data/   data derived from the manuscript, including chapters/
+
+*Stone of Matter* is Copyright (c) 2019 B. L. Barkey. All rights reserved.
+Published by Wolf Den Publishing, ISBN 978-1-0934221-6-0. *Stone of Water* is
+Copyright (c) 2019 B. L. Barkey, ISBN 978-1-6778751-0-8.
+
+No licence of any kind is granted to the novels, the world codex, the
+screenplays, the artwork, or anything derived from them. Not to read them
+elsewhere, not to reproduce them, not to adapt them, not to train on them. The
+MIT licence covering the software does not reach any of it.
+
+Quoting brief passages in a review is fine, as the books themselves say.
+
+
+A CORRECTION, RECORDED ON PURPOSE
+---------------------------------
+
+From 2026-07-13 until 2026-08-11 this repository carried a bare Apache-2.0
+LICENSE at its root, applied by GitHub's "add a license" checkbox in the initial
+commit — twelve days before the novel was ingested. Nobody chose it, and nothing
+scoped it away from the manuscript.
+
+Apache-2.0 section 2 grants a perpetual, irrevocable, royalty-free licence to
+reproduce, adapt, publicly perform, sublicense and distribute, and section 1
+defines the licensed form to include conversions to other media types. Applied
+to a novel, that is the whole book given away, including film and audio.
+
+It is recorded here rather than quietly deleted because pretending it never
+happened would be the worse mistake. Two things are worth knowing:
+
+  * Apache-2.0 section 1 defines the "Work" as what is made available "as
+    indicated by a copyright notice that is included in or attached to the
+    work". The LICENSE file's copyright line was never filled in — it still read
+    "Copyright [yyyy] [name of copyright owner]" — while every manuscript file
+    carried a contrary all-rights-reserved notice. There is a real argument the
+    prose was never validly placed under that licence.
+
+  * At the time of the correction the repository had 0 forks and 0 watchers.
+
+Neither point is a defence, and neither is legal advice. If you relied on the
+Apache-2.0 licence for any of the book content during that window, contact the
+author.
+
+
+THIRD-PARTY MATERIAL
+--------------------
+
+The eight screenplay episodes under books/*/adaptations/ were commissioned from
+a third-party writer. No written assignment is on record. Their copyright status
+is unresolved and no licence to them is granted or implied by anything here.
+
+The front matter quotes one attributed line from C. S. Lewis.
+
+Cover and interior artwork in the application is machine-generated. It is not
+separately licensed and is likely not copyrightable.

@@ -25,6 +25,14 @@ python3 tools/build-screenplay.py  books/book-01-stone-of-matter app/src/data/sc
 python3 tools/build-memory-index.py books/book-01-stone-of-matter app/src/data/memory.json
 python3 tools/build-distillation.py books/book-01-stone-of-matter app/src/data/distillation.json
 python3 tools/build-worlds.py
+# The only producer of book.json, codex.json and snowflake.json. It was wired
+# into neither build path, so a .dmg built from a clean tree silently shipped a
+# stale codex.
+python3 tools/build-app-data.py
+python3 tools/build-publishing.py
+# The novel itself. Gitignored, so it must be generated on every build or the
+# revision surface has nothing to work on.
+python3 tools/build-manuscript.py
 
 echo "==> Guards"
 python3 tools/check-canon.py

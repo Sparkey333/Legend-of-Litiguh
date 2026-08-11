@@ -1,0 +1,11 @@
+# Third-party packages the pipeline actually imports. Everything else in tools/
+# is stdlib on purpose — the guards and the builders should run on a bare Python.
+#
+#   pip install -r tools/requirements.txt
+#
+# Verified against the imports, not against habit: CI was installing pypdf, and
+# nothing in tools/ has ever imported it.
+
+python-docx>=1.1    # extract.py — reads the source .docx manuscript
+openpyxl>=3.1       # build-workbook.py — writes dist/LoL-Master-Reference.xlsx
+Pillow>=10.0        # build-epub.py, build-mobile-codex.py — cover images

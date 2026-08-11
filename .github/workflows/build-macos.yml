@@ -12,13 +12,13 @@ on:
   push:
     branches: ["claude/**", "main"]
     tags: ["v*"]
-    # Only rebuild when something that affects the app changes.
-    paths:
-      - "app/**"
-      - "tools/**"
-      - "books/**"
-      - "shared/**"
-      - ".github/workflows/build-macos.yml"
+    # There was a `paths:` filter here and it silently broke releases. A paths
+    # filter applies to every ref in the same `push:` block, tags included — so
+    # tagging v1.0.0 on a commit that touched only README.md matched no path and
+    # produced no release build. A tag is an explicit request for a release and
+    # must never be filtered, and GitHub gives no way to scope `paths` to
+    # branches only within one trigger. Skipping a few doc-only builds is not
+    # worth a release that silently does not happen.
   workflow_dispatch:
 
 concurrency:
@@ -56,7 +56,7 @@ jobs:
           workspaces: app/src-tauri -> target
 
       - name: Install Python dependencies
-        run: pip install --quiet python-docx pypdf openpyxl pillow
+        run: pip install --quiet -r tools/requirements.txt
 
       - name: Regenerate app data from the manuscript
         run: |
@@ -65,6 +65,16 @@ jobs:
           python3 tools/build-memory-index.py books/book-01-stone-of-matter app/src/data/memory.json
           python3 tools/build-distillation.py books/book-01-stone-of-matter app/src/data/distillation.json
           python3 tools/build-worlds.py
+          python3 tools/build-app-data.py
+          python3 tools/build-publishing.py
+          python3 tools/build-manuscript.py
+
+      # Generated data is committed, so it must match what the builders produce.
+      # Without this the app can ship a codex that quietly lags the manuscript.
+      # build-manuscript.py output is gitignored and so cannot drift.
+      - name: Generated data is current
+        run: git diff --exit-code -- app/src/data/ || {
+          echo "::error::app/src/data/ is stale — run the builders and commit the result."; exit 1; }
 
       # The canon guard is a build gate: if codex prose contradicts the
       # manuscript index, the app should not ship carrying that number.
@@ -73,7 +83,18 @@ jobs:
 
       - name: Install app dependencies
         working-directory: app
-        run: npm ci || npm install
+        # Not `npm ci || npm install`. The fallback hides a lockfile that has
+        # drifted from package.json, which is exactly the thing a signed build
+        # must not do quietly.
+        run: npm ci
+
+      # Tauri's frontendDist check only asks whether the directory exists. A
+      # build that emits no HTML still produces a .dmg — one that opens a blank
+      # window. That shipped. This is the step that would have caught it.
+      - name: Frontend is a real static site
+        run: |
+          cd app && npm run build && cd ..
+          python3 tools/check-static-build.py app
 
       - name: Report signing status
         id: signing
@@ -103,26 +124,46 @@ jobs:
           APPLE_ID: ${{ secrets.APPLE_ID }}
           APPLE_PASSWORD: ${{ secrets.APPLE_PASSWORD }}
           APPLE_TEAM_ID: ${{ secrets.APPLE_TEAM_ID }}
-        run: npx --yes @tauri-apps/cli@latest build --target universal-apple-darwin
+        # The pinned CLI from package.json, not @latest. The tool that produces
+        # a signed artifact has to be version-controlled like everything else.
+        run: npm run tauri -- build --target universal-apple-darwin
 
       - name: Build universal .dmg (unsigned)
         if: steps.signing.outputs.signed == 'false'
         working-directory: app
-        run: npx --yes @tauri-apps/cli@latest build --target universal-apple-darwin
-
-      - name: Verify the signature
-        if: steps.signing.outputs.signed == 'true'
-        run: |
-          APP=$(find app/src-tauri/target -maxdepth 6 -name '*.app' | head -1)
-          codesign --verify --deep --strict --verbose=2 "$APP"
-          spctl --assess --type execute --verbose "$APP"
+        # The pinned CLI from package.json, not @latest. The tool that produces
+        # a signed artifact has to be version-controlled like everything else.
+        run: npm run tauri -- build --target universal-apple-darwin
 
       - name: Locate the artifacts
         id: find
         run: |
-          DMG=$(find app/src-tauri/target -name '*.dmg' | head -1)
+          APP=$(find app/src-tauri/target -maxdepth 6 -name '*.app' -print -quit)
+          # -not -name 'rw.*' matters: a dmg run leaves a read-write scratch
+          # image beside the real one, and it sorts first. Shipping that instead
+          # of the finished dmg is a silent, plausible-looking failure.
+          DMG=$(find app/src-tauri/target -name '*.dmg' -not -name 'rw.*' -print -quit)
+          test -n "$APP" && test -n "$DMG" || { echo "::error::no .app or .dmg produced"; exit 1; }
+          echo "app=$APP" >> "$GITHUB_OUTPUT"
           echo "dmg=$DMG" >> "$GITHUB_OUTPUT"
           echo "Built $DMG ($(du -h "$DMG" | cut -f1))"
+
+      - name: Verify the signature
+        if: steps.signing.outputs.signed == 'true'
+        env:
+          APP: ${{ steps.find.outputs.app }}
+          DMG: ${{ steps.find.outputs.dmg }}
+        run: |
+          # --deep is deprecated by Apple for verification and reports the wrong
+          # thing on nested code; --strict alone is what Gatekeeper actually does.
+          codesign --verify --strict --verbose=2 "$APP"
+          spctl --assess --type execute --verbose "$APP"
+          # The .dmg is what people download, and it is stapled separately from
+          # the .app inside it. Verifying only the .app leaves the case where the
+          # app is notarized and the disk image still prompts on first open.
+          xcrun stapler validate "$APP"
+          xcrun stapler validate "$DMG"
+          spctl --assess --type open --context context:primary-signature -v "$DMG"
 
       - name: Also build the offline HTML editions
         run: |
