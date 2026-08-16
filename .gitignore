@@ -22,6 +22,11 @@ dist/obsidian-vault/
 # Set LITIGUH_CONTENT if the content checkout is not at
 # ../Legend-of-Litiguh-Content. A clone of THIS repo alone cannot build the
 # app. That is intended, and README says so.
+# Symlinks into the content repo, created by tools/link-content.sh.
+/books
+/shared
+/dist
+
 app/src/data/chapters/
 app/src/data/book.json
 app/src/data/codex.json
