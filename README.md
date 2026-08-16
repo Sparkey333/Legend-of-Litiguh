@@ -1,11 +1,34 @@
-# Legend of Litiguh — Master Codex
+# Legend of Litiguh — the workbench
 
-Working repository for the **Legend of Litiguh** series by B. L. Barkey.
+The **software** for revising and republishing the **Legend of Litiguh** series by
+B. L. Barkey: a derivation pipeline that turns a finished novel into structured data, and a
+macOS app that runs the second-edition pass over it.
 
-Book 1, *Stone of Matter*, is fully ingested: the 194,674-word paperback manuscript is
-split into per-chapter Markdown ready for Scrivener import, and it is wrapped in a full
-story-design layer (Snowflake Method balanced against the Hero's Journey) plus a shared
-world codex that Books 2 and 3 inherit rather than duplicate.
+## This repo does not contain the book
+
+*Stone of Matter* (ISBN 978-1-0934221-6-0, 2019) and *Stone of Water*
+(ISBN 978-1-6778751-0-8) are published, all-rights-reserved works. The manuscripts, the
+world codex, the screenplays and the publishing dossier live in a **private** companion
+repo, `Sparkey333/Legend-of-Litiguh-Content`. Read [`NOTICE`](NOTICE) — it says exactly what
+is licensed here and what is not, and records a licensing error that was corrected on
+2026-08-11.
+
+**A clone of this repo alone cannot build the app.** That is intended. With access to the
+content repo:
+
+```bash
+git clone https://github.com/Sparkey333/Legend-of-Litiguh-Content.git ../Legend-of-Litiguh-Content
+bash tools/link-content.sh          # symlinks books/ shared/ dist/ into place
+python3 -m pip install -r tools/requirements.txt
+python3 tools/build-app-data.py && python3 tools/build-manuscript.py
+cd app && npm ci && npm run build
+python3 ../tools/check-static-build.py .
+```
+
+Without it, `tools/` and `app/src/` are still readable, and
+[`tools/check-static-build.py`](tools/check-static-build.py) is worth stealing if you ship a
+TanStack Start app inside Tauri — see the comment at the top of `app/vite.config.ts` for the
+failure it exists to catch.
 
 ---
 
@@ -23,26 +46,27 @@ shared/                     Everything that outlives a single book
   craft-influences/         Tolkien and Rothfuss craft notes, applied to this world
   method-templates/         Blank Snowflake + Hero's Journey templates for Books 2-3
 
-books/
-  book-01-stone-of-matter/
-    manuscript/             42 Markdown files: front matter, 4 Parts, 37 chapters,
-                            prologue, epilogue, back matter
-    story-design/           Snowflake steps 1-10 and the Hero's Journey map, filled in
-                            from the finished novel
-    scrivener/              Import instructions + compile settings
-    adaptations/            The 8-episode television screenplay (PDF + extracted text)
-    metadata/               Source .docx, extracted cover/interior art, chapter manifest,
-                            entity index
-  book-02-tbd/              NOT ingested — but Stone of Water is PUBLISHED
-                            (ISBN 9781677875108, Kindle B082XK76QB, 2019).
-                            The manuscript is in the local archive, not here.
-  book-03-tbd/              Scaffolded. Stone of Dominion — title provisional
-
-tools/                      The extraction scripts, so every derived file is reproducible
+tools/                      The pipeline: extractors, builders, and two guards
+app/                        The desktop app — TanStack Start in a Tauri 2 shell
+  src/routes/republish.tsx  The point of the whole thing: revision passes,
+                            editions, channel matrix, rights blockers
 inbox/                      Drop zone for material not yet ingested
-dist/                       master-codex-LoL-1-SoM.zip   the portable bundle
-                            Stone-of-Matter.epub         the novel, for phones and e-readers
-                            LoL-Codex-Mobile.html        the codex, one offline page
+
+books/  shared/  dist/      NOT IN THIS REPO — symlinks into the private content
+                            repo, created by tools/link-content.sh
+```
+
+### In the content repo
+
+```
+books/book-01-stone-of-matter/
+  manuscript/               42 Markdown files, derived from the source .docx
+  story-design/             Snowflake steps 1-10 and the Hero's Journey map
+  adaptations/              The 8-episode television screenplay
+  metadata/                 Source .docx, chapter manifest, entity index
+shared/world-codex/         World facts, marked CANON / IMPLIED / OPEN
+shared/publishing/          Editions, listings, rights, revision brief, channels
+dist/                       EPUB, mobile codex, workbook, distributable bundle
 ```
 
 ## On a phone
