@@ -9,10 +9,32 @@ app/dist/
 # generated views
 dist/obsidian-vault/
 
-# The novel itself, generated into the app by tools/build-manuscript.py.
-# This repository is public and the book is an all-rights-reserved published
-# work — the prose is built in at package time and never committed.
+# ---------------------------------------------------------------------------
+# THE BOOK. This repository is public and holds the SOFTWARE only. The novel,
+# the world codex and everything derived from them live in the private content
+# repo, Sparkey333/Legend-of-Litiguh-Content. See NOTICE.
+#
+# Every path below is GENERATED — `bash tools/build-mac-dmg.sh` recreates all of
+# it from the content tree, so nothing is lost by not committing it. What would
+# be lost by committing it is the entire point of the split: purging books/
+# while leaving 350 KB of quoted prose in app/src/data/ is theatre.
+#
+# Set LITIGUH_CONTENT if the content checkout is not at
+# ../Legend-of-Litiguh-Content. A clone of THIS repo alone cannot build the
+# app. That is intended, and README says so.
 app/src/data/chapters/
+app/src/data/book.json
+app/src/data/codex.json
+app/src/data/memory.json
+app/src/data/atlas.json
+app/src/data/screenplay.json
+app/src/data/snowflake.json
+app/src/data/worlds.json
+app/src/data/publishing.json
+# Deliberately still public: distillation.json (ladder statuses, no prose),
+# mediums.json and model-policy.json (hand-maintained policy), ui-assets.json,
+# footage.json (asset manifests).
+# ---------------------------------------------------------------------------
 
 # Secrets. There was no env rule here at all, which is the kind of gap that only
 # shows up once.
