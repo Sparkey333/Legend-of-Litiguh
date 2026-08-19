@@ -20,7 +20,8 @@
       ],
       "from_canon": "Seven Creation Stones. Matter is amber and lit; the other six are present but dim, since Book 1 only ever has Cephas's stone in play.",
       "supersedes": "c0d93460-7e74-488a-8baa-d41f0885cdbe, which showed one crystal and seven marks rather than seven stones",
-      "verify": "Count the stones before installing. Image models miscount; this has not been visually checked because the CDN host is blocked here."
+      "verify": "REVIEWED 2026-08-19. The frame is a seven-sided polygon — the Seven Stones — split into a fire half and a water half around a four-point star. The count is right and the reading is legible at Dock size. Separately: the artwork was full-bleed on opaque black, which macOS does not mask, so it drew as a hard square tile. The corners are now alpha and the body sits on Apple's 824-on-1024 grid.",
+      "verified": "confirmed"
     },
     {
       "id": "app-icon",

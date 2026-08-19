@@ -65,6 +65,9 @@ npm run build
 echo "==> Verifying the frontend is a real static site"
 python3 ../tools/check-static-build.py .
 
+echo "==> Checking no unsubstantiated claim reaches a shipped surface"
+cd .. && python3 tools/check-claims.py && cd app
+
 echo "==> Building (first run compiles the Rust tree — expect several minutes)"
 npm run tauri -- build
 

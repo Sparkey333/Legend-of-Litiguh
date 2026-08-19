@@ -96,6 +96,14 @@ jobs:
           cd app && npm run build && cd ..
           python3 tools/check-static-build.py app
 
+      # An award claim nobody can produce is a Guideline 2.3 rejection and an
+      # FTC problem in marketing copy. Scans rendered HTML, not source, so a
+      # comment explaining a past correction is not mistaken for the claim.
+      - name: No unsubstantiated claims in shipped surfaces
+        run: |
+          python3 tools/build-landing.py && python3 tools/build-mobile-codex.py
+          python3 tools/check-claims.py
+
       - name: Report signing status
         id: signing
         run: |
