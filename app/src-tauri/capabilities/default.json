@@ -1,0 +1,28 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Write the answers you record in the Decisions tab back to the content repo, and nothing else. Scoped to one directory on purpose: a workbench that can read your whole home directory is not a workbench, it is a liability.",
+  "windows": ["main"],
+  "permissions": [
+    "core:default",
+    "dialog:allow-save",
+    {
+      "identifier": "fs:allow-write-text-file",
+      "allow": [
+        { "path": "$HOME/Legend-of-Litiguh-Content/shared/publishing/*" },
+        { "path": "$HOME/Legend-of-Litiguh/shared/publishing/*" }
+      ]
+    },
+    {
+      "identifier": "fs:allow-read-text-file",
+      "allow": [
+        { "path": "$HOME/Legend-of-Litiguh-Content/shared/publishing/*" },
+        { "path": "$HOME/Legend-of-Litiguh/shared/publishing/*" }
+      ]
+    },
+    {
+      "identifier": "fs:allow-mkdir",
+      "allow": [{ "path": "$HOME/Legend-of-Litiguh-Content/shared/publishing" }]
+    }
+  ]
+}

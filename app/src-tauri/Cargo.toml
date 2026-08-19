@@ -10,6 +10,10 @@ tauri-build = { version = "2", features = [] }
 
 [dependencies]
 tauri = { version = "2", features = [] }
+# Writing decisions.json straight into the content repo is the whole point of
+# the Decisions tab: answers have to leave the browser to be actionable.
+tauri-plugin-fs = "2"
+tauri-plugin-dialog = "2"
 
 [profile.release]
 codegen-units = 1

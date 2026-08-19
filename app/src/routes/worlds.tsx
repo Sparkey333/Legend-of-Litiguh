@@ -54,7 +54,7 @@ function Worlds() {
             Stone of Matter · the world as a graph
           </p>
           <h1 className="mt-3 text-4xl font-semibold tracking-tight md:text-5xl">
-            Five realms, running at once.
+            {worlds.realms.length} realms, running at once.
           </h1>
           <p className="mt-4 max-w-3xl text-muted-foreground">
             {worlds.note} Click a realm to see what it holds and what it connects to.

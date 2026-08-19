@@ -45,8 +45,8 @@ const novelLadder = distillation.ladders.find((l) => l.id === "novel");
 /** One real number per stage. Counts, not claims. */
 const STAGE_STAT: Record<string, { n: string | number; unit: string }> = {
   republish: {
-    n: publishing.summary.in_print,
-    unit: `editions on sale · ${publishing.summary.blocking.length} blocking`,
+    n: publishing.summary.open_items,
+    unit: `decisions waiting on you · ${publishing.summary.in_print} editions on sale`,
   },
   source: { n: book.totals.chapters, unit: "chapters, 96 scenes" },
   distil: {

@@ -28,7 +28,8 @@ ROOT = Path(__file__).resolve().parent.parent
 SRC = ROOT / "shared" / "publishing"
 DEFAULT_OUT = ROOT / "app" / "src" / "data" / "publishing.json"
 
-PARTS = ["editions", "listings", "rights", "revision-brief", "republish-options", "repos", "archive"]
+PARTS = ["editions", "listings", "rights", "revision-brief", "republish-options", "repos",
+         "archive", "open-items"]
 
 VERIFIED_VALUES = {"confirmed", "reported", "unverified", "disputed"}
 
@@ -109,6 +110,7 @@ def main() -> None:
     all_editions = [(b, e) for b in books for e in b.get("editions", [])]
     unresolved = [e for e in rights.get("encumbrances", []) if e.get("owner")]
     unverified_awards = [a for a in rights.get("awards", []) if a.get("verified") == "unverified"]
+    open_items = [i for g in parts["open_items"].get("groups", []) for i in g.get("items", [])]
 
     out = {
         "$generated": "tools/build-publishing.py — do not hand-edit. Edit shared/publishing/*.json.",
@@ -122,6 +124,7 @@ def main() -> None:
             "open_rights_questions": len(rights.get("open_questions", [])),
             "unresolved_encumbrances": len(unresolved),
             "unverified_award_claims": len(unverified_awards),
+            "open_items": len(open_items),
             "blocking": [
                 {
                     "id": e["id"],

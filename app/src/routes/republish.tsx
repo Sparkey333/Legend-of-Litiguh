@@ -1,6 +1,7 @@
 import { createFileRoute } from "@tanstack/react-router";
 import { useEffect, useMemo, useState } from "react";
 
+import { Decisions } from "@/components/Decisions";
 import { SiteNav } from "@/components/SiteNav";
 import publishing from "@/data/publishing.json";
 import {
@@ -69,9 +70,10 @@ const manuscript: ChapterIndex | null = Object.values(CHAPTER_INDEX)[0]?.default
 /** Hoisted: a fresh [] each render would re-run every memo that depends on it. */
 const CHAPTERS: IndexItem[] = manuscript?.items ?? [];
 
-type Tab = "revision" | "editions" | "channels" | "rights";
+type Tab = "decisions" | "revision" | "editions" | "channels" | "rights";
 
 const TABS: { id: Tab; label: string; blurb: string }[] = [
+  { id: "decisions", label: "Decisions", blurb: "What is waiting on you" },
   { id: "revision", label: "Revision", blurb: "The pass over the text" },
   { id: "editions", label: "Editions", blurb: "What is already on sale" },
   { id: "channels", label: "Channels", blurb: "Where a second edition goes" },
@@ -79,7 +81,7 @@ const TABS: { id: Tab; label: string; blurb: string }[] = [
 ];
 
 function Republish() {
-  const [tab, setTab] = useState<Tab>("revision");
+  const [tab, setTab] = useState<Tab>("decisions");
   const [log, setLog] = useState<RevisionLog | null>(null);
 
   // localStorage is not available during prerender, so the log loads after mount.
@@ -127,6 +129,7 @@ function Republish() {
       </nav>
 
       <div className="mx-auto max-w-6xl px-6 py-10">
+        {tab === "decisions" ? <Decisions /> : null}
         {tab === "revision" ? <Revision log={log} setLog={setLog} chapters={CHAPTERS} /> : null}
         {tab === "editions" ? <Editions /> : null}
         {tab === "channels" ? <Channels /> : null}

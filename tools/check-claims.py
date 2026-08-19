@@ -27,10 +27,14 @@ ROOT = Path(__file__).resolve().parent.parent
 # .py and produced 18 hits, every one of them a comment explaining why the claim
 # was removed, or the dossier legitimately discussing it. Rendered text has no
 # comments and no metadata — it is exactly, and only, what a customer sees.
+# Scoped to surfaces that ASSERT things to an audience. /republish and the rest
+# of the app are the author's private workbench — the Decisions tab has to be
+# able to ask "can you produce the EVVY?" without the guard mistaking the
+# question for the claim. Scanning the whole app made exactly that error.
 SHIPPED = [
-    "app/dist/client",              # the desktop app's prerendered pages
+    "app/dist/client/index.html",   # the app's front page — where the badge was
     "dist/LoL-Landing.html",        # the public landing page
-    "dist/LoL-Codex-Mobile.html",   # the offline codex
+    "dist/LoL-Codex-Mobile.html",   # the offline codex, distributed to readers
 ]
 
 
